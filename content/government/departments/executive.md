@@ -53,4 +53,5 @@ Key responsibilities of the Office of the City Vice Mayor include:
 - **Citizen's Charter:** [cityofbogocebu.gov.ph/citizens-charter](https://cityofbogocebu.gov.ph/citizens-charter/)
 - **Official City Email:** [cityofbogo.cebu@gmail.com](mailto:cityofbogo.cebu@gmail.com)
 - **Official Facebook Page:** [facebook.com/lgubogo](https://www.facebook.com/lgubogo)
-- **CDRRMO / PNP Bogo / BFP Bogo / Cebu Provincial Hospital – Bogo City:** To be verified (for immediate emergencies, dial **911**)
+- **Cebu Provincial Hospital – Bogo City:** (032) 434-7204 _(PhilHealth CY 2026)_
+- **CDRRMO / PNP Bogo / BFP Bogo:** To be verified (for immediate emergencies, dial **911**)

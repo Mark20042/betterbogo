@@ -26,5 +26,5 @@ A verified directory of hospital services and admission guidelines for **Cebu Pr
 - **City Hall Hotline / Trunkline:** (032) 260-5310 / (032) 260-5311
 - **City Hall Address:** New Bogo City Hall Compound, Buac, Brgy. Cayang, Bogo City, Cebu 6010
 - **Official City Email:** [cityofbogo.cebu@gmail.com](mailto:cityofbogo.cebu@gmail.com)
-- **Cebu Provincial Hospital – Bogo City Hotline:** To be verified
+- **Cebu Provincial Hospital – Bogo City Hotline:** (032) 434-7204 _(verified via PhilHealth CY 2026 List of Accredited Hospitals and Infirmaries)_
 - **City Health Office Direct Line:** To be verified

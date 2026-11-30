@@ -6,10 +6,11 @@ Verified emergency and City Hall contacts for residents and visitors of the **Ci
 
 ## Verified Emergency & City Hall Hotlines
 
-| Service / Office                               | Contact Number                      | Notes                                                                 |
-| ---------------------------------------------- | ----------------------------------- | --------------------------------------------------------------------- |
-| **National Emergency Hotline**                 | **911**                             | Nationwide police, fire, and medical emergency dispatch               |
-| **City of Bogo City Hall Hotline / Trunkline** | **(032) 260-5310 / (032) 260-5311** | New Bogo City Hall Compound, Buac, Brgy. Cayang, Bogo City, Cebu 6010 |
+| Service / Office                               | Contact Number                      | Notes                                                                                                                               |
+| ---------------------------------------------- | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| **National Emergency Hotline**                 | **911**                             | Nationwide police, fire, and medical emergency dispatch                                                                             |
+| **City of Bogo City Hall Hotline / Trunkline** | **(032) 260-5310 / (032) 260-5311** | New Bogo City Hall Compound, Buac, Brgy. Cayang, Bogo City, Cebu 6010                                                               |
+| **Cebu Provincial Hospital – Bogo City**       | **(032) 434-7204**                  | Brgy. Taytayan (100-bed provincial district hospital; verified via PhilHealth CY 2026 List of Accredited Hospitals and Infirmaries) |
 
 ## Local Emergency Agencies (Pending Direct Hotline Verification)
 
@@ -20,7 +21,6 @@ Verified emergency and City Hall contacts for residents and visitors of the **Ci
 | **Bogo City CDRRMO (Rescue & Ambulance)** | City of Bogo                                                                                  | To be verified |
 | **Bogo City Police Station (PNP)**        | HQ: Brgy. Taytayan; Sub-Stations: Banban, Public Plaza, Public Market, Odlot; Precinct: Dakit | To be verified |
 | **Bogo City Fire Station (BFP)**          | City of Bogo                                                                                  | To be verified |
-| **Cebu Provincial Hospital – Bogo City**  | Brgy. Taytayan (100-bed provincial district hospital)                                         | To be verified |
 
 ## Official City Resources
 
