@@ -133,7 +133,7 @@ const Navbar: React.FC = () => {
               aria-hidden
             />
             <span className="font-display text-xl font-bold leading-tight tracking-[-0.01em] text-ed-ink max-md:text-lg">
-              {import.meta.env.VITE_GOVERNMENT_NAME || 'City of Bogo, Cebu'}
+              {import.meta.env.VITE_SITE_NAME || 'BetterBogo'}
             </span>
           </Link>
           <p className="eyebrow hidden max-w-[300px] border-l border-ed-rule pl-6 text-[10px] leading-tight tracking-[0.16em] text-ed-ink-3 xl:block">
