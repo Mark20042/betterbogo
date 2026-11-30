@@ -11,17 +11,16 @@
     "home": "Tahanan",
     "about": "Tungkol",
     "services": "Mga Serbisyo",
-    "contact": "Makipag-ugnayan",
-    "login": "Mag-login",
-    "register": "Magparehistro"
+    "government": "Pamahalaan",
+    "contact": "Makipag-ugnayan"
   },
   "hero": {
-    "title": "Mas Mabuting Pamahalaang Lokal",
-    "subtitle": "Binabago ang mga komunidad sa pamamagitan ng digital na inobasyon",
-    "cta": "Magsimula"
+    "title": "Lungsod ng Bogo, Cebu",
+    "subtitle": "Community-powered na civic portal para sa mga serbisyong publiko, opisyal ng lungsod, at impormasyon ng barangay",
+    "cta": "Tingnan ang mga Serbisyo"
   },
   "footer": {
-    "copyright": "© 2024 Mas Mabuting Pamahalaang Lokal. Lahat ng karapatan ay nakalaan.",
+    "copyright": "© 2026 BetterBogo (BetterGov.ph). Community-maintained na civic portal para sa Lungsod ng Bogo, Cebu.",
     "privacy": "Patakaran sa Privacy",
     "terms": "Mga Tuntunin ng Serbisyo"
   }

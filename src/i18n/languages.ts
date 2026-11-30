@@ -21,4 +21,10 @@ export const LANGUAGES: Record<LanguageType, LanguageInfo> = {
   mdh: { code: 'mdh', name: 'Maranao', nativeName: 'Meranaw' },
 };
 
+export const ACTIVE_LANGUAGES: LanguageInfo[] = [
+  LANGUAGES.en,
+  LANGUAGES.fil,
+  LANGUAGES.ceb,
+];
+
 export const DEFAULT_LANGUAGE: LanguageType = 'en';

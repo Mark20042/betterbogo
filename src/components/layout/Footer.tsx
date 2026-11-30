@@ -49,23 +49,24 @@ const Footer: React.FC = () => {
               </div>
             </div>
             <p className="mt-4 max-w-[340px] leading-relaxed text-white/60">
-              A community portal providing Philippine citizens, businesses, and
-              visitors with information and services.
+              {t('site_description')}
             </p>
-            <div className="mt-6 flex gap-4">
-              {footerNavigation.socialLinks.map(link => (
-                <Link
-                  key={link.label}
-                  to={link.href}
-                  aria-label={link.label}
-                  className="text-white/60 transition-colors hover:text-white"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {getSocialIcon(link.label)}
-                </Link>
-              ))}
-            </div>
+            {footerNavigation.socialLinks.length > 0 && (
+              <div className="mt-6 flex gap-4">
+                {footerNavigation.socialLinks.map(link => (
+                  <Link
+                    key={link.label}
+                    to={link.href}
+                    aria-label={link.label}
+                    className="text-white/60 transition-colors hover:text-white"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {getSocialIcon(link.label)}
+                  </Link>
+                ))}
+              </div>
+            )}
           </div>
 
           {footerNavigation.mainSections.map(section => (
@@ -90,7 +91,7 @@ const Footer: React.FC = () => {
           <p className="text-white/60">{t('footer.copyright')}</p>
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             <Link
-              to="https://github.com/bettergovph/bettergov"
+              to="https://github.com/seven-err/betterbogo"
               className={linkClass}
             >
               Contribute on GitHub

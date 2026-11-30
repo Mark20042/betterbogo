@@ -1,9 +1,28 @@
-# legislative Department Pages
-# This file contains all the pages/governments/departments/legislative available under the Department
-#
+# Legislative Department — 8th Sangguniang Panlungsod of the City of Bogo, Cebu (2025–2028)
+
 layout: grid
-title: 'Legislative Department'
-description: 'Page Description'
+title: '8th Sangguniang Panlungsod'
+description: 'The City Council of the City of Bogo, Cebu (2025–2028 term), presided over by City Vice Mayor Hon. Atty. Carlo Jose Martinez with 10 elected City Councilors.'
 pages:
-  - name: 'Councilor A'
-    description: 'Description'
+  - name: 'Hon. Atty. Carlo Jose Martinez'
+    description: 'City Vice Mayor & Presiding Officer, 8th Sangguniang Panlungsod (2025–2028)'
+  - name: 'Hon. Erwin Rosal'
+    description: 'City Councilor, 8th Sangguniang Panlungsod (2025–2028)'
+  - name: 'Hon. Luis Asierto Jr.'
+    description: 'City Councilor, 8th Sangguniang Panlungsod (2025–2028)'
+  - name: 'Hon. Elena Armenton-Xie'
+    description: 'City Councilor, 8th Sangguniang Panlungsod (2025–2028)'
+  - name: 'Hon. Vivian Canama'
+    description: 'City Councilor, 8th Sangguniang Panlungsod (2025–2028)'
+  - name: 'Hon. Jacinto "Jingleboy" Lepiten Jr.'
+    description: 'City Councilor, 8th Sangguniang Panlungsod (2025–2028)'
+  - name: 'Hon. Bienvenido "Dodong" Gulane II'
+    description: 'City Councilor, 8th Sangguniang Panlungsod (2025–2028)'
+  - name: 'Hon. Lyndon Acusar'
+    description: 'City Councilor, 8th Sangguniang Panlungsod (2025–2028)'
+  - name: 'Hon. Santiago "Sonny" Oliamot'
+    description: 'City Councilor, 8th Sangguniang Panlungsod (2025–2028)'
+  - name: 'Hon. Raul Ursal'
+    description: 'City Councilor, 8th Sangguniang Panlungsod (2025–2028)'
+  - name: 'Hon. Joseph "Tata" Sevilla'
+    description: 'City Councilor, 8th Sangguniang Panlungsod (2025–2028)'

@@ -1,0 +1,54 @@
+{
+  "site_name": "BetterBogo — Dakbayan sa Bogo, Sugbo",
+  "site_description": "Portal sa komunidad alang sa publikong impormasyon ug serbisyo sa Dakbayan sa Bogo, Sugbo",
+  "hero": {
+    "title": "Maayong Pag-abot sa BetterBogo",
+    "subtitle": "Usa ka portal nga gipadagan sa komunidad alang sa mga serbisyong publiko, opisyales sa dakbayan, listahan sa 29 ka barangay, ug impormasyon sa Dakbayan sa Bogo, Sugbo.",
+    "nationalId": "National ID",
+    "birthCertificate": "Sertipiko sa Pagkatawo",
+    "businessRegistration": "Rehistrasyon sa Negosyo"
+  },
+  "services": {
+    "title": "Mga Serbisyo ug Impormasyon",
+    "governmentServices": "Mga Serbisyo sa Kagamhanan",
+    "description": "Sayon nga pag-access sa mga serbisyo ug giya sa Dakbayan sa Bogo, Sugbo — panglawas, negosyo, edukasyon, tabang sosyal, ug uban pa.",
+    "viewAll": "Tan-awa Tanan nga Serbisyo",
+    "viewAllCategory": "Tan-awa Tanan"
+  },
+  "governmentActivity": {
+    "title": "Mga Kalihokan sa Kagamhanan",
+    "description": "Susiha ang Buhatan sa Mayor, 8th Sangguniang Panlungsod, 29 ka barangay, mga ordinansa, ug mga dokumento sa transparency sa Dakbayan sa Bogo."
+  },
+  "weather": {
+    "title": "Kahimtang sa Panahon"
+  },
+  "forex": {
+    "title": "Baylo sa Kuwarta"
+  },
+  "news": {
+    "title": "Bag-ong Balita ug Pahibalo"
+  },
+  "footer": {
+    "copyright": "© 2026 BetterBogo (BetterGov.ph). Bukas ug gipadagan sa komunidad nga civic portal alang sa Dakbayan sa Bogo, Sugbo."
+  },
+  "navbar": {
+    "government": "Kagamhanan",
+    "services": "Mga Serbisyo",
+    "hotlines": "Mga Hotline",
+    "holidays": "Mga Pista Opisyal",
+    "about": "Mahitungod"
+  },
+  "joinUs": {
+    "stripTitle": "Apil sa #CivicTech",
+    "stripSubtitle": "Tabang sa pagtukod og bukas nga teknolohiya alang sa Dakbayan sa Bogo, Sugbo",
+    "joinNow": "Apil Karon",
+    "discord": "Discord",
+    "bannerTitle": "Apil sa #CivicTech",
+    "bannerSubtitle": "Tabang aron mas dali makita sa publiko ang impormasyon ug serbisyo sa Dakbayan sa Bogo, Sugbo.",
+    "bannerHighlight": "Gipangulohan sa mga boluntaryo. Open source. Alang sa komunidad.",
+    "joinMovement": "Apil sa Kalihokan",
+    "or": "o",
+    "joinDiscord": "Apil sa Discord",
+    "features": "Open Data • Gipadagan sa Komunidad • Tin-aw nga Pangagamhanan"
+  }
+}

@@ -4,6 +4,7 @@ import { Globe } from 'lucide-react';
 const languages = [
   { code: 'en', name: 'English', flag: '🇺🇸' },
   { code: 'fil', name: 'Filipino', flag: '🇵🇭' },
+  { code: 'ceb', name: 'Bisaya / Sinugboanon', flag: '🇵🇭' },
 ];
 
 export default function LanguageSwitcher() {

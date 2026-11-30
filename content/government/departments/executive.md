@@ -1,165 +1,56 @@
-# Your Mayor
+# Executive Department — City of Bogo, Cebu
 
-Find out about your Mayor and Vice Mayor, including upcoming events, the Mayor's Community Assistance Program, mayoral history, and information about other historic roles in the local government unit.
-
----
-
-# Your Mayor and Vice Mayor
-
-The **Mayor** is the chief executive official of the **Local Government Unit of {GOVERNMENT_NAME}**. The Mayor is elected by residents during the **Philippine National and Local Elections**, which are held every three years.
-
-The Mayor serves as the head of the local government and is responsible for implementing programs, policies, and development initiatives approved by the **Sangguniang Panlungsod / Sangguniang Bayan (City or Municipal Council)**.
-
-The Mayor’s duties include representing the LGU during official functions, leading local development programs, overseeing city or municipal services, and ensuring that public services are effectively delivered to residents.
-
-The **current Mayor is {MAYOR}.**
-
-**Mayor {MAYOR}** was elected as **Mayor of {GOVERNMENT_NAME}** during the **{YEAR_ELECTED} National and Local Elections**.
+Learn about the City Mayor and City Vice Mayor of the **{GOVERNMENT_NAME}** (2025–2028 term), their mandates under the Local Government Code of the Philippines, and how to coordinate with the Office of the Mayor.
 
 ---
 
-## Mayor of {GOVERNMENT_NAME}
+## City Mayor and Vice Mayor (2025–2028 Term)
 
-**Image Caption**
+The **City Mayor** is the chief executive official of the **Local Government Unit of the {GOVERNMENT_NAME}** (Component City, 4th Legislative District of Cebu, Region VII / Central Visayas). The Mayor is elected by residents every three years during the Philippine National and Local Elections.
 
-Mayor of **{GOVERNMENT_NAME}**, **{MAYOR}**
+The Mayor oversees city operations, implements development programs and ordinances enacted by the **8th Sangguniang Panlungsod**, and represents the City of Bogo in provincial, regional, and national engagements.
 
----
-
-### Biography of the Mayor
-
-Mayor **{MAYOR}** has been serving the people of **{GOVERNMENT_NAME}** since **{YEAR_ELECTED}**.
-
-Mayor **{MAYOR}** is known for championing initiatives related to:
-
-- Local economic development
-- Public health and social services
-- Infrastructure and urban development
-- Community empowerment and participation
-
-Outside of official duties, Mayor **{MAYOR}** works closely with barangay leaders, civic organizations, and private sector partners to support programs that benefit the community.
+- **City Mayor:** {MAYOR}
+- **City Vice Mayor:** {VICE_MAYOR}
+- **Term:** 2025–2028
+- **Classification:** Component City, 4th Legislative District of Cebu (Central Visayas / Region VII)
+- **Population:** 90,187 across 29 barangays (2024 PSA Census)
 
 ---
 
-### Mayor's Community Assistance Program
+## Office of the City Mayor
 
-During the current term, Mayor **{MAYOR}** supports several initiatives aimed at improving the welfare of residents under the theme **"[PROGRAM THEME]"**.
+**{MAYOR}** serves as the City Mayor of the **{GOVERNMENT_NAME}** for the 2025–2028 term.
 
-Programs supported include:
+Key responsibilities of the Office of the City Mayor include:
 
-- **[PROGRAM NAME 1]** – Supporting education and youth development
-- **[PROGRAM NAME 2]** – Providing livelihood assistance to families
-- **[PROGRAM NAME 3]** – Strengthening disaster preparedness and community resilience
-
-You can read more about these initiatives on the **Mayor's Community Programs page**.
-
----
-
-# Vice Mayor
+- Implementing local development plans and executive orders
+- Overseeing City Hall departments and delivery of basic public services across all 29 barangays
+- Coordinating disaster risk reduction, emergency response, and public safety initiatives
+- Representing the City of Bogo in inter-governmental and community partnerships
 
 ---
 
-## Biography of the Vice Mayor
+## Office of the City Vice Mayor
 
-**{VICE_MAYOR}** currently serves as the **Vice Mayor of {GOVERNMENT_NAME}**.
+**{VICE_MAYOR}** serves as the City Vice Mayor of the **{GOVERNMENT_NAME}** for the 2025–2028 term.
 
-The Vice Mayor presides over the **Sangguniang Panlungsod / Sangguniang Bayan**, ensuring legislative sessions run properly and that ordinances and resolutions support the development goals of the local government.
+Key responsibilities of the Office of the City Vice Mayor include:
 
-Vice Mayor **{VICE_MAYOR}** was elected during the **{YEAR_ELECTED} National and Local Elections**.
-
-Vice Mayor **{VICE_MAYOR}** supports initiatives focused on:
-
-- community welfare
-- legislative development
-- economic and social progress
+- Serving as Presiding Officer of the **8th Sangguniang Panlungsod** (City Council)
+- Signing all warrants drawn on the city treasury for expenditures appropriated for the Sangguniang Panlungsod
+- Assuming the duties of Acting Mayor when the City Mayor is temporarily unable to perform official functions, in accordance with Philippine local government law
 
 ---
 
-# About the Office of the Vice Mayor
+## Contact Information
 
-The **Vice Mayor** performs legislative functions and presides over meetings of the **City or Municipal Council**.
+> **Data Verification Notice:** BetterBogo only publishes contact details verified directly from official City of Bogo sources (`cityofbogocebu.gov.ph`) or primary agencies. Unverified office details remain marked `To be verified`.
 
-When the Mayor is unable to perform official duties due to travel, illness, or other official commitments, the **Vice Mayor assumes responsibilities as Acting Mayor**, in accordance with Philippine local government laws.
-
-The Vice Mayor may also represent the city or municipality in official functions, civic ceremonies, and community events when designated by the Mayor.
-
----
-
-# Invite the Mayor to Your Event
-
-Residents, organizations, and institutions may invite the Mayor to attend official community activities such as:
-
-- community celebrations
-- school programs
-- civic ceremonies
-- government events
-
-To request the Mayor’s attendance, please submit a formal invitation to the **Office of the Mayor**.
-
-Required information:
-
-- Name of organization
-- Event title
-- Date and time
-- Event location
-- Contact person and details
-
----
-
-# Mayor's Events and News
-
-Stay updated with the latest activities of the Mayor, including:
-
-- community visits
-- project launches
-- public consultations
-- official ceremonies
-
-Updates will be posted regularly on the **official website and social media channels of {GOVERNMENT_NAME}**.
-
----
-
-# Mayoral History and Key Facts
-
-The Office of the Mayor plays a vital role in guiding the development of **{GOVERNMENT_NAME}**.
-
-Key responsibilities include:
-
-- implementing local development plans
-- overseeing local government operations
-- managing emergency and disaster response
-- representing the LGU in regional and national engagements
-
-A historical list of previous mayors and key milestones of the city or municipality can be found on the **Mayoral History page**.
-
----
-
-# Other Historic Roles in the LGU
-
-The local government also recognizes other important civic and ceremonial roles that have contributed to the history of **{GOVERNMENT_NAME}**, including:
-
-- former municipal presidents
-- distinguished public servants
-- honorary community leaders
-
-These roles reflect the legacy of leadership and public service within the community.
-
----
-
-# Contact the Mayor's Office
-
-**Office of the Mayor**
-City/Municipal Hall of **{GOVERNMENT_NAME}**
-
-**Address:**
-[STREET ADDRESS]
-[CITY / PROVINCE / POSTAL CODE]
-
-**Telephone:**
-[PHONE NUMBER]
-
-**Email:**
-[EMAIL ADDRESS]
-
-**Website:**
-[OFFICIAL WEBSITE URL]
+- **City Hall Address:** New Bogo City Hall Compound, Buac, Brgy. Cayang, Bogo City, Cebu 6010
+- **City Hall Hotline / Trunkline:** (032) 260-5310 / (032) 260-5311
+- **Official City Website:** [cityofbogocebu.gov.ph](https://cityofbogocebu.gov.ph)
+- **Citizen's Charter:** [cityofbogocebu.gov.ph/citizens-charter](https://cityofbogocebu.gov.ph/citizens-charter/)
+- **Office of the Mayor Email:** To be verified
+- **Official Facebook Page:** To be verified
+- **CDRRMO / PNP Bogo / BFP Bogo / Cebu Provincial Hospital – Bogo City:** To be verified (for immediate emergencies, dial **911**)

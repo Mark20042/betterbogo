@@ -32,12 +32,20 @@ export const footerNavigation = {
     {
       title: 'About',
       links: [
-        { label: 'About the Portal', href: '/about' },
-        // { label: 'Privacy Policy', href: '/privacy' },
-        // { label: 'Terms of Use', href: '/terms' },
+        { label: 'About BetterBogo', href: '/about' },
         { label: 'Accessibility', href: '/accessibility' },
-        { label: 'Contact Us', href: '/about' },
-        { label: 'Community Discord', href: '/discord' },
+        {
+          label: 'Official Bogo City Website',
+          href: 'https://cityofbogocebu.gov.ph',
+        },
+        {
+          label: "Citizen's Charter",
+          href: 'https://cityofbogocebu.gov.ph/citizens-charter/',
+        },
+        {
+          label: 'BetterBogo on GitHub',
+          href: 'https://github.com/seven-err/betterbogo',
+        },
       ],
     },
     {
@@ -50,30 +58,36 @@ export const footerNavigation = {
             label: category.category,
             href: `/services/${category.slug}`,
           })),
-        { label: 'Hotlines', href: '/philippines/hotlines' },
-        { label: 'Holidays', href: '/philippines/holidays' },
+        {
+          label: 'Disaster Preparedness',
+          href: '/services/disaster-preparedness',
+        },
       ],
     },
     {
       title: 'Government',
       links: [
-        { label: 'Open Data', href: 'https://data.gov.ph' },
-        { label: 'Freedom of Information', href: 'https://www.foi.gov.ph' },
         {
-          label: 'Contact Center',
-          href: 'https://contactcenterngbayan.gov.ph',
+          label: 'Executive Department',
+          href: '/government/departments/executive',
         },
         {
-          label: 'Official Gazette',
-          href: 'https://www.officialgazette.gov.ph',
+          label: '8th Sangguniang Panlungsod',
+          href: '/government/departments/legislative',
+        },
+        {
+          label: '29 Barangays',
+          href: '/government/departments/barangays',
+        },
+        { label: 'Open Data PH', href: 'https://data.gov.ph' },
+        { label: 'Freedom of Information', href: 'https://www.foi.gov.ph' },
+        {
+          label: 'BetterGov.ph',
+          href: 'https://bettergov.ph',
         },
       ],
     },
   ],
-  socialLinks: [
-    { label: 'Facebook', href: 'https://facebook.com/govph' },
-    { label: 'Twitter', href: 'https://twitter.com/govph' },
-    { label: 'Instagram', href: 'https://instagram.com/govph' },
-    { label: 'YouTube', href: 'https://youtube.com/govph' },
-  ],
+  // Add verified official Bogo City social media links once confirmed
+  socialLinks: [] as { label: string; href: string }[],
 };

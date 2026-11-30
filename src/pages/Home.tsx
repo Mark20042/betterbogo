@@ -8,8 +8,8 @@ const Home: React.FC = () => {
     <>
       <SEO
         title="Home"
-        description="Official website of your local government. Access government services, information, and resources."
-        keywords="government, local government, services, public services, civic services"
+        description="Community-powered civic portal for the City of Bogo, Cebu (Region VII). Access local government services, officials, and barangay information."
+        keywords="Bogo City, City of Bogo, Cebu, BetterBogo, BetterGov.ph, Region VII, local government, public services"
       />
       <main className="flex-grow">
         <Hero />

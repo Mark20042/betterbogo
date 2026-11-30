@@ -11,7 +11,7 @@ import { mainNavigation } from '../../data/navigation';
 import type { LanguageType } from '../../types/index';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
-import { LANGUAGES } from '../../i18n/languages';
+import { ACTIVE_LANGUAGES } from '../../i18n/languages';
 import { isMeilisearchEnabled } from '../../lib/meilisearch';
 import Container from '../ui/Container';
 
@@ -75,13 +75,13 @@ const Navbar: React.FC = () => {
 
   const languageSelect = (className: string) => (
     <select
-      value={i18n.language}
+      value={i18n.resolvedLanguage ?? i18n.language}
       onChange={e => changeLanguage(e.target.value as LanguageType)}
       aria-label="Language"
       className={className}
     >
-      {Object.entries(LANGUAGES).map(([code, lang]) => (
-        <option key={code} value={code} className="text-ed-ink">
+      {ACTIVE_LANGUAGES.map(lang => (
+        <option key={lang.code} value={lang.code} className="text-ed-ink">
           {lang.nativeName}
         </option>
       ))}
@@ -133,7 +133,7 @@ const Navbar: React.FC = () => {
               aria-hidden
             />
             <span className="font-display text-xl font-bold leading-tight tracking-[-0.01em] text-ed-ink max-md:text-lg">
-              {import.meta.env.VITE_GOVERNMENT_NAME}
+              {import.meta.env.VITE_GOVERNMENT_NAME || 'City of Bogo, Cebu'}
             </span>
           </Link>
           <p className="eyebrow hidden max-w-[300px] border-l border-ed-rule pl-6 text-[10px] leading-tight tracking-[0.16em] text-ed-ink-3 xl:block">
@@ -198,7 +198,7 @@ const Navbar: React.FC = () => {
             </div>
           ))}
           <Link to="/about" className={navLinkClass}>
-            About
+            {t('navbar.about', 'About')}
           </Link>
         </Container>
       </nav>
@@ -251,7 +251,7 @@ const Navbar: React.FC = () => {
             )
           )}
           <Link to="/about" onClick={closeMenu} className={mobileLinkClass}>
-            About
+            {t('navbar.about', 'About')}
           </Link>
           {isMeilisearchEnabled && (
             <Link to="/search" onClick={closeMenu} className={mobileLinkClass}>

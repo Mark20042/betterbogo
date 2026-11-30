@@ -11,17 +11,16 @@
     "home": "Home",
     "about": "About",
     "services": "Services",
-    "contact": "Contact",
-    "login": "Login",
-    "register": "Register"
+    "government": "Government",
+    "contact": "Contact"
   },
   "hero": {
-    "title": "Better Local Government",
-    "subtitle": "Transforming communities through digital innovation",
-    "cta": "Get Started"
+    "title": "City of Bogo, Cebu",
+    "subtitle": "Community-powered civic portal for public services, city officials, and barangay information",
+    "cta": "Explore Services"
   },
   "footer": {
-    "copyright": "© 2026 Better Local Government. All rights reserved.",
+    "copyright": "© 2026 BetterBogo (BetterGov.ph). Community-maintained civic portal for Bogo City, Cebu.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service"
   }

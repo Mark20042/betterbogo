@@ -1,0 +1,27 @@
+{
+  "common": {
+    "welcome": "Maayong Pag-abot",
+    "home": "Sinugdanan",
+    "about": "Mahitungod",
+    "contact": "Kontaka Kami",
+    "services": "Mga Serbisyo",
+    "language": "Pinulongan"
+  },
+  "navigation": {
+    "home": "Sinugdanan",
+    "about": "Mahitungod",
+    "services": "Mga Serbisyo",
+    "government": "Kagamhanan",
+    "contact": "Kontaka Kami"
+  },
+  "hero": {
+    "title": "Dakbayan sa Bogo, Sugbo",
+    "subtitle": "Civic portal sa komunidad alang sa mga serbisyong publiko, opisyales sa dakbayan, ug impormasyon sa barangay",
+    "cta": "Susiha ang mga Serbisyo"
+  },
+  "footer": {
+    "copyright": "© 2026 BetterBogo (BetterGov.ph). Gipadagan sa komunidad nga civic portal alang sa Dakbayan sa Bogo, Sugbo.",
+    "privacy": "Polisiya sa Pribasiya",
+    "terms": "Mga Termino sa Serbisyo"
+  }
+}

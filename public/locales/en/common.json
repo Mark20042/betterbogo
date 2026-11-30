@@ -1,9 +1,9 @@
 {
-  "site_name": "Lapu Lapu City Portal",
-  "site_description": "A community-run portal for the Lapu Lapu City",
+  "site_name": "BetterBogo — City of Bogo, Cebu",
+  "site_description": "A community-run civic portal for the City of Bogo, Cebu",
   "hero": {
-    "title": "Welcome to BetterGov.ph",
-    "subtitle": "A community-run portal to find information of the Lapu Lapu City Government",
+    "title": "Welcome to BetterBogo",
+    "subtitle": "A community-run portal for public services, city officials, barangay directories, and civic information in the City of Bogo, Cebu.",
     "nationalId": "National ID",
     "birthCertificate": "Birth Certificate",
     "businessRegistration": "Business Registration"
@@ -11,13 +11,13 @@
   "services": {
     "title": "Services & Information",
     "governmentServices": "Government Services",
-    "description": "Access official government services quickly and easily. Find what you need for citizenship, business, education, and more.",
+    "description": "Access local government services and public guides for the City of Bogo, Cebu — covering health, business, education, social welfare, and more.",
     "viewAll": "View All Services",
     "viewAllCategory": "View All"
   },
   "governmentActivity": {
     "title": "Government Activity",
-    "description": "Stay updated with the latest government activities and announcements."
+    "description": "Explore the Executive Department, 8th Sangguniang Panlungsod, 29 barangays, ordinances, and transparency documents of Bogo City."
   },
   "weather": {
     "title": "Weather Updates"
@@ -29,25 +29,26 @@
     "title": "Latest News & Updates"
   },
   "footer": {
-    "copyright": "© 2025 BetterGov. All content is public domain unless otherwise specified."
+    "copyright": "© 2026 BetterBogo (BetterGov.ph). Community-maintained open-source civic portal for Bogo City, Cebu."
   },
   "navbar": {
     "government": "Government",
     "services": "Services",
     "hotlines": "Hotlines",
-    "holidays": "Holidays"
+    "holidays": "Holidays",
+    "about": "About"
   },
   "joinUs": {
-    "stripTitle": "🚀 Join the #CivicTech Revolution",
-    "stripSubtitle": "Help build the future of the Philippines and governance through technology",
+    "stripTitle": "Join the #CivicTech Revolution",
+    "stripSubtitle": "Help build open civic technology for Bogo City, Cebu and the Philippines",
     "joinNow": "Join Now",
     "discord": "Discord",
     "bannerTitle": "Join the #CivicTech Revolution",
-    "bannerSubtitle": "Help build the future of the Philippines and governance through technology.",
+    "bannerSubtitle": "Help improve public access to Bogo City, Cebu information through open-source civic tech.",
     "bannerHighlight": "Volunteer-led. Open source. Community-driven.",
     "joinMovement": "Join Our Movement",
     "or": "or",
     "joinDiscord": "Join Discord",
-    "features": "🚀 Infrastructure • 💡 Mentorship • 🤝 Community • 🏢 Office Space"
+    "features": "Open Data • Community Maintained • Transparent Governance"
   }
 }

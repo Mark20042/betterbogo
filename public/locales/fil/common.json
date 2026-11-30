@@ -1,0 +1,54 @@
+{
+  "site_name": "BetterBogo — Lungsod ng Bogo, Cebu",
+  "site_description": "Isang community-run na portal ng impormasyon para sa Lungsod ng Bogo, Cebu",
+  "hero": {
+    "title": "Maligayang Pagdating sa BetterBogo",
+    "subtitle": "Isang community-run na portal para sa mga serbisyong publiko, opisyal ng lungsod, direktoryo ng 29 barangay, at impormasyon ng Lungsod ng Bogo, Cebu.",
+    "nationalId": "National ID",
+    "birthCertificate": "Sertipiko ng Kapanganakan",
+    "businessRegistration": "Rehistrasyon ng Negosyo"
+  },
+  "services": {
+    "title": "Mga Serbisyo at Impormasyon",
+    "governmentServices": "Mga Serbisyo ng Pamahalaan",
+    "description": "Madaling i-access ang mga serbisyong publiko at gabay sa Lungsod ng Bogo, Cebu — kalusugan, negosyo, edukasyon, tulong panlipunan, at iba pa.",
+    "viewAll": "Tingnan Lahat ng Serbisyo",
+    "viewAllCategory": "Tingnan Lahat"
+  },
+  "governmentActivity": {
+    "title": "Mga Gawain ng Pamahalaan",
+    "description": "Tuklasin ang Tanggapan ng Alkalde, 8th Sangguniang Panlungsod, 29 barangay, ordinansa, at mga dokumentong pang-transparency ng Lungsod ng Bogo."
+  },
+  "weather": {
+    "title": "Ulat Panahon"
+  },
+  "forex": {
+    "title": "Palitan ng Salapi"
+  },
+  "news": {
+    "title": "Pinakabagong Balita at Anunsyo"
+  },
+  "footer": {
+    "copyright": "© 2026 BetterBogo (BetterGov.ph). Bukas at community-maintained na civic portal para sa Lungsod ng Bogo, Cebu."
+  },
+  "navbar": {
+    "government": "Pamahalaan",
+    "services": "Mga Serbisyo",
+    "hotlines": "Mga Hotline",
+    "holidays": "Mga Pista Opisyal",
+    "about": "Tungkol"
+  },
+  "joinUs": {
+    "stripTitle": "Sumali sa #CivicTech",
+    "stripSubtitle": "Tumulong sa pagbuo ng bukas na teknolohiyang sibiko para sa Lungsod ng Bogo, Cebu",
+    "joinNow": "Sumali Ngayon",
+    "discord": "Discord",
+    "bannerTitle": "Sumali sa #CivicTech",
+    "bannerSubtitle": "Tumulong upang mas mapadali ang pag-access ng publiko sa impormasyon ng Lungsod ng Bogo, Cebu.",
+    "bannerHighlight": "Pinamumunuan ng mga boluntaryo. Open source. Para sa komunidad.",
+    "joinMovement": "Sumali sa Kilusan",
+    "or": "o",
+    "joinDiscord": "Sumali sa Discord",
+    "features": "Open Data • Pinangangasiwaan ng Komunidad • Bukas na Pamamahala"
+  }
+}

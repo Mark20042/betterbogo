@@ -33,16 +33,18 @@ const Services: React.FC = () => {
   }, [category, categoryData]);
 
   if (!category) {
+    const govName =
+      import.meta.env.VITE_GOVERNMENT_NAME || 'City of Bogo, Cebu';
     return (
       <>
         <SEO
           title="Services"
-          description={`All services provided by the ${import.meta.env.VITE_GOVERNMENT_NAME} government. Find what you need for citizenship, business, education, and more.`}
-          keywords="government services, public services, local government, civic services"
+          description={`Public services and guides for residents and businesses of the ${govName}.`}
+          keywords="Bogo City, Cebu, government services, public services, local government"
         />
         <ServicesSection
-          title={`All local government services`}
-          description={`All services provided by the ${import.meta.env.VITE_GOVERNMENT_NAME} government. Find what you need for citizenship, business, education, and more.`}
+          title="All local government services"
+          description={`Public services and guides for residents and businesses of the ${govName}.`}
         />
       </>
     );

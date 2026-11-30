@@ -1,26 +1,22 @@
-# Local Government Activity Data
-# This file contains all the local government activity data for the local government portal
-# Non-technical users can easily edit this file to add, remove, or modify local government activity
+# Local Government Activity Data — City of Bogo, Cebu
+# Component City, 4th Legislative District of Cebu (Region VII / Central Visayas)
+# Population: 90,187 across 29 barangays (2024 PSA Census)
 
 categories:
   - category: 'Departments'
     slug: 'departments'
-    description: 'Explore local government departments, agencies, and offices with their mandates, services, and contact details.'
+    description: 'Explore the Executive Department, 8th Sangguniang Panlungsod, 29 barangays, and City Hall offices of the City of Bogo, Cebu.'
     icon: 'Building2'
     subcategories:
       - name: 'Executive Department'
         slug: 'executive'
-      - name: 'Legislative Department'
+      - name: 'Legislative Department (8th Sangguniang Panlungsod)'
         slug: 'legislative'
-      - name: 'Department of Education'
-        slug: 'department-of-education'
-      - name: 'Department of Health'
-        slug: 'department-of-health'
-      - name: 'Department of Transportation'
-        slug: 'department-of-transportation'
+      - name: '29 Barangays of Bogo City'
+        slug: 'barangays'
   - category: 'News'
     slug: 'news'
-    description: 'Stay informed with the latest local government news, announcements, and policy updates.'
+    description: 'Stay informed with the latest City of Bogo news, public advisories, and official announcements.'
     icon: 'Newspaper'
     subcategories:
       - name: 'News'
@@ -29,16 +25,16 @@ categories:
         slug: 'announcements'
   - category: 'Guides and Regulations'
     slug: 'guides-and-regulations'
-    description: 'Access guidelines, rules, regulations, and step-by-step instructions for local government processes.'
+    description: 'Access step-by-step guides, Sangguniang Panlungsod ordinances, resolutions, and local regulations.'
     icon: 'Book'
     subcategories:
       - name: 'Guides'
         slug: 'guides'
-      - name: 'Regulations'
+      - name: 'Ordinances & Regulations'
         slug: 'regulations'
   - category: 'Reports and Statistics'
     slug: 'reports-and-statistics'
-    description: 'Access local government reports, statistical data, and performance metrics.'
+    description: 'Access Bogo City demographic data (90,187 residents, 2024 PSA Census), public reports, and performance metrics.'
     icon: 'ChartBar'
     subcategories:
       - name: 'Reports'
@@ -47,14 +43,14 @@ categories:
         slug: 'statistics'
   - category: 'Public Consultations'
     slug: 'public-consultations'
-    description: 'Participate in public consultations and provide feedback on local government decisions.'
+    description: 'Participate in public consultations and share civic feedback on Bogo City initiatives and policies.'
     icon: 'MessagesSquare'
     subcategories:
       - name: 'Public Consultations'
         slug: 'public-consultations'
   - category: 'Transparency Documents'
     slug: 'transparency-documents'
-    description: 'Access Freedom of Information releases and transparency documents for local government accountability.'
+    description: 'Access Freedom of Information releases, budgets, procurement records, and transparency documents for Bogo City.'
     icon: 'FileText'
     subcategories:
       - name: 'Transparency Documents'

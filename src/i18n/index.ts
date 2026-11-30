@@ -4,6 +4,7 @@ import { initReactI18next } from 'react-i18next';
 // Import translation files
 import en from './locales/en.json';
 import fil from './locales/fil.json';
+import ceb from './locales/ceb.json';
 
 const resources = {
   en: {
@@ -11,6 +12,9 @@ const resources = {
   },
   fil: {
     translation: fil,
+  },
+  ceb: {
+    translation: ceb,
   },
 };
 
