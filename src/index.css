@@ -6,43 +6,54 @@
 @import '@bettergov/kapwa/styles';
 
 /*
- * BetterGov.ph brand tokens — https://bettergov.ph/design
- * Ink, paper, one blue — and a red held in reserve.
+ * City of Bogo brand tokens — drawn from the seal in src/assets/bogo_city_logo.webp.
+ * Ink, paper, one blue — and the seal's yellow and red held in reserve.
  * Token names mirror the upstream BetterGov.ph design system (ed-*).
+ *
+ * Contrast on white (WCAG AA needs 4.5:1 for body text):
+ *   ed-ink 12.9:1 · ed-ink-2 9.2:1 · ed-ink-3 11.8:1
+ *   ed-navy 7.5:1 · ed-navy-2 9.0:1 (white on it) · ed-red 5.4:1
+ *   ed-seal on ed-navy-2 7.9:1 · ed-ink on ed-seal 11.3:1
  */
 @theme {
-  /* Ink — headings and primary text */
-  --color-ed-ink: #0c1b33;
-  --color-ed-ink-2: #2b3a55;
-  --color-ed-ink-3: #252629;
-  --color-ed-ink-4: #8a95aa;
+  /* Ink — seal navy, pressed dark. Titles and primary text */
+  --color-ed-ink: #0b3357;
+  /* Subheaders, ledes and body copy — a step lighter than the titles */
+  --color-ed-ink-2: #2c4a66;
+  --color-ed-ink-3: #1e3a52;
+  --color-ed-ink-4: #6b8299;
 
   /* Rules — borders and dividers */
-  --color-ed-rule: #dbe3ef;
-  --color-ed-rule-strong: #9fb2cc;
+  --color-ed-rule: #d6e2ee;
+  --color-ed-rule-strong: #9fb6cc;
 
   /* Paper — most of every page is paper */
   --color-ed-paper: #ffffff;
-  --color-ed-paper-2: #f4f7fc;
-  --color-ed-paper-3: #e6ecf5;
+  --color-ed-paper-2: #f2f7fb;
+  --color-ed-paper-3: #e2edf5;
 
-  /* Republic Blue — the only interactive colour */
-  --color-ed-navy: #0b4fd9;
+  /* Seal Blue — the only interactive colour: links, CTAs, focus */
+  --color-ed-navy: #12578f;
   /* Band Navy — hero and masthead bands, flat, never a gradient */
-  --color-ed-navy-2: #0a44bd;
-  --color-ed-navy-ink: #08286e;
-  --color-ed-navy-tint: #e8efff;
+  --color-ed-navy-2: #0f4b7d;
+  --color-ed-navy-ink: #0a3557;
+  --color-ed-navy-tint: #e7f0f8;
 
   /* Alert Red — urgency only: advisories and emergencies */
-  --color-ed-red: #c8102e;
-  --color-ed-red-ink: #8c0a20;
+  --color-ed-red: #d21b22;
+  --color-ed-red-ink: #99161b;
 
   /* Rare editorial accents — never interactive */
   --color-ed-sage: #4a6b5a;
-  --color-ed-gold: #b8893a;
+  --color-ed-gold: #8a6a16;
+  /* Seal Yellow — the accent: hero eyebrows, highlights. Pair with ed-ink */
+  --color-ed-seal: #fef62c;
 
-  /* Figtree speaks. Inter works. Mono labels. */
-  --font-display: 'Figtree', ui-sans-serif, sans-serif;
+  /* Text that sits on a band. Flips with the colour combination below. */
+  --color-ed-on-band: #ffffff;
+
+  /* Manrope speaks and works. Mono labels. */
+  --font-display: 'Manrope', ui-sans-serif, sans-serif;
 
   --container-page: 94rem; /* matches bettergov.ph max-w-page */
 
@@ -68,6 +79,57 @@
       opacity: 1;
     }
   }
+}
+
+/*
+ * ---------------------------------------------------------------------------
+ * Combination B — "Leaf Green forward"
+ * ---------------------------------------------------------------------------
+ * The canopy carries the page instead of the ring. Leaf Green #496930 becomes
+ * the ground of the masthead, Deep Fir #23360F becomes the ink, links are the
+ * same green pressed until they clear AA, and Seal Yellow stays the accent on
+ * top of the green at 5.5:1 — the seal's two largest areas, in the order the
+ * artwork itself stacks them.
+ *
+ * No component changes are needed; they all style from these tokens.
+ * This is the shipped combination: index.html puts data-combination on <html>.
+ * Remove that attribute to return to Combination A.
+ *
+ * Contrast:
+ *   ed-ink on white 13.1:1 · ed-ink-2 on white 9.0:1
+ *   Seal White on the band 6.1:1 · ed-navy on white 7.3:1
+ *   ed-seal (yellow) on the band 5.5:1 · white on footer 13.1:1
+ */
+:root[data-combination='leaf-green'] {
+  --color-ed-ink: #23360f;
+  --color-ed-ink-2: #3b4f26;
+  --color-ed-ink-3: #2e421c;
+  --color-ed-ink-4: #7d8a6a;
+
+  --color-ed-rule: #dce3c6;
+  --color-ed-rule-strong: #b4c094;
+
+  --color-ed-paper: #ffffff;
+  --color-ed-paper-2: #f1f5e9;
+  --color-ed-paper-3: #e3ebd5;
+
+  /* Links, CTAs, focus — Leaf Green pressed until it clears AA on white */
+  --color-ed-navy: #3e5f28;
+  /* Band — the canopy, Leaf Green, under Seal White type */
+  --color-ed-navy-2: #496930;
+  /* Footer — Deep Fir closes the page */
+  --color-ed-navy-ink: #23360f;
+  --color-ed-navy-tint: #eaf1df;
+
+  --color-ed-red: #d21b22;
+  --color-ed-red-ink: #99161b;
+
+  --color-ed-sage: #4a6b5a;
+  --color-ed-gold: #7a5c0c;
+  /* Seal Yellow stays the accent; on the green band it reads at 5.5:1 */
+  --color-ed-seal: #fef62c;
+
+  --color-ed-on-band: #fafcfc;
 }
 
 @theme inline {

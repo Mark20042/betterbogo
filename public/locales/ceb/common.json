@@ -12,12 +12,30 @@
     "title": "Mga Serbisyo ug Impormasyon",
     "governmentServices": "Mga Serbisyo sa Kagamhanan",
     "description": "Sayon nga pag-access sa mga serbisyo ug giya sa Dakbayan sa Bogo, Sugbo — panglawas, negosyo, edukasyon, tabang sosyal, ug uban pa.",
+    "label": "Mga Serbisyo",
     "viewAll": "Tan-awa Tanan nga Serbisyo",
     "viewAllCategory": "Tan-awa Tanan"
   },
   "governmentActivity": {
+    "label": "Kagamhanan",
     "title": "Mga Kalihokan sa Kagamhanan",
     "description": "Susiha ang Buhatan sa Mayor, 8th Sangguniang Panlungsod, 29 ka barangay, mga ordinansa, ug mga dokumento sa transparency sa Dakbayan sa Bogo."
+  },
+  "barangays": {
+    "label": "Mga Barangay · 29",
+    "title": "Ilailaha ang matag barangay.",
+    "description": "Gikan sa poblacion ngadto sa baybayon. I-hover o pilion ang usa ka barangay sa mapa aron makita ang impormasyon niini.",
+    "mapLabel": "Mapa sa 29 ka barangay sa Dakbayan sa Bogo",
+    "cardEyebrow": "Barangay sa Dakbayan sa Bogo",
+    "classification": "Klasipikasyon",
+    "psgc": "PSGC (2011)",
+    "hall": "Barangay hall",
+    "hallPending": "Hotline — i-verify pa",
+    "poblacion": "Poblacion",
+    "barangay": "Barangay",
+    "viewOnMaps": "Tan-awa sa Google Maps",
+    "directory": "Listahan sa barangay",
+    "source": "Mga utlanan: PSA / NAMRIA barangay shapefile (2011) pinaagi sa philippines-psgc-shapefiles. Gipasimple nga mapa alang sa pagsusi, dili alang sa pagtino sa legal nga utlanan."
   },
   "weather": {
     "title": "Kahimtang sa Panahon"

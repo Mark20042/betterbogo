@@ -29,7 +29,7 @@ export default function SectionHeader({
             </span>
           )}
           {label && (
-            <span className="eyebrow tracking-[0.2em] text-ed-ink-3">
+            <span className="eyebrow tracking-[0.2em] text-ed-navy">
               {label}
             </span>
           )}

@@ -18,7 +18,7 @@ export default function GovernmentActivitySection({
   return (
     <Section id="government" tone="tint">
       <SectionHeader
-        label="Government"
+        label={t('governmentActivity.label')}
         title={title || t('governmentActivity.title')}
         description={description || t('governmentActivity.description')}
       />

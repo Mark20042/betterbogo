@@ -1,15 +1,10 @@
 import React from 'react';
-import {
-  Facebook,
-  Twitter,
-  Instagram,
-  Youtube,
-  CheckCircle2,
-} from 'lucide-react';
+import { Facebook, Twitter, Instagram, Youtube } from 'lucide-react';
 import { footerNavigation } from '../../data/navigation';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import Container from '../ui/Container';
+import logo from '../../assets/bogo_city_logo.webp';
 
 const linkClass =
   'text-white/80 no-underline transition-colors hover:text-white hover:underline';
@@ -38,7 +33,12 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 gap-10 border-b border-white/10 pb-12 md:grid-cols-2 lg:grid-cols-[2fr_repeat(3,1fr)] max-md:gap-8 max-md:pb-8">
           <div>
             <div className="flex items-center gap-3">
-              <CheckCircle2 className="h-10 w-10 text-white" aria-hidden />
+              <img
+                src={logo}
+                alt=""
+                aria-hidden
+                className="h-10 w-auto shrink-0"
+              />
               <div>
                 <div className="font-display text-lg font-bold text-white">
                   {t('site_name')}

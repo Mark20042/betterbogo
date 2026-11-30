@@ -1,9 +1,9 @@
 {
-  "site_name": "BetterBogo — City of Bogo, Cebu",
-  "site_description": "A community-run civic portal for the City of Bogo, Cebu",
+  "site_name": "BetterBogo — City of Bogo",
+  "site_description": "A community-run civic portal for the City of Bogo",
   "hero": {
     "title": "Welcome to BetterBogo",
-    "subtitle": "A community-run portal for public services, city officials, barangay directories, and civic information in the City of Bogo, Cebu.",
+    "subtitle": "A community-run portal for public services, city officials, barangay directories, and civic information in the City of Bogo.",
     "nationalId": "National ID",
     "birthCertificate": "Birth Certificate",
     "businessRegistration": "Business Registration"
@@ -12,12 +12,30 @@
     "title": "Services & Information",
     "governmentServices": "Government Services",
     "description": "Access local government services and public guides for the City of Bogo, Cebu — covering health, business, education, social welfare, and more.",
+    "label": "Services",
     "viewAll": "View All Services",
     "viewAllCategory": "View All"
   },
   "governmentActivity": {
+    "label": "Government",
     "title": "Government Activity",
     "description": "Explore the Executive Department, 8th Sangguniang Panlungsod, 29 barangays, ordinances, and transparency documents of Bogo City."
+  },
+  "barangays": {
+    "label": "Barangays · 29",
+    "title": "Get to know every barangay.",
+    "description": "From the poblacion out to the coast. Hover or select a barangay on the map to open its profile.",
+    "mapLabel": "Map of the 29 barangays of the City of Bogo",
+    "cardEyebrow": "Barangay of Bogo City",
+    "classification": "Classification",
+    "psgc": "PSGC (2011)",
+    "hall": "Barangay hall",
+    "hallPending": "Hotline to be verified",
+    "poblacion": "Poblacion",
+    "barangay": "Barangay",
+    "viewOnMaps": "View on Google Maps",
+    "directory": "Barangay directory",
+    "source": "Boundaries: PSA / NAMRIA barangay shapefile (2011) via philippines-psgc-shapefiles. Simplified map for exploration, not for determining legal boundaries."
   },
   "weather": {
     "title": "Weather Updates"

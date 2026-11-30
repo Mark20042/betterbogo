@@ -7,6 +7,7 @@ import type { SearchHit } from '../lib/meilisearch';
 import Container from '../components/ui/Container';
 import Badge from '../components/ui/Badge';
 import Notice from '../components/ui/Notice';
+import SEO from '../components/SEO';
 
 export default function Search() {
   const [query, setQuery] = useQueryState('q', { defaultValue: '' });
@@ -44,13 +45,18 @@ export default function Search() {
 
   return (
     <main className="flex-grow">
-      <section className="bg-ed-navy-2 py-12 text-white md:py-16">
+      <SEO
+        title="Search"
+        description="Search services, departments and public information for the City of Bogo, Cebu."
+        noIndex
+      />
+      <section className="bg-ed-navy-2 py-12 text-ed-on-band md:py-16">
         <Container>
-          <p className="eyebrow text-white/75">Search</p>
-          <h1 className="mt-4 font-display text-[clamp(32px,5vw,56px)] font-bold leading-none tracking-[-0.02em] text-white">
+          <p className="eyebrow text-ed-on-band/75">Search</p>
+          <h1 className="mt-4 font-display text-[clamp(32px,5vw,56px)] font-bold leading-none tracking-[-0.02em] text-ed-on-band">
             Find a service or office
           </h1>
-          <div className="mt-8 flex max-w-2xl items-center border-[1.5px] border-white bg-ed-paper">
+          <div className="mt-8 flex max-w-2xl items-center border-[1.5px] border-ed-on-band bg-ed-paper">
             <SearchIcon
               className="ml-4 h-5 w-5 shrink-0 text-ed-ink-4"
               aria-hidden

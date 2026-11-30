@@ -1,12 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import {
-  X,
-  Menu,
-  ChevronDown,
-  Globe,
-  Search,
-  CheckCircle2,
-} from 'lucide-react';
+import { X, Menu, ChevronDown, Globe, Search } from 'lucide-react';
 import { mainNavigation } from '../../data/navigation';
 import type { LanguageType } from '../../types/index';
 import { Link } from 'react-router';
@@ -14,6 +7,7 @@ import { useTranslation } from 'react-i18next';
 import { ACTIVE_LANGUAGES } from '../../i18n/languages';
 import { isMeilisearchEnabled } from '../../lib/meilisearch';
 import Container from '../ui/Container';
+import logo from '../../assets/bogo_city_logo.webp';
 
 const utilityLinks = [
   { label: 'Join Us', href: 'https://bettergov.ph/join-us' },
@@ -73,6 +67,20 @@ const Navbar: React.FC = () => {
     i18n.changeLanguage(newLanguage);
   };
 
+  // Two-tone wordmark, like BetterBaguio: the first word stays ink, the place
+  // name carries the brand colour. The split sits on the last capital.
+  const governmentName = import.meta.env.VITE_GOVERNMENT_NAME || 'BetterBogo';
+  let nameBreak = governmentName.length;
+  for (let i = governmentName.length - 1; i > 0; i -= 1) {
+    const char = governmentName[i];
+    if (char !== char.toLowerCase()) {
+      nameBreak = i;
+      break;
+    }
+  }
+  const brandLead = governmentName.slice(0, nameBreak);
+  const brandName = governmentName.slice(nameBreak);
+
   const languageSelect = (className: string) => (
     <select
       value={i18n.resolvedLanguage ?? i18n.language}
@@ -94,9 +102,9 @@ const Navbar: React.FC = () => {
       className="sticky top-0 z-50 border-b border-ed-rule bg-ed-paper"
     >
       {/* Utility strip */}
-      <div className="bg-ed-navy-2 text-white">
+      <div className="bg-ed-navy-2 text-ed-on-band">
         <Container className="flex h-9 items-center justify-between gap-4">
-          <span className="eyebrow hidden text-[10px] text-white/80 md:block">
+          <span className="eyebrow hidden text-[10px] text-ed-on-band/80 md:block">
             Republic of the Philippines
           </span>
           <div className="flex min-w-0 items-center gap-5 overflow-x-auto whitespace-nowrap text-xs">
@@ -106,14 +114,14 @@ const Navbar: React.FC = () => {
                 href={link.href}
                 target="_blank"
                 rel="noreferrer"
-                className="text-white/85 no-underline hover:text-white hover:underline"
+                className="text-ed-on-band/85 no-underline hover:text-ed-on-band hover:underline"
               >
                 {link.label}
               </a>
             ))}
             <div className="hidden md:block">
               {languageSelect(
-                'border border-white/30 bg-transparent px-2 py-0.5 text-xs text-white hover:border-white focus:border-white'
+                'border border-ed-on-band/30 bg-transparent px-2 py-0.5 text-xs text-ed-on-band hover:border-ed-on-band focus:border-ed-on-band'
               )}
             </div>
           </div>
@@ -128,12 +136,35 @@ const Navbar: React.FC = () => {
             className="flex items-center gap-3 no-underline"
             onClick={closeMenu}
           >
-            <CheckCircle2
-              className="h-10 w-10 shrink-0 text-ed-navy max-md:h-8 max-md:w-8"
+            <img
+              src={logo}
+              alt=""
               aria-hidden
+              className="h-10 w-auto shrink-0 max-md:h-8"
             />
-            <span className="font-display text-xl font-bold leading-tight tracking-[-0.01em] text-ed-ink max-md:text-lg">
-              {import.meta.env.VITE_GOVERNMENT_NAME || 'City of Bogo, Cebu'}
+            <span className="font-display text-xl font-bold leading-tight tracking-[-0.01em] max-md:text-lg">
+              {brandLead && (
+                <span className="font-extrabold text-ed-ink">{brandLead}</span>
+              )}
+              <span className="relative inline-block font-bold text-ed-navy-2">
+                {brandName}
+                <svg
+                  viewBox="0 0 100 8"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                  focusable="false"
+                  className="pointer-events-none absolute inset-x-0 -bottom-[6px] h-[7px] w-full overflow-visible text-ed-seal"
+                >
+                  <path
+                    d="M2 7 C 26 2, 74 2, 98 7"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="3"
+                    strokeLinecap="round"
+                    vectorEffect="non-scaling-stroke"
+                  />
+                </svg>
+              </span>
             </span>
           </Link>
           <p className="eyebrow hidden max-w-[300px] border-l border-ed-rule pl-6 text-[10px] leading-tight tracking-[0.16em] text-ed-ink-3 xl:block">
@@ -144,7 +175,7 @@ const Navbar: React.FC = () => {
         {isMeilisearchEnabled && (
           <Link
             to="/search"
-            className="hidden h-11 items-center gap-2.5 border border-ed-navy px-5 text-sm font-medium text-ed-navy no-underline transition-colors hover:bg-ed-navy hover:text-white lg:inline-flex"
+            className="hidden h-11 items-center gap-2.5 border border-ed-navy bg-ed-navy px-5 text-sm font-medium text-white no-underline transition-colors hover:bg-ed-navy-ink hover:text-white lg:inline-flex"
           >
             <Search className="h-4 w-4" aria-hidden />
             Search

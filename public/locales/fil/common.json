@@ -1,9 +1,9 @@
 {
-  "site_name": "BetterBogo — Lungsod ng Bogo, Cebu",
-  "site_description": "Isang community-run na portal ng impormasyon para sa Lungsod ng Bogo, Cebu",
+  "site_name": "BetterBogo — Lungsod ng Bogo",
+  "site_description": "Isang community-run na portal ng impormasyon para sa Lungsod ng Bogo",
   "hero": {
     "title": "Maligayang Pagdating sa BetterBogo",
-    "subtitle": "Isang community-run na portal para sa mga serbisyong publiko, opisyal ng lungsod, direktoryo ng 29 barangay, at impormasyon ng Lungsod ng Bogo, Cebu.",
+    "subtitle": "Isang community-run na portal para sa mga serbisyong publiko, opisyal ng lungsod, direktoryo ng 29 barangay, at impormasyon ng Lungsod ng Bogo.",
     "nationalId": "National ID",
     "birthCertificate": "Sertipiko ng Kapanganakan",
     "businessRegistration": "Rehistrasyon ng Negosyo"
@@ -12,12 +12,30 @@
     "title": "Mga Serbisyo at Impormasyon",
     "governmentServices": "Mga Serbisyo ng Pamahalaan",
     "description": "Madaling i-access ang mga serbisyong publiko at gabay sa Lungsod ng Bogo, Cebu — kalusugan, negosyo, edukasyon, tulong panlipunan, at iba pa.",
+    "label": "Mga Serbisyo",
     "viewAll": "Tingnan Lahat ng Serbisyo",
     "viewAllCategory": "Tingnan Lahat"
   },
   "governmentActivity": {
+    "label": "Pamahalaan",
     "title": "Mga Gawain ng Pamahalaan",
     "description": "Tuklasin ang Tanggapan ng Alkalde, 8th Sangguniang Panlungsod, 29 barangay, ordinansa, at mga dokumentong pang-transparency ng Lungsod ng Bogo."
+  },
+  "barangays": {
+    "label": "Mga Barangay · 29",
+    "title": "Kilalanin ang bawat barangay.",
+    "description": "Mula sa poblacion hanggang sa baybayin. I-hover o piliin ang isang barangay sa mapa para makita ang impormasyon nito.",
+    "mapLabel": "Mapa ng 29 barangay ng Lungsod ng Bogo",
+    "cardEyebrow": "Barangay ng Lungsod ng Bogo",
+    "classification": "Klasipikasyon",
+    "psgc": "PSGC (2011)",
+    "hall": "Barangay hall",
+    "hallPending": "Hotline — i-verify pa",
+    "poblacion": "Poblacion",
+    "barangay": "Barangay",
+    "viewOnMaps": "Tingnan sa Google Maps",
+    "directory": "Direktoryo ng barangay",
+    "source": "Mga hangganan: PSA / NAMRIA barangay shapefile (2011) sa pamamagitan ng philippines-psgc-shapefiles. Pinapasimpleng mapa para sa paggalugad, hindi para sa pagtukoy ng legal na hangganan."
   },
   "weather": {
     "title": "Ulat Panahon"

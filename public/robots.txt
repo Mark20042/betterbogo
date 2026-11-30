@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Results pages are built from a query string; indexing them adds nothing.
+Disallow: /search
+
+# Replace your-website.gov.ph with the production origin before deploying.
+Sitemap: https://your-website.gov.ph/sitemap.xml

@@ -1,63 +1,75 @@
 # Government Services Data — City of Bogo, Cebu
 # Each category's index.yaml file is located at content/services/{slug}/index.yaml
+# `summary` is the one-line overview shown on the home page; `description` is
+# the fuller copy used on /services.
 
 categories:
   # Health Services
   - category: 'Health Services'
     slug: 'health-services'
+    summary: 'Clinics, vaccinations and hospital care.'
     description: 'Public health services in Bogo City, including barangay health stations, vaccinations, maternal care, and hospital guidance.'
     icon: 'Heart'
 
   # Education Services
   - category: 'Education'
     slug: 'education'
+    summary: 'Daycare, scholarships and school support.'
     description: 'Daycare and preschool enrollment, local scholarship opportunities, and educational support programs in the City of Bogo.'
     icon: 'GraduationCap'
 
   # Business & Livelihood Services
   - category: 'Business and Livelihood'
     slug: 'business'
+    summary: 'Permits, clearances and livelihood programs.'
     description: 'Business permits, barangay clearances, local tax renewals, public market stalls, and livelihood programs in Bogo City.'
     icon: 'Building2'
 
   # Social Welfare Services
   - category: 'Social Welfare'
     slug: 'social-welfare'
+    summary: 'Aid for seniors, PWDs and families in need.'
     description: 'Assistance for senior citizens, PWDs, solo parents, and indigent families across Bogo City’s 29 barangays.'
     icon: 'Users'
 
   # Agriculture & Fisheries Services
   - category: 'Agriculture & Fisheries'
     slug: 'agriculture-fisheries'
+    summary: 'Support for farmers and fisherfolk.'
     description: 'Support for Bogo City farmers and fisherfolk, including agricultural inputs, veterinary care, and livelihood training.'
     icon: 'Wheat'
 
   # Infrastructure & Public Works Services
   - category: 'Infrastructure & Public Works'
     slug: 'infrastructure-public-works'
+    summary: 'Roads, drainage and public facilities.'
     description: 'Reporting road or drainage issues, public facilities, utilities, and infrastructure projects in Bogo City.'
     icon: 'Wrench'
 
   # Garbage and Waste Disposal Services
   - category: 'Garbage and Waste Disposal'
     slug: 'garbage-waste-disposal'
+    summary: 'Collection schedules and waste rules.'
     description: 'Solid waste management guidelines, segregation rules, and collection information for Bogo City households and businesses.'
     icon: 'Trash2'
 
   # Environment Services
   - category: 'Environment'
     slug: 'environment'
+    summary: 'Coastal care, tree planting and conservation.'
     description: 'Coastal and environmental conservation, tree planting, and ecological protection programs in Bogo City.'
     icon: 'TreePine'
 
   # Disaster Preparedness Services
   - category: 'Disaster Preparedness'
     slug: 'disaster-preparedness'
+    summary: 'Preparedness guides and emergency response.'
     description: 'Disaster preparedness guides, emergency response coordination, and evacuation procedures for Bogo City residents.'
     icon: 'Shield'
 
   # Housing & Land Use Services
   - category: 'Housing & Land Use'
     slug: 'housing-land-use'
+    summary: 'Zoning, building permits and housing programs.'
     description: 'Zoning clearances, building permits, and housing program information for the City of Bogo.'
     icon: 'Home'

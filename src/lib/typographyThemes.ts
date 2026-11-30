@@ -34,7 +34,7 @@ export interface TypographyTheme {
 }
 
 // Default theme — BetterGov.ph brand (https://bettergov.ph/design):
-// Figtree headings, Inter body, Republic Blue links, ruled tables.
+// Manrope headings and body, Leaf Green links, ruled tables.
 export const defaultTheme: TypographyTheme = {
   name: 'default',
   components: {

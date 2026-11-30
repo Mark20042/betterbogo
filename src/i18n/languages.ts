@@ -9,7 +9,7 @@ export interface LanguageInfo {
 export const LANGUAGES: Record<LanguageType, LanguageInfo> = {
   en: { code: 'en', name: 'English', nativeName: 'English' },
   fil: { code: 'fil', name: 'Tagalog', nativeName: 'Filipino/Tagalog' },
-  ceb: { code: 'ceb', name: 'Cebuano', nativeName: 'Bisaya/Sinugboanon' },
+  ceb: { code: 'ceb', name: 'Cebuano', nativeName: 'Cebuano / Bisaya' },
   ilo: { code: 'ilo', name: 'Ilocano', nativeName: 'Ilokano' },
   hil: { code: 'hil', name: 'Hiligaynon', nativeName: 'Ilonggo' },
   war: { code: 'war', name: 'Waray', nativeName: 'Waray-Waray' },

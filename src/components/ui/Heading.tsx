@@ -7,7 +7,7 @@ interface HeadingProps {
   className?: string;
 }
 
-// Figtree, upright, semibold or bold only. Never italic, never all caps.
+// Manrope, upright, semibold or bold only. Never italic, never all caps.
 // Use level 1 once per page: it is the only display-size heading.
 const headingStyles = {
   1: 'text-[clamp(32px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em] mb-4',
