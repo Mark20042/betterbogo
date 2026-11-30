@@ -88,6 +88,8 @@ export const footerNavigation = {
       ],
     },
   ],
-  // Add verified official Bogo City social media links once confirmed
-  socialLinks: [] as { label: string; href: string }[],
+  // Verified official City of Bogo social media links from cityofbogocebu.gov.ph
+  socialLinks: [
+    { label: 'Facebook', href: 'https://www.facebook.com/lgubogo' },
+  ],
 };

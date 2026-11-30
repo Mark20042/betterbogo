@@ -51,6 +51,6 @@ Key responsibilities of the Office of the City Vice Mayor include:
 - **City Hall Hotline / Trunkline:** (032) 260-5310 / (032) 260-5311
 - **Official City Website:** [cityofbogocebu.gov.ph](https://cityofbogocebu.gov.ph)
 - **Citizen's Charter:** [cityofbogocebu.gov.ph/citizens-charter](https://cityofbogocebu.gov.ph/citizens-charter/)
-- **Office of the Mayor Email:** To be verified
-- **Official Facebook Page:** To be verified
+- **Official City Email:** [cityofbogo.cebu@gmail.com](mailto:cityofbogo.cebu@gmail.com)
+- **Official Facebook Page:** [facebook.com/lgubogo](https://www.facebook.com/lgubogo)
 - **CDRRMO / PNP Bogo / BFP Bogo / Cebu Provincial Hospital – Bogo City:** To be verified (for immediate emergencies, dial **911**)
