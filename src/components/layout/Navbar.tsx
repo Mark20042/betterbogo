@@ -69,17 +69,17 @@ const Navbar: React.FC = () => {
 
   // Two-tone wordmark, like BetterBaguio: the first word stays ink, the place
   // name carries the brand colour. The split sits on the last capital.
-  const governmentName = import.meta.env.VITE_GOVERNMENT_NAME || 'BetterBogo';
-  let nameBreak = governmentName.length;
-  for (let i = governmentName.length - 1; i > 0; i -= 1) {
-    const char = governmentName[i];
+  const brandSource = import.meta.env.VITE_SITE_NAME || 'BetterBogo';
+  let nameBreak = brandSource.length;
+  for (let i = brandSource.length - 1; i > 0; i -= 1) {
+    const char = brandSource[i];
     if (char !== char.toLowerCase()) {
       nameBreak = i;
       break;
     }
   }
-  const brandLead = governmentName.slice(0, nameBreak);
-  const brandName = governmentName.slice(nameBreak);
+  const brandLead = brandSource.slice(0, nameBreak);
+  const brandName = brandSource.slice(nameBreak);
 
   const languageSelect = (className: string) => (
     <select

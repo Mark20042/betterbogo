@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import Container from '../ui/Container';
 
 const env = import.meta.env;
-const governmentName = env.VITE_GOVERNMENT_NAME || 'City of Bogo';
+const siteName = env.VITE_SITE_NAME || 'BetterBogo';
 const eyebrow =
   [env.VITE_PROVINCE, env.VITE_REGION].filter(Boolean).join(' · ') ||
   'Cebu · Region VII (Central Visayas)';
@@ -20,7 +20,7 @@ export default function Hero() {
             {eyebrow}
           </p>
           <h1 className="mt-6 font-display text-[clamp(36px,6vw,72px)] font-bold leading-[1.02] tracking-[-0.02em] text-ed-on-band">
-            {governmentName}
+            {siteName}
           </h1>
           <p className="mt-5 max-w-[720px] text-lg leading-relaxed text-ed-on-band/85 max-md:text-base">
             {t('hero.subtitle')}
