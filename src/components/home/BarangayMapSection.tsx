@@ -67,7 +67,7 @@ export default function BarangayMapSection() {
                     'cursor-pointer stroke-ed-paper stroke-[1.5] transition-colors focus:outline-none focus-visible:outline-none',
                     isActive
                       ? 'fill-ed-navy-2'
-                      : 'fill-ed-rule hover:fill-ed-seal',
+                      : 'fill-ed-rule hover:fill-ed-moss',
                   ].join(' ')}
                 />
               );

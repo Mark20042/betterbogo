@@ -24,7 +24,7 @@ export default function ThemeSelector({
     <div className={`relative ${className}`}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center space-x-2 px-3 py-2 border border-gray-300 rounded-md bg-white hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        className="flex items-center space-x-2 border border-ed-rule-strong bg-ed-paper px-3 py-2 text-ed-ink hover:border-ed-navy hover:bg-ed-paper-2 focus:outline-none focus:ring-2 focus:ring-ed-navy"
       >
         <span className="text-sm font-medium">Theme: {currentTheme}</span>
         <svg
@@ -43,7 +43,7 @@ export default function ThemeSelector({
       </button>
 
       {isOpen && (
-        <div className="absolute right-0 mt-1 w-48 bg-white border border-gray-300 rounded-md shadow-lg z-10">
+        <div className="absolute right-0 z-10 mt-1 w-48 border border-ed-rule bg-ed-paper">
           <div className="py-1">
             {themes.map(theme => (
               <button
@@ -52,10 +52,10 @@ export default function ThemeSelector({
                   onThemeChange(theme);
                   setIsOpen(false);
                 }}
-                className={`w-full text-left px-4 py-2 text-sm hover:bg-gray-100 ${
+                className={`w-full px-4 py-2 text-left text-sm hover:bg-ed-navy-tint hover:text-ed-navy ${
                   currentTheme === theme
-                    ? 'bg-blue-50 text-blue-700 font-medium'
-                    : 'text-gray-700'
+                    ? 'bg-ed-navy-tint font-medium text-ed-navy'
+                    : 'text-ed-ink-2'
                 }`}
               >
                 <div className="flex items-center justify-between">

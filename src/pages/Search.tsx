@@ -50,9 +50,9 @@ export default function Search() {
         description="Search services, departments and public information for the City of Bogo, Cebu."
         noIndex
       />
-      <section className="bg-ed-navy-2 py-12 text-ed-on-band md:py-16">
+      <section className="border-b-4 border-ed-moss bg-ed-navy-2 py-12 text-ed-on-band md:py-16">
         <Container>
-          <p className="eyebrow text-ed-on-band/75">Search</p>
+          <p className="eyebrow text-ed-stone">Search</p>
           <h1 className="mt-4 font-display text-[clamp(32px,5vw,56px)] font-bold leading-none tracking-[-0.02em] text-ed-on-band">
             Find a service or office
           </h1>

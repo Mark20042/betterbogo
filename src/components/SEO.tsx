@@ -131,7 +131,7 @@ export default function SEO({
       <meta name="language" content="English" />
       <meta name="geo.region" content="PH-CEB" />
       <meta name="geo.placename" content="Bogo City" />
-      <meta name="theme-color" content="#0A3557" />
+      <meta name="theme-color" content="#3A5A40" />
 
       {/* Open Graph */}
       <meta property="og:type" content={type} />

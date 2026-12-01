@@ -1,0 +1,24 @@
+# BetterBogo Daily Updates
+
+This folder documents every update made to **BetterBogo**, organized by date (`YYYY-MM-DD.md`).
+
+> **Heads up, Mark!**
+>
+> **Christian Jay Vence** updated the active theme on **2026-12-01** to the new **Bogo Forest** palette (`#DAD7CD`, `#A3B18A`, `#588157`, `#3A5A40`, `#344E41`) via `data-combination="bogo-forest"` in `index.html` and `src/index.css`. All of your Barangay Map, Bogo City seal logo, wordmark, and SEO work from `16dea73` is preserved and styled with the new palette. See [2026-12-01.md](./2026-12-01.md) for the full details.
+
+---
+
+## Update Log
+
+| Date           | Author                     | Summary                                                                                                                                                                                                                          | Document                         |
+| -------------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
+| **2026-12-01** | Christian Jay Vence        | **Theme Update (`bogo-forest`) & Daily Updates Log**: Switched active theme to the Coolors forest/sage/stone palette (`#DAD7CD`–`#344E41`), harmonized with the Bogo City seal & Barangay Map, and added this `updates/` folder. | [2026-12-01.md](./2026-12-01.md) |
+| **2026-11-30** | Christian Jay Vence & Mark | **Initial Setup, Seal Rebrand & Barangay Map**: Initialized BetterBogo content/locales (`en`/`fil`/`ceb`), verified LGU & hospital details, added Bogo City seal logo, and shipped the 29-barangay interactive map.              | [2026-11-30.md](./2026-11-30.md) |
+
+---
+
+## How to Add an Update
+
+1. Create or append to `updates/YYYY-MM-DD.md` for the day's changes.
+2. Include **Author**, **Summary**, **What Changed**, and **Notes for Team** (especially when changing shared tokens, layouts, or data files).
+3. Add a new row at the top of the table in this `README.md`.

@@ -28,9 +28,9 @@ const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="mt-auto bg-ed-navy-ink pt-14 pb-7 text-sm text-white/75 max-md:pt-10">
+    <footer className="mt-auto border-t-4 border-ed-sage bg-ed-navy-ink pt-14 pb-7 text-sm text-ed-stone/85 max-md:pt-10">
       <Container>
-        <div className="grid grid-cols-1 gap-10 border-b border-white/10 pb-12 md:grid-cols-2 lg:grid-cols-[2fr_repeat(3,1fr)] max-md:gap-8 max-md:pb-8">
+        <div className="grid grid-cols-1 gap-10 border-b border-ed-moss/25 pb-12 md:grid-cols-2 lg:grid-cols-[2fr_repeat(3,1fr)] max-md:gap-8 max-md:pb-8">
           <div>
             <div className="flex items-center gap-3">
               <img

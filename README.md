@@ -1,4 +1,7 @@
-# 🏛️ Local Government Website Starter Kit
+# 🏛️ BetterBogo — City of Bogo, Cebu Civic Portal
+
+> **📢 Latest Update (2026-12-01) — Note for Mark:**
+> **Christian Jay Vence** has updated the BetterBogo theme to the new **Bogo Forest** palette (`#DAD7CD`, `#A3B18A`, `#588157`, `#3A5A40`, `#344E41`) and created the [`updates/`](./updates/README.md) folder to document every daily update. Please check [`updates/2026-12-01.md`](./updates/2026-12-01.md) after pulling!
 
 A modern, multilingual, and accessible website template designed specifically for local government units (LGUs) in the Philippines. Built with React, TypeScript, and Tailwind CSS.
 

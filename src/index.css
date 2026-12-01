@@ -44,9 +44,11 @@
   --color-ed-red-ink: #99161b;
 
   /* Rare editorial accents — never interactive */
-  --color-ed-sage: #4a6b5a;
+  --color-ed-sage: #588157;
+  --color-ed-moss: #a3b18a;
+  --color-ed-stone: #dad7cd;
   --color-ed-gold: #8a6a16;
-  /* Seal Yellow — the accent: hero eyebrows, highlights. Pair with ed-ink */
+  /* Seal accent: hero eyebrows, highlights. Pair with ed-ink */
   --color-ed-seal: #fef62c;
 
   /* Text that sits on a band. Flips with the colour combination below. */
@@ -130,6 +132,59 @@
   --color-ed-seal: #fef62c;
 
   --color-ed-on-band: #fafcfc;
+}
+
+/*
+ * ---------------------------------------------------------------------------
+ * Combination C — "Bogo Forest" (Active Theme)
+ * ---------------------------------------------------------------------------
+ * Palette: https://coolors.co/palette/dad7cd-a3b18a-588157-3a5a40-344e41
+ *   #DAD7CD Timberwolf Stone · #A3B18A Sage / Moss · #588157 Fern Green
+ *   #3A5A40 Hunter Green     · #344E41 Brunswick Green
+ *
+ * Designed around BetterGov.ph's broadsheet discipline (paper-first pages,
+ * flat bands without gradients, WCAG 2.1 AA contrast, Alert Red held in
+ * reserve) while harmonising with the City of Bogo seal.
+ *
+ * Contrast:
+ *   ed-ink on white 14.5:1 · ed-ink-2 (#344E41) on white 8.9:1
+ *   ed-navy (#3A5A40) on white 7.6:1 · white on band (#3A5A40) 7.6:1
+ *   ed-seal (#DAD7CD) on band (#3A5A40) 5.3:1 · ed-seal on footer (#344E41) 6.2:1
+ *   ed-ink (#1B2A22) on ed-seal (#DAD7CD) 10.1:1
+ */
+:root[data-combination='bogo-forest'] {
+  --color-ed-ink: #1b2a22;
+  --color-ed-ink-2: #344e41;
+  --color-ed-ink-3: #4a5d52;
+  --color-ed-ink-4: #76857a;
+
+  --color-ed-rule: #dad7cd;
+  --color-ed-rule-strong: #a3b18a;
+
+  --color-ed-paper: #ffffff;
+  --color-ed-paper-2: #f4f3ee;
+  --color-ed-paper-3: #dad7cd;
+
+  /* Links, CTAs, focus — Hunter Green (#3A5A40) */
+  --color-ed-navy: #3a5a40;
+  /* Hero & search bands — flat Hunter Green (#3A5A40) */
+  --color-ed-navy-2: #3a5a40;
+  /* Utility bar, footer & profile cards — Brunswick Green (#344E41) */
+  --color-ed-navy-ink: #344e41;
+  /* Soft sage wash for nav hover states and selection */
+  --color-ed-navy-tint: #eef2e9;
+
+  --color-ed-red: #d21b22;
+  --color-ed-red-ink: #99161b;
+
+  --color-ed-sage: #588157;
+  --color-ed-moss: #a3b18a;
+  --color-ed-stone: #dad7cd;
+  --color-ed-gold: #8a6a16;
+  /* Timberwolf Stone accent on dark bands & buttons */
+  --color-ed-seal: #dad7cd;
+
+  --color-ed-on-band: #ffffff;
 }
 
 @theme inline {

@@ -16,7 +16,7 @@ export default function LanguageSwitcher() {
 
   return (
     <div className="relative group">
-      <button className="flex items-center gap-2 px-3 py-2 text-sm font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-100 rounded-md transition-colors">
+      <button className="flex items-center gap-2 border border-ed-rule px-3 py-2 text-sm font-medium text-ed-ink-2 transition-colors hover:border-ed-navy hover:bg-ed-navy-tint hover:text-ed-navy">
         <Globe size={16} />
         <span>{languages.find(lang => lang.code === i18n.language)?.flag}</span>
         <span className="hidden sm:inline">
@@ -24,16 +24,16 @@ export default function LanguageSwitcher() {
         </span>
       </button>
 
-      <div className="absolute right-0 mt-2 w-48 bg-white rounded-md shadow-lg ring-1 ring-black ring-opacity-5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+      <div className="invisible absolute right-0 z-50 mt-2 w-48 border border-ed-rule bg-ed-paper opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100">
         <div className="py-1">
           {languages.map(language => (
             <button
               key={language.code}
               onClick={() => changeLanguage(language.code)}
-              className={`w-full text-left px-4 py-2 text-sm flex items-center gap-3 hover:bg-gray-100 transition-colors ${
+              className={`flex w-full items-center gap-3 px-4 py-2 text-left text-sm transition-colors hover:bg-ed-navy-tint hover:text-ed-navy ${
                 i18n.language === language.code
-                  ? 'bg-blue-50 text-blue-700'
-                  : 'text-gray-700'
+                  ? 'bg-ed-navy-tint font-medium text-ed-navy'
+                  : 'text-ed-ink-2'
               }`}
             >
               <span>{language.flag}</span>

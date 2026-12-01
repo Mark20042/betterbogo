@@ -12,7 +12,7 @@ const eyebrow =
 export default function Hero() {
   const { t } = useTranslation();
   return (
-    <section className="bg-ed-navy-2 py-16 text-ed-on-band md:py-24">
+    <section className="border-b-4 border-ed-moss bg-ed-navy-2 py-16 text-ed-on-band md:py-24">
       <Container>
         <div className="max-w-[850px] animate-fade-in">
           <p className="eyebrow flex items-center gap-2 text-ed-seal">

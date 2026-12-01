@@ -102,9 +102,9 @@ const Navbar: React.FC = () => {
       className="sticky top-0 z-50 border-b border-ed-rule bg-ed-paper"
     >
       {/* Utility strip */}
-      <div className="bg-ed-navy-2 text-ed-on-band">
+      <div className="bg-ed-navy-ink text-ed-on-band">
         <Container className="flex h-9 items-center justify-between gap-4">
-          <span className="eyebrow hidden text-[10px] text-ed-on-band/80 md:block">
+          <span className="eyebrow hidden text-[10px] text-ed-stone md:block">
             Republic of the Philippines
           </span>
           <div className="flex min-w-0 items-center gap-5 overflow-x-auto whitespace-nowrap text-xs">
@@ -114,14 +114,14 @@ const Navbar: React.FC = () => {
                 href={link.href}
                 target="_blank"
                 rel="noreferrer"
-                className="text-ed-on-band/85 no-underline hover:text-ed-on-band hover:underline"
+                className="text-ed-stone/90 no-underline transition-colors hover:text-ed-on-band hover:underline"
               >
                 {link.label}
               </a>
             ))}
             <div className="hidden md:block">
               {languageSelect(
-                'border border-ed-on-band/30 bg-transparent px-2 py-0.5 text-xs text-ed-on-band hover:border-ed-on-band focus:border-ed-on-band'
+                'border border-ed-moss/45 bg-transparent px-2 py-0.5 text-xs text-ed-on-band hover:border-ed-stone focus:border-ed-stone'
               )}
             </div>
           </div>
@@ -153,7 +153,7 @@ const Navbar: React.FC = () => {
                   preserveAspectRatio="none"
                   aria-hidden="true"
                   focusable="false"
-                  className="pointer-events-none absolute inset-x-0 -bottom-[6px] h-[7px] w-full overflow-visible text-ed-seal"
+                  className="pointer-events-none absolute inset-x-0 -bottom-[6px] h-[7px] w-full overflow-visible text-ed-sage"
                 >
                   <path
                     d="M2 7 C 26 2, 74 2, 98 7"
