@@ -37,6 +37,19 @@
     "directory": "Barangay directory",
     "source": "Boundaries: PSA / NAMRIA barangay shapefile (2011) via philippines-psgc-shapefiles. Simplified map for exploration, not for determining legal boundaries."
   },
+  "cityData": {
+    "label": "Bogo in numbers",
+    "title": "A quick look at the city.",
+    "description": "Every number comes with a date, because city data makes more sense when you know when it was measured and where it came from.",
+    "seeMore": "See more city data",
+    "showLess": "Show less",
+    "populationTitle": "Population change",
+    "populationNote": "Bogo's population grew by an average of about 0.37% a year from 2020 to 2024, according to PSA.",
+    "year": "Census year",
+    "population": "Population",
+    "change": "Change since previous census",
+    "sourceNote": "How we checked the numbers: compared on 1 December 2026 with PSA (2024 POPCEN, PSGC) and Wikipedia/PSA figures. Bogo is a component city of Cebu in Region VII (Central Visayas), 4th District. Income class updated to 4th (PSA PSGC 2025); the city website (2016) still lists 6th class."
+  },
   "weather": {
     "title": "Weather Updates"
   },

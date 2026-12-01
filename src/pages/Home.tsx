@@ -1,4 +1,5 @@
 import Hero from '../components/sections/Hero';
+import CityDataSection from '../components/home/CityDataSection';
 import ServicesSection from '../components/home/ServicesSection';
 import BarangayMapSection from '../components/home/BarangayMapSection';
 import GovernmentActivitySection from '../components/home/GovernmentActivitySection';
@@ -14,6 +15,7 @@ const Home: React.FC = () => {
       />
       <main className="flex-grow">
         <Hero />
+        <CityDataSection />
         <ServicesSection />
         <BarangayMapSection />
         <GovernmentActivitySection />
