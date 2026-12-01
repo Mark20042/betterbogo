@@ -1,5 +1,5 @@
 import React from 'react';
-import { Facebook, Twitter, Instagram, Youtube } from 'lucide-react';
+import { Facebook, Twitter, Instagram, Youtube, Mail } from 'lucide-react';
 import { footerNavigation } from '../../data/navigation';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
@@ -16,8 +16,11 @@ const Footer: React.FC = () => {
     switch (label) {
       case 'Facebook':
         return <Facebook className="h-5 w-5" />;
+      case 'X':
       case 'Twitter':
         return <Twitter className="h-5 w-5" />;
+      case 'Email':
+        return <Mail className="h-5 w-5" />;
       case 'Instagram':
         return <Instagram className="h-5 w-5" />;
       case 'YouTube':
@@ -54,16 +57,18 @@ const Footer: React.FC = () => {
             {footerNavigation.socialLinks.length > 0 && (
               <div className="mt-6 flex gap-4">
                 {footerNavigation.socialLinks.map(link => (
-                  <Link
+                  <a
                     key={link.label}
-                    to={link.href}
+                    href={link.href}
                     aria-label={link.label}
+                    title={link.label}
                     className="text-white/60 transition-colors hover:text-white"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    {...(link.href.startsWith('mailto:')
+                      ? {}
+                      : { target: '_blank', rel: 'noopener noreferrer' })}
                   >
                     {getSocialIcon(link.label)}
-                  </Link>
+                  </a>
                 ))}
               </div>
             )}

@@ -88,8 +88,12 @@ export const footerNavigation = {
       ],
     },
   ],
-  // Verified official City of Bogo social media links from cityofbogocebu.gov.ph
+  // Official City of Bogo channels: facebook.com/lgubogo, @cityofbogocebu,
+  // @citygovtofbogo and the city email alias.
   socialLinks: [
     { label: 'Facebook', href: 'https://www.facebook.com/lgubogo' },
+    { label: 'X', href: 'https://x.com/cityofbogocebu' },
+    { label: 'Instagram', href: 'https://www.instagram.com/citygovtofbogo' },
+    { label: 'Email', href: 'mailto:cityofbogo@gmail.com' },
   ],
 };
