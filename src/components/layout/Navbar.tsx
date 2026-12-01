@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { X, Menu, ChevronDown, Globe, Search } from 'lucide-react';
+import { X, Menu, ChevronDown, Search } from 'lucide-react';
 import { mainNavigation } from '../../data/navigation';
 import type { LanguageType } from '../../types/index';
 import { Link } from 'react-router';
@@ -7,17 +7,13 @@ import { useTranslation } from 'react-i18next';
 import { ACTIVE_LANGUAGES } from '../../i18n/languages';
 import { isMeilisearchEnabled } from '../../lib/meilisearch';
 import Container from '../ui/Container';
+import EmergencyHotlines from './EmergencyHotlines';
+import StripInfo from './StripInfo';
 import logo from '../../assets/bogo_city_logo.webp';
 
-const utilityLinks = [
-  { label: 'Join Us', href: 'https://bettergov.ph/join-us' },
-  { label: 'About BetterGov', href: 'https://bettergov.ph/about' },
-  { label: 'Official Gov.ph', href: 'https://www.gov.ph' },
-  { label: 'Hotlines', href: 'https://bettergov.ph/philippines/hotlines' },
-];
-
+// Navigation sits centred on the masthead line, between wordmark and actions.
 const navLinkClass =
-  'inline-flex items-center gap-1.5 whitespace-nowrap px-5 py-3 font-display text-base font-semibold text-ed-ink-2 no-underline transition-colors hover:bg-ed-navy-tint hover:text-ed-navy';
+  'inline-flex items-center gap-1 whitespace-nowrap px-3 py-2 font-display text-[15px] font-semibold text-ed-ink-2 no-underline transition-colors hover:text-ed-navy';
 
 const mobileLinkClass =
   'flex w-full items-center justify-between px-4 py-3 font-display text-base font-semibold text-ed-ink-2 hover:bg-ed-navy-tint hover:text-ed-navy';
@@ -90,7 +86,7 @@ const Navbar: React.FC = () => {
     >
       {ACTIVE_LANGUAGES.map(lang => (
         <option key={lang.code} value={lang.code} className="text-ed-ink">
-          {lang.nativeName}
+          {lang.name}
         </option>
       ))}
     </select>
@@ -101,107 +97,70 @@ const Navbar: React.FC = () => {
       ref={headerRef}
       className="sticky top-0 z-50 border-b border-ed-rule bg-ed-paper"
     >
-      {/* Utility strip */}
+      {/* Utility strip — emergency hotlines, with only the language */}
       <div className="bg-ed-navy-ink text-ed-on-band">
-        <Container className="flex h-9 items-center justify-between gap-4">
-          <span className="eyebrow hidden text-[10px] text-ed-stone md:block">
-            Republic of the Philippines
-          </span>
-          <div className="flex min-w-0 items-center gap-5 overflow-x-auto whitespace-nowrap text-xs">
-            {utilityLinks.map(link => (
-              <a
-                key={link.href}
-                href={link.href}
-                target="_blank"
-                rel="noreferrer"
-                className="text-ed-stone/90 no-underline transition-colors hover:text-ed-on-band hover:underline"
-              >
-                {link.label}
-              </a>
-            ))}
-            <div className="hidden md:block">
+        <Container className="grid grid-cols-[1fr_auto] items-start gap-x-3 gap-y-1 py-1 sm:items-center sm:py-2.5 xl:flex xl:flex-wrap xl:gap-y-0">
+          <div className="row-span-2 min-w-0 lg:flex lg:flex-1 lg:items-center xl:row-span-1">
+            <EmergencyHotlines />
+          </div>
+          <div className="col-start-2 row-start-1 flex shrink-0 items-center gap-2 sm:gap-3 xl:order-3 xl:col-auto xl:row-auto">
+            <div className="relative shrink-0">
               {languageSelect(
-                'border border-ed-moss/45 bg-transparent px-2 py-0.5 text-xs text-ed-on-band hover:border-ed-stone focus:border-ed-stone'
+                'w-[5.5rem] appearance-none border border-ed-on-band/25 bg-transparent py-1 pl-1.5 pr-4 text-[10px] font-semibold uppercase tracking-[0.1em] text-ed-on-band transition-colors hover:border-ed-on-band/55 focus:border-ed-on-band focus:outline-none sm:w-[6.5rem]'
               )}
+              <ChevronDown
+                className="pointer-events-none absolute right-1 top-1/2 h-3 w-3 -translate-y-1/2 text-ed-on-band/60"
+                aria-hidden
+              />
             </div>
           </div>
+          <StripInfo className="col-start-2 row-start-2 justify-end xl:order-2 xl:basis-auto xl:col-auto xl:row-auto" />
         </Container>
       </div>
 
-      {/* Masthead */}
-      <Container className="flex items-center justify-between gap-6 py-4">
-        <div className="flex items-center gap-6">
-          <Link
-            to="/"
-            className="flex items-center gap-3 no-underline"
-            onClick={closeMenu}
-          >
-            <img
-              src={logo}
-              alt=""
-              aria-hidden
-              className="h-10 w-auto shrink-0 max-md:h-8"
-            />
-            <span className="font-display text-xl font-bold leading-tight tracking-[-0.01em] max-md:text-lg">
-              {brandLead && (
-                <span className="font-extrabold text-ed-ink">{brandLead}</span>
-              )}
-              <span className="relative inline-block font-bold text-ed-navy-2">
-                {brandName}
-                <svg
-                  viewBox="0 0 100 8"
-                  preserveAspectRatio="none"
-                  aria-hidden="true"
-                  focusable="false"
-                  className="pointer-events-none absolute inset-x-0 -bottom-[6px] h-[7px] w-full overflow-visible text-ed-sage"
-                >
-                  <path
-                    d="M2 7 C 26 2, 74 2, 98 7"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="3"
-                    strokeLinecap="round"
-                    vectorEffect="non-scaling-stroke"
-                  />
-                </svg>
-              </span>
-            </span>
-          </Link>
-          <p className="eyebrow hidden max-w-[300px] border-l border-ed-rule pl-6 text-[10px] leading-tight tracking-[0.16em] text-ed-ink-3 xl:block">
-            {t('site_description')}
-          </p>
-        </div>
-
-        {isMeilisearchEnabled && (
-          <Link
-            to="/search"
-            className="hidden h-11 items-center gap-2.5 border border-ed-navy bg-ed-navy px-5 text-sm font-medium text-white no-underline transition-colors hover:bg-ed-navy-ink hover:text-white lg:inline-flex"
-          >
-            <Search className="h-4 w-4" aria-hidden />
-            Search
-          </Link>
-        )}
-
-        {/* Mobile menu button */}
-        <button
-          onClick={toggleMenu}
-          aria-expanded={isOpen}
-          className="inline-flex items-center justify-center p-2 text-ed-ink hover:bg-ed-navy-tint hover:text-ed-navy lg:hidden"
+      {/* Masthead — wordmark left, navigation centred, actions right */}
+      <Container className="relative flex items-center justify-between gap-3 py-3 lg:gap-5">
+        <Link
+          to="/"
+          className="flex shrink-0 items-center gap-3 no-underline"
+          onClick={closeMenu}
         >
-          <span className="sr-only">
-            {isOpen ? 'Close main menu' : 'Open main menu'}
+          <img
+            src={logo}
+            alt=""
+            aria-hidden
+            className="h-10 w-auto shrink-0 max-md:h-8"
+          />
+          <span className="whitespace-nowrap font-display text-xl font-bold leading-tight tracking-[-0.01em] max-md:text-lg">
+            {brandLead && (
+              <span className="font-extrabold text-ed-ink">{brandLead}</span>
+            )}
+            <span className="relative inline-block font-bold text-ed-navy-2">
+              {brandName}
+              <svg
+                viewBox="0 0 100 8"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+                focusable="false"
+                className="pointer-events-none absolute inset-x-0 -bottom-[6px] h-[7px] w-full overflow-visible text-ed-sage"
+              >
+                <path
+                  d="M2 7 C 26 2, 74 2, 98 7"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="3"
+                  strokeLinecap="round"
+                  vectorEffect="non-scaling-stroke"
+                />
+              </svg>
+            </span>
           </span>
-          {isOpen ? (
-            <X className="h-6 w-6" aria-hidden="true" />
-          ) : (
-            <Menu className="h-6 w-6" aria-hidden="true" />
-          )}
-        </button>
-      </Container>
+        </Link>
 
-      {/* Desktop navigation */}
-      <nav className="hidden border-t border-ed-rule lg:block">
-        <Container className="flex items-center">
+        <nav
+          className="hidden items-center lg:absolute lg:left-1/2 lg:top-1/2 lg:flex lg:-translate-x-1/2 lg:-translate-y-1/2"
+          aria-label="Main"
+        >
           {mainNavigation.map(item => (
             <div key={item.label} className="group relative">
               <Link to={item.href} className={navLinkClass}>
@@ -211,7 +170,7 @@ const Navbar: React.FC = () => {
                 )}
               </Link>
               {item.children && (
-                <div className="invisible absolute left-0 z-50 min-w-64 border border-ed-rule bg-ed-paper py-2 opacity-0 transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                <div className="invisible absolute left-0 z-50 min-w-64 border border-ed-rule bg-ed-paper py-2 opacity-0 shadow-sm transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
                   <div role="menu" aria-orientation="vertical">
                     {item.children.map(child => (
                       <Link
@@ -231,8 +190,36 @@ const Navbar: React.FC = () => {
           <Link to="/about" className={navLinkClass}>
             {t('navbar.about', 'About')}
           </Link>
-        </Container>
-      </nav>
+        </nav>
+
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+          {isMeilisearchEnabled && (
+            <Link
+              to="/search"
+              className="hidden h-10 items-center gap-2 border border-ed-navy bg-ed-navy px-4 text-sm font-medium text-white no-underline transition-colors hover:bg-ed-navy-ink hover:text-white lg:inline-flex"
+            >
+              <Search className="h-4 w-4" aria-hidden />
+              Search
+            </Link>
+          )}
+
+          {/* Mobile menu button */}
+          <button
+            onClick={toggleMenu}
+            aria-expanded={isOpen}
+            className="inline-flex items-center justify-center p-2 text-ed-ink hover:bg-ed-navy-tint hover:text-ed-navy lg:hidden"
+          >
+            <span className="sr-only">
+              {isOpen ? 'Close main menu' : 'Open main menu'}
+            </span>
+            {isOpen ? (
+              <X className="h-6 w-6" aria-hidden="true" />
+            ) : (
+              <Menu className="h-6 w-6" aria-hidden="true" />
+            )}
+          </button>
+        </div>
+      </Container>
 
       {/* Mobile menu */}
       <div
@@ -289,12 +276,6 @@ const Navbar: React.FC = () => {
               Search
             </Link>
           )}
-          <div className="mt-2 flex items-center gap-2 border-t border-ed-rule px-4 pt-4">
-            <Globe className="h-5 w-5 text-ed-ink-2" aria-hidden />
-            {languageSelect(
-              'border border-ed-rule-strong bg-ed-paper px-2 py-1 text-sm text-ed-ink hover:border-ed-navy focus:border-ed-navy'
-            )}
-          </div>
         </Container>
       </div>
     </header>
