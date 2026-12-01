@@ -58,7 +58,7 @@ const StripInfo: React.FC<StripInfoProps> = ({ className = '' }) => {
 
   return (
     <div
-      className={`flex flex-col items-end gap-0.5 whitespace-nowrap text-[9px] leading-none text-ed-on-band/70 sm:flex-row sm:items-center sm:gap-1.5 xl:gap-2 xl:text-[11px] ${className}`}
+      className={`hidden whitespace-nowrap text-[9px] leading-none text-ed-on-band/70 sm:flex sm:flex-row sm:items-center sm:gap-1.5 xl:gap-2 xl:text-[11px] ${className}`}
     >
       {temperature !== null && (
         <>
