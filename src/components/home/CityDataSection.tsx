@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
-import { Users, MapPin, Map, Home } from 'lucide-react';
+import { Users, MapPin, Map, Home, ArrowRight } from 'lucide-react';
 import Section from '../ui/Section';
 import SectionHeader from '../ui/SectionHeader';
 import { useTranslation } from '../../hooks/useTranslation';
@@ -80,11 +80,24 @@ export default function CityDataSection() {
   const { t } = useTranslation();
 
   return (
-    <Section id="city-data" tone="paper" className="!bg-white">
+    <Section id="city-data" tone="paper" className="!bg-white md:pt-14">
       <SectionHeader
         label={t('cityData.label')}
         title={t('cityData.title')}
         description={t('cityData.description')}
+        className="md:mb-8"
+        action={
+          <Link
+            to="/city-data"
+            className="group inline-flex items-center gap-1.5 text-sm font-semibold text-ed-navy no-underline transition-colors hover:text-ed-navy-ink"
+          >
+            {t('cityData.seeMore')}
+            <ArrowRight
+              className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
+              aria-hidden
+            />
+          </Link>
+        }
       />
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -110,15 +123,6 @@ export default function CityDataSection() {
             </div>
           );
         })}
-      </div>
-
-      <div className="mt-6 flex justify-start">
-        <Link
-          to="/city-data"
-          className="inline-flex h-11 items-center gap-2 border border-ed-navy bg-ed-navy px-5 text-sm font-medium text-white no-underline transition-colors hover:bg-ed-navy-ink"
-        >
-          {t('cityData.seeMore')}
-        </Link>
       </div>
     </Section>
   );

@@ -63,8 +63,14 @@
     "copyright": "© 2026 BetterBogo (BetterGov.ph). Community-maintained open-source civic portal for Bogo City, Cebu."
   },
   "navbar": {
+    "home": "Home",
     "government": "Government",
     "services": "Services",
+    "statistics": "Statistics",
+    "projects": "Projects",
+    "legislative": "Legislative",
+    "transparency": "Transparency",
+    "contact": "Contact",
     "hotlines": "Hotlines",
     "holidays": "Holidays",
     "about": "About"

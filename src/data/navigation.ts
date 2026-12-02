@@ -13,6 +13,7 @@ interface Category {
 }
 
 export const mainNavigation: NavigationItem[] = [
+  { label: 'Home', href: '/' },
   {
     label: 'Services',
     href: '/services',
@@ -21,10 +22,12 @@ export const mainNavigation: NavigationItem[] = [
       href: `/services/${category.slug}`,
     })),
   },
-  {
-    label: 'Government',
-    href: '/government/departments',
-  },
+  { label: 'Government', href: '/government/departments' },
+  { label: 'Statistics', href: '/city-data' },
+  { label: 'Projects', href: '/services/infrastructure-public-works' },
+  { label: 'Legislative', href: '/government/departments/legislative' },
+  { label: 'Transparency', href: '/government/transparency-documents' },
+  { label: 'Contact', href: 'mailto:cityofbogo@gmail.com' },
 ];
 
 export const footerNavigation = {

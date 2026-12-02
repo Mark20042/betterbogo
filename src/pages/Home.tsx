@@ -3,6 +3,7 @@ import CityDataSection from '../components/home/CityDataSection';
 import ServicesSection from '../components/home/ServicesSection';
 import BarangayMapSection from '../components/home/BarangayMapSection';
 import GovernmentActivitySection from '../components/home/GovernmentActivitySection';
+import Sources from '../components/layout/Sources';
 import SEO from '../components/SEO';
 
 const Home: React.FC = () => {
@@ -19,6 +20,7 @@ const Home: React.FC = () => {
         <ServicesSection />
         <BarangayMapSection />
         <GovernmentActivitySection />
+        <Sources />
       </main>
     </>
   );

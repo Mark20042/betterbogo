@@ -1,8 +1,9 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { X, Menu, ChevronDown, Search } from 'lucide-react';
 import { mainNavigation } from '../../data/navigation';
 import type { LanguageType } from '../../types/index';
-import { Link } from 'react-router';
+import { Link, useLocation } from 'react-router';
+import { cn } from '../../lib/utils';
 import { useTranslation } from 'react-i18next';
 import { ACTIVE_LANGUAGES } from '../../i18n/languages';
 import { isMeilisearchEnabled } from '../../lib/meilisearch';
@@ -13,7 +14,9 @@ import logo from '../../assets/bogo_city_logo.webp';
 
 // Navigation sits centred on the masthead line, between wordmark and actions.
 const navLinkClass =
-  'inline-flex items-center gap-1 whitespace-nowrap px-3 py-2 font-display text-[15px] font-semibold text-ed-ink-2 no-underline transition-colors hover:text-ed-navy';
+  'inline-flex items-center gap-1 whitespace-nowrap rounded-lg px-3 py-2 font-display text-[15px] font-semibold text-ed-ink-2 no-underline transition-colors hover:bg-ed-navy-tint hover:text-ed-navy';
+
+const navLinkActiveClass = 'bg-ed-navy-tint text-ed-navy';
 
 const mobileLinkClass =
   'flex w-full items-center justify-between px-4 py-3 font-display text-base font-semibold text-ed-ink-2 hover:bg-ed-navy-tint hover:text-ed-navy';
@@ -22,7 +25,25 @@ const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
   const { t, i18n } = useTranslation('common');
+  const location = useLocation();
   const headerRef = useRef<HTMLElement>(null);
+
+  // Highlight the single most specific matching item so overlapping links
+  // (e.g. a service category that also backs "Projects") don't both light up.
+  const activeHref = useMemo(() => {
+    const isExternal = (href: string) =>
+      href.startsWith('http') || href.startsWith('mailto:');
+    const matches = mainNavigation
+      .filter(item => !isExternal(item.href))
+      .filter(item =>
+        item.href === '/'
+          ? location.pathname === '/'
+          : location.pathname === item.href ||
+            location.pathname.startsWith(`${item.href}/`)
+      )
+      .sort((a, b) => b.href.length - a.href.length);
+    return matches[0]?.href ?? null;
+  }, [location.pathname]);
 
   // Publish the sticky header's height so in-page anchors and sticky
   // sidebars can clear it (see --header-height in index.css).
@@ -41,7 +62,10 @@ const Navbar: React.FC = () => {
   }, []);
 
   const navLabel = (label: string) =>
-    t(`navbar.${label.replace(' ', '').toLowerCase()}`);
+    t(`navbar.${label.replace(' ', '').toLowerCase()}`, label);
+
+  const isExternalHref = (href: string) =>
+    href.startsWith('http') || href.startsWith('mailto:');
 
   const toggleMenu = () => {
     setIsOpen(!isOpen);
@@ -158,17 +182,35 @@ const Navbar: React.FC = () => {
         </Link>
 
         <nav
-          className="hidden items-center lg:absolute lg:left-1/2 lg:top-1/2 lg:flex lg:-translate-x-1/2 lg:-translate-y-1/2"
+          className="hidden items-center gap-1 xl:absolute xl:left-1/2 xl:top-1/2 xl:flex xl:-translate-x-1/2 xl:-translate-y-1/2"
           aria-label="Main"
         >
           {mainNavigation.map(item => (
             <div key={item.label} className="group relative">
-              <Link to={item.href} className={navLinkClass}>
-                {navLabel(item.label)}
-                {item.children && (
-                  <ChevronDown className="h-4 w-4" aria-hidden />
-                )}
-              </Link>
+              {isExternalHref(item.href) ? (
+                <a
+                  href={item.href}
+                  className={cn(
+                    navLinkClass,
+                    activeHref === item.href && navLinkActiveClass
+                  )}
+                >
+                  {navLabel(item.label)}
+                </a>
+              ) : (
+                <Link
+                  to={item.href}
+                  className={cn(
+                    navLinkClass,
+                    activeHref === item.href && navLinkActiveClass
+                  )}
+                >
+                  {navLabel(item.label)}
+                  {item.children && (
+                    <ChevronDown className="h-4 w-4" aria-hidden />
+                  )}
+                </Link>
+              )}
               {item.children && (
                 <div className="invisible absolute left-0 z-50 min-w-64 border border-ed-rule bg-ed-paper py-2 opacity-0 shadow-sm transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
                   <div role="menu" aria-orientation="vertical">
@@ -187,9 +229,6 @@ const Navbar: React.FC = () => {
               )}
             </div>
           ))}
-          <Link to="/about" className={navLinkClass}>
-            {t('navbar.about', 'About')}
-          </Link>
         </nav>
 
         <div className="flex shrink-0 items-center gap-2 sm:gap-3">
@@ -207,7 +246,7 @@ const Navbar: React.FC = () => {
           <button
             onClick={toggleMenu}
             aria-expanded={isOpen}
-            className="inline-flex items-center justify-center p-2 text-ed-ink hover:bg-ed-navy-tint hover:text-ed-navy lg:hidden"
+            className="inline-flex items-center justify-center p-2 text-ed-ink hover:bg-ed-navy-tint hover:text-ed-navy xl:hidden"
           >
             <span className="sr-only">
               {isOpen ? 'Close main menu' : 'Open main menu'}
@@ -223,7 +262,7 @@ const Navbar: React.FC = () => {
 
       {/* Mobile menu */}
       <div
-        className={`border-t border-ed-rule bg-ed-paper lg:hidden ${isOpen ? 'block' : 'hidden'}`}
+        className={`border-t border-ed-rule bg-ed-paper xl:hidden ${isOpen ? 'block' : 'hidden'}`}
       >
         <Container className="space-y-1 px-0 py-3">
           {mainNavigation.map(item =>
@@ -257,20 +296,29 @@ const Navbar: React.FC = () => {
                   </div>
                 )}
               </div>
+            ) : isExternalHref(item.href) ? (
+              <a
+                key={item.label}
+                href={item.href}
+                onClick={closeMenu}
+                className={mobileLinkClass}
+              >
+                {navLabel(item.label)}
+              </a>
             ) : (
               <Link
                 key={item.label}
                 to={item.href}
                 onClick={closeMenu}
-                className={mobileLinkClass}
+                className={cn(
+                  mobileLinkClass,
+                  activeHref === item.href && navLinkActiveClass
+                )}
               >
                 {navLabel(item.label)}
               </Link>
             )
           )}
-          <Link to="/about" onClick={closeMenu} className={mobileLinkClass}>
-            {t('navbar.about', 'About')}
-          </Link>
           {isMeilisearchEnabled && (
             <Link to="/search" onClick={closeMenu} className={mobileLinkClass}>
               Search

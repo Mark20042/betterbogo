@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import {
-  ArrowLeft,
   Users,
   MapPin,
   Map,
@@ -90,13 +89,29 @@ export default function CityData() {
 
       <section className="border-b-4 border-ed-moss bg-ed-navy-2 py-12 text-ed-on-band md:py-16">
         <Container>
-          <Link
-            to="/"
-            className="inline-flex items-center gap-2 text-sm font-medium text-ed-on-band/80 no-underline hover:text-ed-on-band"
-          >
-            <ArrowLeft className="h-4 w-4" aria-hidden />
-            Back to home
-          </Link>
+          <nav aria-label="Breadcrumb">
+            <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-ed-on-band/70">
+              <li className="flex items-center gap-2">
+                <Link
+                  to="/"
+                  className="text-ed-on-band/80 underline-offset-4 hover:text-ed-on-band hover:underline"
+                >
+                  Home
+                </Link>
+              </li>
+              <li className="flex items-center gap-2">
+                <span aria-hidden className="text-ed-on-band/40">
+                  /
+                </span>
+                <span
+                  className="font-medium text-ed-on-band"
+                  aria-current="page"
+                >
+                  Statistics
+                </span>
+              </li>
+            </ol>
+          </nav>
           <p className="eyebrow mt-6 text-ed-stone">Bogo in numbers</p>
           <h1 className="mt-4 font-display text-[clamp(36px,6vw,64px)] font-bold leading-none tracking-[-0.02em] text-ed-on-band">
             A clearer picture of the city.

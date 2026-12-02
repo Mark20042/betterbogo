@@ -6,6 +6,7 @@ interface SectionHeaderProps {
   label?: React.ReactNode;
   index?: string;
   className?: string;
+  action?: React.ReactNode;
 }
 
 /**
@@ -18,6 +19,7 @@ export default function SectionHeader({
   label,
   index,
   className,
+  action,
 }: SectionHeaderProps) {
   return (
     <div className={cn('mb-10 max-md:mb-8', className)}>
@@ -35,9 +37,12 @@ export default function SectionHeader({
           )}
         </div>
       )}
-      <h2 className="mt-6 max-w-[850px] font-display text-[clamp(26px,3.5vw,40px)] font-bold leading-[1.1] tracking-[-0.02em] text-ed-ink">
-        {title}
-      </h2>
+      <div className="mt-6 flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
+        <h2 className="max-w-[850px] font-display text-[clamp(26px,3.5vw,40px)] font-bold leading-[1.1] tracking-[-0.02em] text-ed-ink">
+          {title}
+        </h2>
+        {action && <div className="ml-auto shrink-0 pb-1">{action}</div>}
+      </div>
       {description && (
         <p className="mt-3 max-w-[720px] text-lg leading-relaxed text-ed-ink-2 max-md:text-base">
           {description}
