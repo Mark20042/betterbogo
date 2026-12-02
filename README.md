@@ -1,7 +1,7 @@
 # 🏛️ BetterBogo — City of Bogo, Cebu Civic Portal
 
-> **📢 Latest Update (2026-12-01) — **
-> **Christian Jay Vence & Mark Joseph Potot** reworked the BetterBogo site header: switched the active theme to the **Bogo Forest** palette (`#DAD7CD`, `#A3B18A`, `#588157`, `#3A5A40`, `#344E41`), moved `Services · Government · About` inline and centred beside the wordmark, and turned the top strip into an emergency-hotline strip — Command Center, CBDRRMO, Police and Fire numbers (each with its own call icon), a short English / Filipino / Cebuano selector, and a live Bogo City temperature + Philippine date/time line (`28°C | Dec 1, 2026 · 9:47 PM PHT`, desktop-only, hidden on phones). The old utility links and "Republic of the Philippines" label were removed, and the footer social row now shows Facebook, X, Instagram and Email as icons. A new "Bogo in numbers" section (4 headline stats with count-up animation, rounded dark-green cards, left-aligned "See more city data" button) was added to the home page, linking to a dedicated `/city-data` page with all 10 city indicators and sources. All of Mark's work from `16dea73` (29-barangay map, Bogo City seal, wordmark, SEO) is preserved. Full details in [`updates/2026-12-01.md`](./updates/2026-12-01.md).
+> **📢 Latest Update (2026-12-02) — Note for Mark Joseph Potot:**
+> **Christian Jay Vence** added the BetterGov.ph-style filterable **Services Directory** (`/services?category=...`) with **38 built-in City of Bogo service guides** (no external redirects to `cityofbogocebu.gov.ph`). See [`updates/2026-12-02.md`](./updates/2026-12-02.md) and the full [`updates/`](./updates/README.md) log after pulling!
 
 A modern, multilingual, and accessible website template designed specifically for local government units (LGUs) in the Philippines. Built with React, TypeScript, and Tailwind CSS.
 
