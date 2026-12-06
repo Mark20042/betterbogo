@@ -1,7 +1,7 @@
 # 🏛️ BetterBogo — City of Bogo, Cebu Civic Portal
 
-> **📢 Latest Update (2026-12-03) — Note for Christian Jay Vence:**
-> The home masthead now streams the city film from **Mux** as adaptive HLS (`hls.js`), so the 24 MB video file no longer ships in the build; Mux's Free plan covers it (100K delivered minutes/month, 10 videos, no viewer concurrency limit). **Christian Jay Vence**'s filterable **Services Directory** with 38 built-in City of Bogo guides landed on 2026-12-02. See [`updates/2026-12-03.md`](./updates/2026-12-03.md) and the full [`updates/`](./updates/README.md) log after pulling!
+> **📢 Latest Update (2026-12-06) — Note for Christian Jay Vence:**
+> The home page now opens with a **"Popular starting points"** shortlist (business permits open the official City BPLO online portal; the rest open built-in guides) and a **City leadership** panel for the mayor, vice mayor and Cebu 4th District representative. Both sections are translated in English, Filipino and Cebuano, and the **Services page is back to your directory-only layout**. The home masthead also streams its city film from **Mux** as adaptive HLS (`hls.js`), so no 24 MB video ships in the build. See [`updates/2026-12-06.md`](./updates/2026-12-06.md), [`updates/2026-12-03.md`](./updates/2026-12-03.md) and the full [`updates/`](./updates/README.md) log after pulling!
 
 A modern, multilingual, and accessible website template designed specifically for local government units (LGUs) in the Philippines. Built with React, TypeScript, and Tailwind CSS.
 

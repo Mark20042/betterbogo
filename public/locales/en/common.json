@@ -21,6 +21,16 @@
     "title": "Government Activity",
     "description": "Explore the Executive Department, 8th Sangguniang Panlungsod, 29 barangays, ordinances, and transparency documents of Bogo City."
   },
+  "leadership": {
+    "label": "City leadership",
+    "title": "Bogo’s current elected leaders",
+    "meetCouncil": "Meet the full council",
+    "roles": {
+      "mayor": "City Mayor",
+      "viceMayor": "City Vice Mayor",
+      "representative": "Cebu 4th District Representative"
+    }
+  },
   "barangays": {
     "label": "Barangays · 29",
     "title": "Get to know every barangay.",
