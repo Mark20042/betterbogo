@@ -21,6 +21,16 @@
     "title": "Mga Kalihokan sa Kagamhanan",
     "description": "Susiha ang Buhatan sa Mayor, 8th Sangguniang Panlungsod, 29 ka barangay, mga ordinansa, ug mga dokumento sa transparency sa Dakbayan sa Bogo."
   },
+  "leadership": {
+    "label": "Pagpangulo sa Dakbayan",
+    "title": "Ang kasamtangang napili nga mga lider sa Bogo",
+    "meetCouncil": "Tan-awa ang tibuok konseho",
+    "roles": {
+      "mayor": "Mayor sa Dakbayan",
+      "viceMayor": "Bise Mayor sa Dakbayan",
+      "representative": "Representante sa Ika-4 nga Distrito sa Sugbo"
+    }
+  },
   "barangays": {
     "label": "Mga Barangay · 29",
     "title": "Ilailaha ang matag barangay.",

@@ -21,6 +21,16 @@
     "title": "Mga Gawain ng Pamahalaan",
     "description": "Tuklasin ang Tanggapan ng Alkalde, 8th Sangguniang Panlungsod, 29 barangay, ordinansa, at mga dokumentong pang-transparency ng Lungsod ng Bogo."
   },
+  "leadership": {
+    "label": "Pamunuan ng Lungsod",
+    "title": "Ang mga kasalukuyang nahalal na pinuno ng Bogo",
+    "meetCouncil": "Tingnan ang buong konseho",
+    "roles": {
+      "mayor": "Alkalde ng Lungsod",
+      "viceMayor": "Bise Alkalde ng Lungsod",
+      "representative": "Kinatawan ng Ika-4 na Distrito ng Cebu"
+    }
+  },
   "barangays": {
     "label": "Mga Barangay · 29",
     "title": "Kilalanin ang bawat barangay.",
