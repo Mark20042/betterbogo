@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
 // Bogo City, Cebu
 const LATITUDE = 11.0517;
@@ -32,6 +33,7 @@ type StripInfoProps = {
 };
 
 const StripInfo: React.FC<StripInfoProps> = ({ className = '' }) => {
+  const { t } = useTranslation();
   const [now, setNow] = useState(() => new Date());
   const [temperature, setTemperature] = useState<number | null>(null);
 
@@ -77,7 +79,7 @@ const StripInfo: React.FC<StripInfoProps> = ({ className = '' }) => {
       <time
         className="tabular-nums"
         dateTime={now.toISOString()}
-        aria-label="Current date and time in the Philippines"
+        aria-label={t('hotlines.dateTime')}
       >
         <span>{now.toLocaleDateString('en-PH', dateFormat)}</span>
         <span className="text-ed-on-band/40" aria-hidden="true">

@@ -25,6 +25,13 @@ categories:
     description: 'Business permits, barangay clearances, local tax renewals, public market stalls, and livelihood programs in Bogo City.'
     icon: 'Building2'
 
+  # City Offices
+  - category: 'City Offices'
+    slug: 'city-offices'
+    summary: 'Payments, clearances, IDs and city desks.'
+    description: 'Office-based transactions in Bogo City: notices of payment, COMELEC voter certification, NBI clearance, Postal ID, pre-marriage counselling and BTMO permits.'
+    icon: 'Landmark'
+
   # Social Welfare Services
   - category: 'Social Welfare'
     slug: 'social-welfare'

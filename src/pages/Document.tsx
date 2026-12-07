@@ -6,6 +6,7 @@ import Notice from '../components/ui/Notice';
 import PageList from '../components/sections/PageList';
 import { useParams } from 'react-router';
 import { useEffect, useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import {
@@ -48,6 +49,7 @@ export default function Document({
   theme: initialTheme = 'default',
   categoryType,
 }: DocumentProps) {
+  const { t } = useTranslation();
   const { documentSlug, category } = useParams();
   const [markdownContent, setMarkdownContent] =
     useState<MarkdownContent | null>(null);
@@ -60,12 +62,12 @@ export default function Document({
   );
 
   const [breadcrumbs, setBreadcrumbs] = useState([
-    { label: 'Home', href: '/' },
+    { label: t('common.home'), href: '/' },
   ]);
 
   useEffect(() => {
     if (!documentSlug || !category || !categoryType) {
-      setError('No document specified');
+      setError(t('document.noDocument'));
       setLoading(false);
       return;
     }
@@ -79,52 +81,64 @@ export default function Document({
         const categories = isGovernment
           ? governmentCategories.categories
           : serviceCategories.categories;
-        const sectionLabel = isGovernment ? 'Government' : 'Services';
+        const sectionLabel = isGovernment
+          ? t('navbar.government')
+          : t('navbar.services');
         const sectionHref = isGovernment ? '/government' : '/services';
         const categoryData = categories.find(c => c.slug === category);
 
-        // If the slug maps to its own index, render it as a nested listing
-        if (isNestedCategory(documentSlug)) {
-          const index = await getCategorySubcategories(documentSlug);
-          setNestedIndex(index);
+        // An actual markdown page always wins: slugs such as "education" are
+        // both a services category and a facilities page.
+        try {
+          const content = await loadMarkdownContent(
+            documentSlug,
+            category,
+            categoryType
+          );
+          setMarkdownContent(content);
+          setNestedIndex(null);
+
           setBreadcrumbs([
-            { label: 'Home', href: '/' },
+            { label: t('common.home'), href: '/' },
             { label: sectionLabel, href: sectionHref },
             {
-              label: categoryData?.category ?? category,
+              label: t(
+                `categories.${category}.name`,
+                categoryData?.category ?? category
+              ),
               href: `${sectionHref}/${category}`,
             },
             {
-              label: documentSlug,
+              label: content.title ?? documentSlug,
               href: `${sectionHref}/${category}/${documentSlug}`,
             },
           ]);
           return;
+        } catch (loadError) {
+          // Only fall through to a nested listing when no such page exists
+          if (!isNestedCategory(documentSlug)) throw loadError;
         }
 
-        const content = await loadMarkdownContent(
-          documentSlug,
-          category,
-          categoryType
-        );
-        setMarkdownContent(content);
-
+        const index = await getCategorySubcategories(documentSlug);
+        setNestedIndex(index);
+        setMarkdownContent(null);
         setBreadcrumbs([
-          { label: 'Home', href: '/' },
+          { label: t('common.home'), href: '/' },
           { label: sectionLabel, href: sectionHref },
           {
-            label: categoryData?.category ?? category,
+            label: t(
+              `categories.${category}.name`,
+              categoryData?.category ?? category
+            ),
             href: `${sectionHref}/${category}`,
           },
           {
-            label: content.title ?? documentSlug,
+            label: documentSlug,
             href: `${sectionHref}/${category}/${documentSlug}`,
           },
         ]);
       } catch (err) {
-        setError(
-          err instanceof Error ? err.message : 'Failed to load document'
-        );
+        setError(err instanceof Error ? err.message : t('document.loadFailed'));
       } finally {
         setLoading(false);
       }
@@ -149,7 +163,7 @@ export default function Document({
   if (loading) {
     return (
       <Section>
-        <Notice description="Loading document…" />
+        <Notice description={t('document.loading')} />
       </Section>
     );
   }
@@ -158,7 +172,7 @@ export default function Document({
     return (
       <Section>
         <Breadcrumbs className="mb-8" items={breadcrumbs} />
-        <Notice title="Document not found" description={error} />
+        <Notice title={t('document.notFoundTitle')} description={error} />
       </Section>
     );
   }
@@ -205,15 +219,15 @@ export default function Document({
         keywords={`${documentSlug}, government services, public services, local government`}
       />
 
-      <section className="border-b border-ed-rule bg-ed-paper-2 py-10 md:py-14">
+      <section className="border-b-4 border-ed-moss bg-ed-navy-2 py-14 text-ed-on-band max-md:py-8">
         <Container>
-          <Breadcrumbs className="mb-8" items={breadcrumbs} />
+          <Breadcrumbs className="mb-8" items={breadcrumbs} onBand />
           <div className="max-w-[850px]">
-            <h1 className="font-display text-[clamp(32px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em] text-ed-ink">
+            <h1 className="font-display text-[clamp(32px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em] text-ed-on-band">
               {title}
             </h1>
             {markdownContent.description && (
-              <div className="mt-5 max-w-[720px] text-lg leading-relaxed text-ed-ink-2 max-md:text-base">
+              <div className="mt-5 max-w-[720px] text-lg leading-relaxed text-ed-on-band/85 max-md:text-base [&_a]:text-ed-on-band [&_a]:underline [&_p]:text-ed-on-band/85 [&_strong]:text-ed-on-band">
                 <ReactMarkdown
                   remarkPlugins={[remarkGfm]}
                   components={{

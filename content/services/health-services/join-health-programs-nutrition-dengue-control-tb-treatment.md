@@ -6,7 +6,7 @@ Information on public health campaigns — including nutrition support, dengue p
 
 ## Where to Check Official Programs
 
-A localized guide to Bogo City Health Office programs is currently being compiled. Consult the **City of Bogo Citizen's Charter** or coordinate with your barangay health station for enrollment details:
+The City Health Office treats tuberculosis through its TB program: register at the midwife's clinic, get examined by the Health Officer, submit a sputum sample, and start treatment once the result is released. The full requirements, steps, and processing time are in our [Citizens' Charter service standards](/services/charter#health-tuberculosis-program). For nutrition and dengue control schedules, coordinate with your barangay health station.
 
 - **Citizen's Charter:** [cityofbogocebu.gov.ph/citizens-charter](https://cityofbogocebu.gov.ph/citizens-charter/)
 - **Official Website:** [cityofbogocebu.gov.ph](https://cityofbogocebu.gov.ph)

@@ -14,6 +14,8 @@ export type LanguageType =
 
 export interface NavigationItem {
   label: string;
+  /** Optional i18n key; falls back to `label` when omitted. */
+  labelKey?: string;
   href: string;
   children?: NavigationItem[];
 }

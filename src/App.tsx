@@ -4,14 +4,17 @@ import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import Home from './pages/Home';
 import CityData from './pages/CityData';
+import Contact from './pages/Contact';
 import ScrollToTop from './components/ui/ScrollToTop';
 import Services from './pages/Services';
+import Charter from './pages/Charter';
 import Document from './pages/Document';
 import Government from './pages/Government';
 import Search from './pages/Search';
 import ExecutiveDepartmentView from './components/government/ExecutiveDepartmentView';
 import LegislativeDepartmentView from './components/government/LegislativeDepartmentView';
 import DepartmentHeadsView from './components/government/DepartmentHeadsView';
+import LegislationView from './components/government/LegislationView';
 import { isMeilisearchEnabled } from './lib/meilisearch';
 import { BrowserRouter as Router, Routes, Route } from 'react-router';
 
@@ -26,6 +29,8 @@ function App() {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/city-data" element={<CityData />} />
+              <Route path="/contact" element={<Contact />} />
+              <Route path="/services/charter" element={<Charter />} />
               <Route path="/services/:category" element={<Services />} />
               <Route path="/services" element={<Services />} />
               <Route
@@ -45,6 +50,14 @@ function App() {
               <Route
                 path="/government/departments/department-heads"
                 element={<DepartmentHeadsView />}
+              />
+              <Route
+                path="/government/guides-and-regulations/ordinances"
+                element={<LegislationView kind="ordinances" />}
+              />
+              <Route
+                path="/government/guides-and-regulations/resolutions"
+                element={<LegislationView kind="resolutions" />}
               />
               <Route
                 path="/government/:category/:documentSlug"

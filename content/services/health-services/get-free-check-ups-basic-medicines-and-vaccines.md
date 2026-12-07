@@ -6,7 +6,7 @@ Information on primary healthcare consultations, basic medicines, and routine va
 
 ## Where to Check Official Services
 
-A detailed Bogo City Health Office service directory and clinic schedule is currently being compiled. Refer to the **City of Bogo Citizen's Charter** for official health service procedures and requirements:
+Consultations, immunization, family planning, prenatal care, laboratory tests, health certificates, sanitary permits, and drug testing are documented with their requirements, steps, processing time, and fees in our [Citizens' Charter service standards](/services/charter#office-city-health-office). Those standards are transcribed from the 2016 edition of the charter published on the city website.
 
 - **Citizen's Charter:** [cityofbogocebu.gov.ph/citizens-charter](https://cityofbogocebu.gov.ph/citizens-charter/)
 - **Official Website:** [cityofbogocebu.gov.ph](https://cityofbogocebu.gov.ph)

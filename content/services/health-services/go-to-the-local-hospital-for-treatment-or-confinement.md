@@ -8,7 +8,7 @@ Information on hospital care and medical referrals for residents of the **City o
 
 For life-threatening emergencies anywhere in the Philippines, dial **911** (National Emergency Hotline).
 
-A verified directory of hospital services and admission guidelines for **Cebu Provincial Hospital – Bogo City** and local medical facilities is currently being compiled. For official LGU health assistance and referral requirements, consult the **City of Bogo Citizen's Charter**:
+**Cebu Provincial Hospital – Bogo City** in Brgy. Taytayan is the city's hospital for emergency care and confinement. The City Health Office's own frontline services, including laboratory tests and health certificates, are documented in our [Citizens' Charter service standards](/services/charter#office-city-health-office).
 
 - **Citizen's Charter:** [cityofbogocebu.gov.ph/citizens-charter](https://cityofbogocebu.gov.ph/citizens-charter/)
 - **Official Website:** [cityofbogocebu.gov.ph](https://cityofbogocebu.gov.ph)

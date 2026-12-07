@@ -1,53 +1,93 @@
 import { Link } from 'react-router';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import Container from '../ui/Container';
 import {
   popularStartingPoints,
   type StartingPoint,
 } from '../../data/startingPoints';
 
-function StartingPointRow({
+function StartingPointCard({
   entry,
   index,
 }: {
   entry: StartingPoint;
   index: number;
 }) {
-  const className =
-    'group grid grid-cols-[2.25rem_1fr_auto] items-start gap-x-5 gap-y-3 border-b border-ed-rule py-6 text-ed-ink no-underline transition-colors hover:bg-ed-paper/70 max-md:grid-cols-[2.25rem_1fr] max-md:py-5';
+  const { t } = useTranslation();
+  const featured = index === 0;
+
+  const className = [
+    'group relative flex flex-col p-6 no-underline transition-colors duration-300 md:p-7',
+    featured
+      ? 'bg-ed-navy-2 text-ed-on-band hover:bg-ed-navy-ink'
+      : 'bg-ed-paper text-ed-ink hover:bg-ed-paper-2',
+  ].join(' ');
 
   const body = (
     <>
-      <span className="pt-1 font-mono text-[11px] tracking-[0.12em] text-ed-ink-3">
-        {String(index + 1).padStart(2, '0')}
-      </span>
-
-      <div>
-        <div className="flex flex-wrap items-center gap-2.5">
-          <h3 className="font-display text-[20px] font-bold leading-snug tracking-[-0.01em] text-ed-ink transition-colors group-hover:text-ed-navy max-md:text-[18px]">
-            {entry.title}
-          </h3>
-          {entry.online && (
-            <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-ed-navy">
-              Online
-            </span>
-          )}
-        </div>
-        <p className="mt-1.5 max-w-[560px] text-sm leading-relaxed text-ed-ink-2">
-          {entry.description}
-        </p>
+      <div className="flex items-center justify-between gap-3">
+        <span
+          className={[
+            'font-mono text-[11px] tracking-[0.16em]',
+            featured ? 'text-ed-seal' : 'text-ed-ink-4',
+          ].join(' ')}
+        >
+          {String(index + 1).padStart(2, '0')}
+        </span>
+        {entry.online && (
+          <span
+            className={[
+              'rounded-full px-2.5 py-[3px] font-mono text-[10px] uppercase tracking-[0.14em]',
+              featured
+                ? 'bg-ed-seal text-ed-ink'
+                : 'bg-ed-navy-tint text-ed-navy',
+            ].join(' ')}
+          >
+            {t('startingPoints.online', 'Online')}
+          </span>
+        )}
       </div>
 
-      <span className="inline-flex items-center gap-2 whitespace-nowrap pt-1 text-sm font-semibold text-ed-navy transition-colors group-hover:text-ed-ink max-md:col-start-2 max-md:pt-0">
-        {entry.action}
-        {entry.external ? (
-          <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-        ) : (
-          <ArrowRight
-            className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
-            aria-hidden="true"
-          />
-        )}
+      <h3
+        className={[
+          'mt-5 max-w-[18ch] font-display text-[21px] font-bold leading-[1.2] tracking-[-0.02em]',
+          featured ? 'text-ed-on-band' : 'text-ed-ink',
+        ].join(' ')}
+      >
+        {t(`startingPoints.items.${entry.id}.title`, entry.title)}
+      </h3>
+
+      <p
+        className={[
+          'mt-2.5 text-sm leading-relaxed',
+          featured ? 'text-ed-on-band/75' : 'text-ed-ink-2',
+        ].join(' ')}
+      >
+        {t(`startingPoints.items.${entry.id}.description`, entry.description)}
+      </p>
+
+      <span
+        className={[
+          'mt-auto inline-flex items-center gap-2.5 pt-7 text-sm font-semibold whitespace-nowrap',
+          featured ? 'text-ed-on-band' : 'text-ed-navy',
+        ].join(' ')}
+      >
+        {t(`startingPoints.items.${entry.id}.action`, entry.action)}
+        <span
+          className={[
+            'grid h-7 w-7 shrink-0 place-items-center rounded-full border transition-transform duration-300 group-hover:translate-x-0.5',
+            featured
+              ? 'border-ed-on-band/30'
+              : 'border-ed-navy/20 group-hover:border-ed-navy/40',
+          ].join(' ')}
+        >
+          {entry.external ? (
+            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+          ) : (
+            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+          )}
+        </span>
       </span>
     </>
   );
@@ -73,10 +113,13 @@ function StartingPointRow({
 }
 
 /**
- * "Start here" band on the landing page: a rule-divided shortlist of the
- * city's most-used service entry points.
+ * "Start here" band on the landing page: the city's most-used service entry
+ * points, laid out as one hairline-divided three-up panel with the online
+ * permit service carried on a dark featured tile.
  */
 export default function PopularStartingPoints() {
+  const { t } = useTranslation();
+
   return (
     <section
       aria-labelledby="starting-points-heading"
@@ -85,24 +128,22 @@ export default function PopularStartingPoints() {
       <Container className="py-12 md:py-16">
         <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
           <div>
-            <p className="eyebrow text-ed-navy">Start here</p>
+            <p className="eyebrow text-ed-navy">{t('startingPoints.label')}</p>
             <h2
               id="starting-points-heading"
               className="mt-3 font-display text-[clamp(30px,4.5vw,48px)] font-bold leading-[1.05] tracking-[-0.02em] text-ed-ink"
             >
-              Popular starting points
+              {t('startingPoints.title')}
             </h2>
           </div>
           <p className="max-w-sm text-[15px] leading-relaxed text-ed-ink-2">
-            When a service is available online, we take you straight to the
-            official city page. Otherwise, every shortcut opens a step-by-step
-            guide.
+            {t('startingPoints.description')}
           </p>
         </div>
 
-        <div className="mt-10 border-t border-ed-ink">
+        <div className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-ed-rule bg-ed-rule shadow-[0_1px_2px_rgba(27,42,34,0.05),0_18px_40px_-32px_rgba(27,42,34,0.45)] md:grid-cols-3">
           {popularStartingPoints.map((entry, index) => (
-            <StartingPointRow key={entry.id} entry={entry} index={index} />
+            <StartingPointCard key={entry.id} entry={entry} index={index} />
           ))}
         </div>
       </Container>

@@ -4,6 +4,7 @@
 
 import { type TypographyTheme } from './typographyThemes';
 import { type ReactNode, type HTMLAttributes } from 'react';
+import { Check } from 'lucide-react';
 import { TableWithToggle } from './TableWithToggle';
 import { nodeText, slugify } from './headings';
 
@@ -193,6 +194,10 @@ export function createMarkdownComponents(theme: TypographyTheme) {
           className={`${finalClassName} ${isNested ? 'ml-4' : ''}`}
           {...props}
         >
+          <Check
+            aria-hidden="true"
+            className="absolute left-0 top-[0.34em] h-4 w-4 text-ed-navy"
+          />
           {children}
         </li>
       );

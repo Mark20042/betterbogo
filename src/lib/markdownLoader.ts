@@ -86,7 +86,9 @@ export async function loadMarkdownContent(
     const module = await import(
       `../../content/${dir}/${categorySlug}/${documentSlug}.md?raw`
     );
-    const content = interpolate(module.default, data);
+    // Files in this repo may be saved with CRLF endings; splitHeader looks for
+    // "\n\n", so normalise before parsing or the body is swallowed as lede.
+    const content = interpolate(module.default.replace(/\r\n?/g, '\n'), data);
 
     const header = splitHeader(content);
     // Fall back to the first `# Heading` anywhere if the file doesn't open

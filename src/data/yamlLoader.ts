@@ -35,6 +35,7 @@ import governmentActivitiesYamlContent from './government.yaml?raw';
 import healthServicesIndex from '../../content/services/health-services/index.yaml?raw';
 import educationIndex from '../../content/services/education/index.yaml?raw';
 import businessIndex from '../../content/services/business/index.yaml?raw';
+import cityOfficesIndex from '../../content/services/city-offices/index.yaml?raw';
 import socialWelfareIndex from '../../content/services/social-welfare/index.yaml?raw';
 import agricultureFisheriesIndex from '../../content/services/agriculture-fisheries/index.yaml?raw';
 import infrastructurePublicWorksIndex from '../../content/services/infrastructure-public-works/index.yaml?raw';
@@ -44,12 +45,15 @@ import disasterPreparednessIndex from '../../content/services/disaster-preparedn
 import housingLandUseIndex from '../../content/services/housing-land-use/index.yaml?raw';
 import governmentDepartmentsIndex from '../../content/government/departments/index.yaml?raw';
 import governmentDepartmentsLegislativeIndex from '../../content/government/departments/legislative/index.yaml?raw';
+import guidesAndRegulationsIndex from '../../content/government/guides-and-regulations/index.yaml?raw';
+import facilitiesIndex from '../../content/government/facilities/index.yaml?raw';
 
 // Create a mapping of category slugs to their YAML content
 const categoryIndexMap: { [key: string]: string } = {
   'health-services': healthServicesIndex,
   education: educationIndex,
   business: businessIndex,
+  'city-offices': cityOfficesIndex,
   'social-welfare': socialWelfareIndex,
   'agriculture-fisheries': agricultureFisheriesIndex,
   'infrastructure-public-works': infrastructurePublicWorksIndex,
@@ -59,6 +63,8 @@ const categoryIndexMap: { [key: string]: string } = {
   'housing-land-use': housingLandUseIndex,
   departments: governmentDepartmentsIndex,
   legislative: governmentDepartmentsLegislativeIndex,
+  'guides-and-regulations': guidesAndRegulationsIndex,
+  facilities: facilitiesIndex,
 };
 
 // Parse the YAML content

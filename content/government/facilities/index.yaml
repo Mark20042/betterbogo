@@ -1,0 +1,23 @@
+# Facilities — City of Bogo, Cebu
+# Public facilities of the City of Bogo as published on
+# cityofbogocebu.gov.ph/residents/facilities/.
+
+layout: list
+title: 'City Facilities'
+description: 'The city-run and city-supported facilities of Bogo: schools, health facilities, social welfare centres, protective services and sports and recreation venues.'
+pages:
+  - name: 'Education'
+    slug: 'education'
+    description: '23 public elementary schools, 4 private elementary schools, 11 public high schools, 5 private secondary schools and 4 private tertiary schools, plus the Bogo Livelihood and Technical Skills Center.'
+  - name: 'Health'
+    slug: 'health'
+    description: 'A 100-bed provincial district hospital in Taytayan, two main health centers, barangay health stations, private clinics and rescue units.'
+  - name: 'Social Welfare'
+    slug: 'social-welfare'
+    description: '27 day care centers, the Senior Citizen’s Office, the CICL drop-in center and Pantawid Pamilya center in Gairan, and two church-run homes supported by the city.'
+  - name: 'Protective Services'
+    slug: 'protective-services'
+    description: 'Police headquarters in Taytayan, sub stations, a community precinct in Dakit, the detention cell, vehicles and radio equipment.'
+  - name: 'Sports and Recreation'
+    slug: 'sports-and-recreation'
+    description: 'Bogo City Plaza, the Don Celestino Martinez Sr. Sports and Cultural Center, the cockpit arena, the plaza tennis court and 27 barangay basketball courts.'

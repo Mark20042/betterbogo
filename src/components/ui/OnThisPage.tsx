@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import type { DocumentHeading } from '../../lib/headings';
 
 /**
@@ -9,6 +10,8 @@ export default function OnThisPage({
 }: {
   headings: DocumentHeading[];
 }) {
+  const { t } = useTranslation();
+
   return (
     <aside className="print:hidden lg:sticky lg:top-[calc(var(--header-height,0px)+2rem)] lg:max-h-[calc(100vh-var(--header-height,0px)-4rem)] lg:overflow-y-auto">
       <nav
@@ -16,7 +19,7 @@ export default function OnThisPage({
         className="hidden border-t-2 border-ed-navy pt-4 lg:block"
       >
         <span id="on-this-page" className="eyebrow text-ed-navy">
-          On this page
+          {t('document.onThisPage')}
         </span>
         <ul className="mt-4 space-y-3 text-sm">
           {headings.map((heading, i) => (

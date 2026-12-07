@@ -1,6 +1,122 @@
 {
   "site_name": "BetterBogo — City of Bogo",
   "site_description": "A community-run civic portal for the City of Bogo",
+  "common": {
+    "home": "Home",
+    "search": "Search",
+    "clearSearch": "Clear search",
+    "resetFilters": "Reset filters",
+    "previous": "Previous",
+    "next": "Next",
+    "all": "All",
+    "of": "of",
+    "online": "Online",
+    "loading": "Loading…",
+    "loadingPages": "Loading pages…"
+  },
+  "breadcrumbs": {
+    "services": "Services",
+    "government": "Government",
+    "departments": "Departments",
+    "facilities": "Facilities",
+    "guides-and-regulations": "Guides and Regulations",
+    "legislative": "Legislative",
+    "transparency-documents": "Transparency Documents",
+    "city-data": "Statistics",
+    "contact": "Contact",
+    "search": "Search"
+  },
+  "categories": {
+    "health-services": {
+      "name": "Health Services",
+      "summary": "Clinics, vaccinations and hospital care.",
+      "description": "Public health services in Bogo City, including barangay health stations, vaccinations, maternal care, and hospital guidance."
+    },
+    "education": {
+      "name": "Education",
+      "summary": "Daycare, scholarships and school support.",
+      "description": "Daycare and preschool enrollment, local scholarship opportunities, and educational support programs in the City of Bogo."
+    },
+    "business": {
+      "name": "Business and Livelihood",
+      "summary": "Permits, clearances and livelihood programs.",
+      "description": "Business permits, barangay clearances, local tax renewals, public market stalls, and livelihood programs in Bogo City."
+    },
+    "city-offices": {
+      "name": "City Offices",
+      "summary": "Payments, clearances, IDs and city desks.",
+      "description": "Office-based transactions in Bogo City: notices of payment, COMELEC voter certification, NBI clearance, Postal ID, pre-marriage counselling and BTMO permits."
+    },
+    "social-welfare": {
+      "name": "Social Welfare",
+      "summary": "Aid for seniors, PWDs and families in need.",
+      "description": "Assistance for senior citizens, PWDs, solo parents, and indigent families across Bogo City’s 29 barangays."
+    },
+    "agriculture-fisheries": {
+      "name": "Agriculture & Fisheries",
+      "summary": "Support for farmers and fisherfolk.",
+      "description": "Support for Bogo City farmers and fisherfolk, including agricultural inputs, veterinary care, and livelihood training."
+    },
+    "infrastructure-public-works": {
+      "name": "Infrastructure & Public Works",
+      "summary": "Roads, drainage and public facilities.",
+      "description": "Reporting road or drainage issues, public facilities, utilities, and infrastructure projects in Bogo City."
+    },
+    "garbage-waste-disposal": {
+      "name": "Garbage and Waste Disposal",
+      "summary": "Collection schedules and waste rules.",
+      "description": "Solid waste management guidelines, segregation rules, and collection information for Bogo City households and businesses."
+    },
+    "environment": {
+      "name": "Environment",
+      "summary": "Coastal care, tree planting and conservation.",
+      "description": "Coastal and environmental conservation, tree planting, and ecological protection programs in Bogo City."
+    },
+    "disaster-preparedness": {
+      "name": "Disaster Preparedness",
+      "summary": "Preparedness guides and emergency response.",
+      "description": "Disaster preparedness guides, emergency response coordination, and evacuation procedures for Bogo City residents."
+    },
+    "housing-land-use": {
+      "name": "Housing & Land Use",
+      "summary": "Zoning, building permits and housing programs.",
+      "description": "Zoning clearances, building permits, and housing program information for the City of Bogo."
+    },
+    "departments": {
+      "name": "Departments",
+      "description": "Explore the Executive Department, 8th Sangguniang Panlungsod, 29 barangays, and City Hall offices of the City of Bogo, Cebu."
+    },
+    "facilities": {
+      "name": "Facilities",
+      "description": "Schools, health facilities, social welfare centres, protective services and sports venues of the City of Bogo, as published by the City Government.",
+      "indexTitle": "City Facilities",
+      "indexDescription": "The city-run and city-supported facilities of Bogo: schools, health facilities, social welfare centres, protective services and sports and recreation venues."
+    },
+    "guides-and-regulations": {
+      "name": "Guides and Regulations",
+      "description": "Access step-by-step guides, Sangguniang Panlungsod ordinances, resolutions, and local regulations.",
+      "indexTitle": "Ordinances & Resolutions",
+      "indexDescription": "The complete record of local legislation: 166 ordinances and 413 resolutions of the Sangguniang Panlungsod, each linking to the official document published by the City Government of Bogo."
+    },
+    "legislative": {
+      "name": "Legislative",
+      "description": "The 8th Sangguniang Panlungsod of the City of Bogo, Cebu: the City Vice Mayor, 10 elected city councilors, and 2 ex-officio presidents.",
+      "indexTitle": "8th Sangguniang Panlungsod",
+      "indexDescription": "The City Council of the City of Bogo, Cebu (2025–2028 term), presided over by City Vice Mayor Hon. Atty. Carlo Jose Martinez with 10 elected City Councilors."
+    },
+    "reports-and-statistics": {
+      "name": "Reports and Statistics",
+      "description": "Access Bogo City demographic data (90,187 residents, 2024 PSA Census), public reports, and performance metrics."
+    },
+    "public-consultations": {
+      "name": "Public Consultations",
+      "description": "Participate in public consultations and share civic feedback on Bogo City initiatives and policies."
+    },
+    "transparency-documents": {
+      "name": "Transparency Documents",
+      "description": "Access Freedom of Information releases, budgets, procurement records, and transparency documents for Bogo City."
+    }
+  },
   "hero": {
     "title": "Welcome to BetterBogo",
     "subtitle": "A community-run portal for public services, city officials, barangay directories, and civic information in the City of Bogo.",
@@ -31,6 +147,33 @@
       "representative": "Cebu 4th District Representative"
     }
   },
+  "history": {
+    "label": "A short civic history",
+    "title": "How Bogo became the city it is today",
+    "description": "The story begins on a shore beneath a bogo tree and runs through a parish, a charter, and a court ruling.",
+    "entries": {
+      "settlement": {
+        "kicker": "First settlement",
+        "title": "A trading post grows under a bogo tree",
+        "body": "A lone bogo tree shaded the shore where the Bogo wharf now stands, and the spot became a meeting place for natives and traders bartering from sailboats. By 1600 a settlement had formed there, growing into a barangay of Daan Bantayan even as it paid tribute to the chief of the north."
+      },
+      "town": {
+        "kicker": "Town and parish",
+        "title": "Bogo is separated from Daan Bantayan",
+        "body": "In 1850 the Bishop of Cebu appointed Fr. Jaime Micalot as Bogo’s first parish priest, and the barangay became a town in its own right. San Vicente Ferrer was named patron, and the first Mass was celebrated that April."
+      },
+      "charter": {
+        "kicker": "City charter",
+        "title": "Bogo becomes a component city",
+        "body": "Republic Act No. 9390, signed on 15 March 2007, converted the municipality into the City of Bogo. Voters ratified the charter in a plebiscite on 16 June 2007, and the town’s 29 barangays became barangays of a city."
+      },
+      "affirmed": {
+        "kicker": "Cityhood affirmed",
+        "title": "The courts settle Bogo’s city status",
+        "body": "In August 2010 the Supreme Court struck down the cityhood laws of 16 local governments, and Bogo reverted to a municipality. The Court reversed itself on 15 February 2011 and upheld RA 9390; the entry of judgment in June 2011 made the cityhood final."
+      }
+    }
+  },
   "barangays": {
     "label": "Barangays · 29",
     "title": "Get to know every barangay.",
@@ -47,10 +190,22 @@
     "directory": "Barangay directory",
     "source": "Boundaries: PSA / NAMRIA barangay shapefile (2011) via philippines-psgc-shapefiles. Simplified map for exploration, not for determining legal boundaries."
   },
+  "missionVision": {
+    "label": "Mission & vision",
+    "title": "What the city government is working toward",
+    "description": "The vision and mission adopted in the City Government of Bogo Citizen's Charter.",
+    "vision": {
+      "label": "Vision",
+      "statement": "The City of Bogo is a green, livable, family-centric lifestyle hub in the Visayas, propelled by a resilient and empowered citizenry, led by strategic leaders committed to deliver future-ready infrastructure towards intergenerational sustainable development and dynamic economic growth."
+    },
+    "mission": {
+      "label": "Mission",
+      "statement": "To efficiently deliver impact-driven, transformative and family-centric programs, projects and services that ensure intergenerational sustainable development and dynamic economic growth."
+    }
+  },
   "cityData": {
     "label": "Bogo in numbers",
     "title": "A quick look at the city.",
-    "description": "Every number comes with a date, because city data makes more sense when you know when it was measured and where it came from.",
     "seeMore": "See more city data",
     "showLess": "Show less",
     "populationTitle": "Population change",
@@ -58,7 +213,22 @@
     "year": "Census year",
     "population": "Population",
     "change": "Change since previous census",
-    "sourceNote": "How we checked the numbers: compared on 1 December 2026 with PSA (2024 POPCEN, PSGC) and Wikipedia/PSA figures. Bogo is a component city of Cebu in Region VII (Central Visayas), 4th District. Income class updated to 4th (PSA PSGC 2025); the city website (2016) still lists 6th class."
+    "sourceNote": "How we checked the numbers: compared on 1 December 2026 with PSA (2024 POPCEN, PSGC) and Wikipedia/PSA figures. Bogo is a component city of Cebu in Region VII (Central Visayas), 4th District. Income class updated to 4th (PSA PSGC 2025); the city website (2016) still lists 6th class.",
+    "pageEyebrow": "Bogo in numbers",
+    "pageTitle": "A clearer picture of the city.",
+    "pageIntro": "Explore Bogo's population, economy and everyday indicators in one place. Every number shows when it was measured and where it came from.",
+    "stats": {
+      "population": "Population",
+      "barangays": "Barangays",
+      "landArea": "Land area",
+      "density": "Population density",
+      "households": "Households",
+      "incomeClass": "Income class",
+      "revenue": "City revenue",
+      "assets": "City assets",
+      "poverty": "Poverty incidence",
+      "voters": "Registered voters"
+    }
   },
   "weather": {
     "title": "Weather Updates"
@@ -66,24 +236,311 @@
   "forex": {
     "title": "Foreign Exchange Rates"
   },
-  "news": {
-    "title": "Latest News & Updates"
-  },
   "footer": {
     "copyright": "© 2026 BetterBogo (BetterGov.ph). Community-maintained open-source civic portal for Bogo City, Cebu."
+  },
+  "footerNav": {
+    "portalLabel": "BetterGov.ph Portal",
+    "about": {
+      "title": "About",
+      "aboutBetterBogo": "About BetterBogo",
+      "accessibility": "Accessibility",
+      "officialWebsite": "Official Bogo City Website",
+      "charter": "Citizen's Charter",
+      "github": "BetterBogo on GitHub"
+    },
+    "services": {
+      "title": "Services",
+      "allServices": "All Services",
+      "disasterPreparedness": "Disaster Preparedness"
+    },
+    "government": {
+      "title": "Government",
+      "executive": "Executive Department",
+      "legislative": "8th Sangguniang Panlungsod",
+      "departmentHeads": "Department & Office Heads",
+      "barangays": "29 Barangays",
+      "openData": "Open Data PH",
+      "foi": "Freedom of Information",
+      "betterGov": "BetterGov.ph"
+    }
   },
   "navbar": {
     "home": "Home",
     "government": "Government",
+    "facilities": "Facilities",
     "services": "Services",
     "statistics": "Statistics",
     "projects": "Projects",
+    "ordinances": "Ordinances",
     "legislative": "Legislative",
     "transparency": "Transparency",
     "contact": "Contact",
     "hotlines": "Hotlines",
     "holidays": "Holidays",
-    "about": "About"
+    "about": "About",
+    "openMenu": "Open main menu",
+    "closeMenu": "Close main menu",
+    "language": "Language",
+    "facilitiesItems": {
+      "education": "Education",
+      "health": "Health",
+      "socialWelfare": "Social Welfare",
+      "protectiveServices": "Protective Services",
+      "sportsAndRecreation": "Sports and Recreation"
+    }
+  },
+  "startingPoints": {
+    "label": "Start here",
+    "title": "Popular starting points",
+    "description": "When a service is available online, we take you straight to the official city page. Otherwise, every shortcut opens a step-by-step guide.",
+    "online": "Online",
+    "items": {
+      "business-permits": {
+        "title": "Business permits & payments",
+        "description": "Apply for or renew a business permit and settle business taxes online through the official City BPLO portal.",
+        "action": "Go to Bogo online BPLS"
+      },
+      "certificates-city-services": {
+        "title": "Certificates & city services",
+        "description": "Find help with civil records, health, social welfare, building permits, and more — every entry opens a step-by-step Bogo guide.",
+        "action": "Find a service"
+      },
+      "city-office-directory": {
+        "title": "City office directory",
+        "description": "Look up city departments, offices, and the 29 barangays, with Citizen’s Charter and contact details.",
+        "action": "Find a city office"
+      }
+    }
+  },
+  "sources": {
+    "label": "Check our work",
+    "title": "Where these facts come from"
+  },
+  "hotlines": {
+    "caption": "Hotlines",
+    "commandCenter": "Command Center",
+    "cbdrrmo": "CBDRRMO",
+    "police": "Police Station",
+    "fire": "Fire Station",
+    "dateTime": "Current date and time in the Philippines"
+  },
+  "servicesDirectory": {
+    "eyebrow": "City of Bogo, Cebu · Service Directory",
+    "titleAll": "City of Bogo Services",
+    "descriptionAll": "Browse public services in the City of Bogo, Cebu. Filter by category or search for permits, clearances, health care, scholarships, and step-by-step local guides.",
+    "descriptionCategory": "Browse {{category}} in the City of Bogo, Cebu. Every entry opens a built-in BetterBogo guide with requirements, steps, and City Hall contacts.",
+    "searchPlaceholder": "Search permits, clearances, health services, scholarships…",
+    "searchAria": "Search City of Bogo services",
+    "search": "Search",
+    "charterLink": "Citizens’ Charter standards",
+    "charterNote": "Requirements · Steps · Fees · Processing time",
+    "filterAria": "Service filters",
+    "refine": "Refine",
+    "category": "Category",
+    "allCategories": "All categories",
+    "allOf": "All {{category}}",
+    "result": "result",
+    "results": "results",
+    "clearFilters": "Clear filters",
+    "noResultsTitle": "No matching Bogo City services found",
+    "noResultsHint": "Try a different keyword or clear your active category filters.",
+    "processingTime": "Processing time:",
+    "fees": "Fees:",
+    "feesInStandard": "listed in the service standard",
+    "note": "Note:",
+    "charterMeta": "Citizens' Charter {{year}} · Reviewed {{date}}",
+    "guideMeta": "BetterBogo Guide · Reviewed {{date}}",
+    "standard": "Standard",
+    "guide": "Guide",
+    "charterStandardLink": "Charter standard →",
+    "guideLink": "Read Bogo guide →"
+  },
+  "categoryPage": {
+    "notFoundTitle": "Category not found",
+    "notFoundDescription": "The category you are looking for does not exist."
+  },
+  "document": {
+    "loading": "Loading document…",
+    "notFoundTitle": "Document not found",
+    "noDocument": "No document specified",
+    "loadFailed": "Failed to load document",
+    "onThisPage": "On this page"
+  },
+  "searchPage": {
+    "eyebrow": "Search",
+    "title": "Find a service or office",
+    "placeholder": "Try: business permit",
+    "aria": "Search services, departments, guides",
+    "searching": "Searching…",
+    "noResults": "No results for",
+    "resultsFor_one": "{{count}} result for “{{query}}”",
+    "resultsFor_other": "{{count}} results for “{{query}}”",
+    "startTyping": "Start typing to search across services and government information.",
+    "unavailableTitle": "Search unavailable",
+    "unavailable": "Search is unavailable. Please try again later."
+  },
+  "executive": {
+    "term": "2025–2028 Term",
+    "title": "Executive Department",
+    "intro": "Leadership of the Local Government Unit of the City of Bogo, Cebu (Component City, 4th Legislative District of Cebu, Region VII) — serving 90,187 residents across 29 barangays.",
+    "termLabel": "Term",
+    "mandates": "Key Mandates",
+    "directoryEyebrow": "City Hall Directory",
+    "contactTitle": "Contact Information",
+    "contactIntroBefore": "BetterBogo publishes official City of Bogo contact details verified from",
+    "contactIntroAfter": "and primary public agencies.",
+    "address": "City Hall Address",
+    "trunklines": "City Hall Trunklines",
+    "channels": "Official Channels",
+    "website": "Website",
+    "facebook": "Facebook",
+    "legislativeEyebrow": "Legislative Branch",
+    "legislativeTitle": "8th Sangguniang Panlungsod",
+    "legislativeDescription": "View all 10 elected City Councilors, ABC & SKF ex-officio presidents, and their committee chairmanships.",
+    "headsEyebrow": "City Hall Offices",
+    "headsTitle": "Department & Office Heads ({{count}})",
+    "headsDescription": "Search all City of Bogo department heads, office chiefs, and unit administrators with direct local numbers."
+  },
+  "legislative": {
+    "eyebrow": "Legislative Department · 2025–2028 Term",
+    "title": "8th Sangguniang Panlungsod",
+    "intro": "The City Council of the City of Bogo, Cebu — presided over by the City Vice Mayor alongside 10 elected City Councilors and 2 ex-officio presidents representing the barangays and youth sector.",
+    "presiding": "Presiding Officer",
+    "presidingRole": "City Vice Mayor & Presiding Officer",
+    "presidingBody": "Presides over sessions of the 8th Sangguniang Panlungsod and signs all warrants drawn on the city treasury for expenditures appropriated for the legislative body.",
+    "elected": "Elected Members",
+    "councilors": "City Councilors ({{count}})",
+    "sectoral": "Sectoral Representation",
+    "exOfficio": "Ex-Officio Members ({{count}})",
+    "committee": "Committee Chair On",
+    "sourceNote": "Portraits and committee assignments sourced from the official City of Bogo Citizen's Charter.",
+    "viewPoster": "View original poster",
+    "charter": "Citizen's Charter"
+  },
+  "departmentHeads": {
+    "eyebrow": "City Hall Offices · {{count}} Heads",
+    "title": "Department & Office Heads",
+    "intro": "Directory of City of Bogo department heads, office chiefs, and unit administrators published in the official Citizen's Charter. Main City Hall trunklines: (032) 260-5310 / (032) 260-5311.",
+    "searchPlaceholder": "Search by office, name, or local number…",
+    "searchAria": "Search department and office heads",
+    "clearSearch": "Clear search",
+    "filterAria": "Filter offices by cluster",
+    "all": "All",
+    "showing": "Showing {{shown}} of {{total}} offices",
+    "noResults": "No matching offices found",
+    "noResultsHint": "Try a different office title, official name, or reset the cluster filter.",
+    "reset": "Reset filters",
+    "sourceNote": "Portraits and office contacts sourced from the official City of Bogo Citizen's Charter.",
+    "charter": "Citizen's Charter"
+  },
+  "legislation": {
+    "ordinances": {
+      "plural": "Ordinances",
+      "singular": "Ordinance",
+      "description": "Every city ordinance enacted by the Sangguniang Panlungsod of the City of Bogo, with links to the official documents published by the City Government."
+    },
+    "resolutions": {
+      "plural": "Resolutions",
+      "singular": "Resolution",
+      "description": "Every resolution adopted by the Sangguniang Panlungsod of the City of Bogo, with links to the official documents published by the City Government."
+    },
+    "searchPlaceholder": "Search {{kind}} by number or title…",
+    "searchAria": "Search {{kind}}",
+    "allYears": "All years",
+    "filterAria": "Filter by year",
+    "showing": "Showing {{shown}} of {{total}} {{kind}}",
+    "pageOf": " · page {{page}} of {{pages}}",
+    "noResults": "No matching {{kind}} found",
+    "noResultsHint": "Try a different number, a shorter title, or another year.",
+    "reset": "Reset filters",
+    "preview": "Preview",
+    "noDocument": "No document link",
+    "download": "Download",
+    "previous": "Previous",
+    "next": "Next",
+    "of": "of",
+    "pagination": "Pagination",
+    "sourceNote": "Titles and document links come from the official City Government of Bogo list (snapshot 7 December 2025).",
+    "officialList": "Official {{kind}} list"
+  },
+  "charter": {
+    "eyebrow": "City of Bogo, Cebu · Citizens’ Charter",
+    "title": "Service standards, as published",
+    "intro": "What each frontline service requires, the steps it takes, who handles it, how long it runs, and what it costs — transcribed from the Service Standard Procedures pages of the city’s Citizens’ Charter.",
+    "stats": "{{services}} services · {{offices}} offices · reviewed {{date}}",
+    "offices": "Offices",
+    "allServices": "All services",
+    "note": "These are transcriptions, not new rules. Fees, forms, and counters can change between charter editions, so confirm with the office before you transact. The City Health Office, City Engineering Office, and Human Resource Management Office standards come from the 2016 edition published on the city website; the rest are from the 2023 edition. The City Accountant, City Budget Office, and City Veterinary Office appear in the charter’s office list but have no service standard pages online, so they are not included here.",
+    "processingTime": "Processing time",
+    "fees": "Fees",
+    "requirements": "Requirements",
+    "steps": "Steps",
+    "noRequirements": "No documentary requirements.",
+    "clients": "Clients: {{clients}}",
+    "notStated": "Not stated in the charter",
+    "charterEdition": "{{year}} charter",
+    "service": "service",
+    "services": "services"
+  },
+  "contact": {
+    "eyebrow": "Important contacts",
+    "title": "Need help? Start here.",
+    "intro": "Emergency numbers come first. For everyday city concerns, use the current office directory so you reach the right team.",
+    "helpEyebrow": "Help available 24/7",
+    "helpTitle": "Bogo emergency numbers",
+    "helpNote": "If someone is in immediate danger, call 911 now.",
+    "lines": {
+      "national": {
+        "title": "National emergency hotline",
+        "description": "Police, fire, medical, and other urgent emergencies anywhere in the city."
+      },
+      "commandCenter": {
+        "title": "Bogo City Command Center",
+        "description": "City command centre for fire, medical, disaster, and other urgent incidents."
+      },
+      "cbdrrmo": {
+        "title": "CBDRRMO operations",
+        "description": "Disaster response, rescue, and evacuation coordination, staffed 24 hours a day."
+      },
+      "police": {
+        "title": "Bogo City Police Station",
+        "description": "Police response, blotter reports, and public safety assistance."
+      },
+      "fire": {
+        "title": "Bogo City Fire Station",
+        "description": "Fire response, rescue assistance, and fire safety inspections."
+      },
+      "medical": {
+        "title": "Emergency medical services",
+        "description": "Call Cebu Provincial Hospital – Bogo City for urgent medical help."
+      }
+    },
+    "offices": {
+      "mayor": {
+        "title": "City Mayor’s Office",
+        "email": "Email:",
+        "visit": "Visit:"
+      },
+      "cdrrmo": {
+        "title": "CDRRMO office",
+        "address": "New Bogo City Hall Compound, Buac, Brgy. Cayang, Bogo City, Cebu 6010",
+        "note": "The emergency operations centre is staffed 24 hours a day."
+      },
+      "findOffice": {
+        "title": "Find a city office",
+        "body": "Look up a department or office head’s phone number, email, and the services they handle.",
+        "link": "Open the city directory"
+      },
+      "health": {
+        "title": "City Health Services Office",
+        "body": "Find health programs, facilities, and the latest ways to contact the City Health Office.",
+        "link": "Visit the Health services page"
+      }
+    },
+    "checkedTitle": "We checked these contacts on 7 December 2026:",
+    "checkedBody": "City Hall trunklines and the City Mayor’s Office email come from the city’s official channels, the CBDRRMO, police, fire, and command centre numbers are the ones published in the city’s 24/7 hotline strip, and the national 911 line is operated by the Philippine National Police and Bureau of Fire Protection. If a number does not connect during an emergency, call 911.",
+    "trunklines": "City Hall trunklines:"
   },
   "joinUs": {
     "stripTitle": "Join the #CivicTech Revolution",

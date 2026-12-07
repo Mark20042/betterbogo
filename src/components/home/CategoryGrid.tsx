@@ -1,4 +1,5 @@
 import * as LucideIcons from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import LinkCard from '../ui/LinkCard';
 
 export interface CategoryGridItem {
@@ -18,10 +19,15 @@ const getIcon = (name: string) => {
 export default function CategoryGrid({
   categories,
   basePath,
+  useSummary = false,
 }: {
   categories: CategoryGridItem[];
   basePath: string;
+  /** Prefer the shorter home-page summary over the full description. */
+  useSummary?: boolean;
 }) {
+  const { t } = useTranslation();
+
   return (
     <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
       {categories.map(category => (
@@ -29,8 +35,15 @@ export default function CategoryGrid({
           key={category.slug}
           to={`${basePath}/${category.slug}`}
           icon={getIcon(category.icon)}
-          title={category.category}
-          description={category.description}
+          title={t(`categories.${category.slug}.name`, category.category)}
+          description={
+            useSummary
+              ? t(`categories.${category.slug}.summary`, category.description)
+              : t(
+                  `categories.${category.slug}.description`,
+                  category.description
+                )
+          }
         />
       ))}
     </div>
