@@ -1,9 +1,9 @@
-import { ExternalLink } from 'lucide-react';
+import { Check, ExternalLink } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import Breadcrumbs from '../ui/Breadcrumbs';
 import Container from '../ui/Container';
 import { Heading } from '../ui/Heading';
 import Section from '../ui/Section';
-import { Text } from '../ui/Text';
 import SEO from '../SEO';
 import {
   CITIZENS_CHARTER_SOURCE,
@@ -13,17 +13,9 @@ import {
   type OfficialRecord,
 } from '../../data/bogoOfficials';
 
-const BREADCRUMBS = [
-  { label: 'Home', href: '/' },
-  { label: 'Government', href: '/government' },
-  { label: 'Departments', href: '/government/departments' },
-  {
-    label: '8th Sangguniang Panlungsod',
-    href: '/government/departments/legislative',
-  },
-];
-
 function OfficialCard({ official }: { official: OfficialRecord }) {
+  const { t } = useTranslation();
+
   return (
     <article className="flex h-full flex-col rounded-2xl border border-ed-rule bg-ed-paper p-6">
       <div className="flex items-center gap-4">
@@ -44,14 +36,14 @@ function OfficialCard({ official }: { official: OfficialRecord }) {
       {official.committees.length > 0 && (
         <div className="mt-5 border-t border-ed-rule pt-4">
           <p className="text-xs font-semibold uppercase tracking-[0.08em] text-ed-ink-4">
-            Committee Chair On
+            {t('legislative.committee')}
           </p>
           <ul className="mt-2 space-y-1.5 text-sm leading-relaxed text-ed-ink-2">
             {official.committees.map(committee => (
               <li key={committee} className="flex gap-2">
-                <span
+                <Check
                   aria-hidden="true"
-                  className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-ed-navy"
+                  className="mt-[2px] h-3.5 w-3.5 shrink-0 text-ed-navy"
                 />
                 <span>{committee}</span>
               </li>
@@ -64,6 +56,20 @@ function OfficialCard({ official }: { official: OfficialRecord }) {
 }
 
 export default function LegislativeDepartmentView() {
+  const { t } = useTranslation();
+  const breadcrumbs = [
+    { label: t('common.home'), href: '/' },
+    { label: t('navbar.government'), href: '/government' },
+    {
+      label: t('categories.departments.name'),
+      href: '/government/departments',
+    },
+    {
+      label: t('legislative.title'),
+      href: '/government/departments/legislative',
+    },
+  ];
+
   return (
     <>
       <SEO
@@ -72,26 +78,28 @@ export default function LegislativeDepartmentView() {
         keywords="8th Sangguniang Panlungsod, Bogo City Councilors, Carlo Jose Martinez, Bogo City Legislative Department"
       />
 
-      <section className="border-b border-ed-rule bg-ed-paper-2 py-10 md:py-14">
+      <section className="border-b-4 border-ed-moss bg-ed-navy-2 py-14 text-ed-on-band max-md:py-8">
         <Container>
-          <Breadcrumbs className="mb-8" items={BREADCRUMBS} />
+          <Breadcrumbs className="mb-8" items={breadcrumbs} onBand />
           <div className="max-w-[850px]">
-            <span className="eyebrow text-ed-navy">
-              Legislative Department · 2025–2028 Term
+            <span className="eyebrow text-ed-stone">
+              {t('legislative.eyebrow')}
             </span>
-            <Heading className="mt-3">8th Sangguniang Panlungsod</Heading>
-            <Text size="lg" className="mb-0">
-              The City Council of the City of Bogo, Cebu — presided over by the
-              City Vice Mayor alongside 10 elected City Councilors and 2
-              ex-officio presidents representing the barangays and youth sector.
-            </Text>
+            <h1 className="mt-3 font-display text-[clamp(32px,5vw,56px)] font-bold leading-none tracking-[-0.02em] text-ed-on-band max-md:text-[28px]">
+              {t('legislative.title')}
+            </h1>
+            <p className="mt-4 max-w-2xl text-lg leading-relaxed text-ed-on-band/85 max-md:text-[15px] max-md:leading-snug">
+              {t('legislative.intro')}
+            </p>
           </div>
         </Container>
       </section>
 
       <Section>
         <div className="mb-12">
-          <span className="eyebrow text-ed-navy">Presiding Officer</span>
+          <span className="eyebrow text-ed-navy">
+            {t('legislative.presiding')}
+          </span>
           <div className="mt-4 flex flex-col gap-6 rounded-2xl border border-ed-rule bg-ed-paper p-6 sm:flex-row sm:items-center">
             <img
               src={PRESIDING_OFFICER.image}
@@ -100,15 +108,13 @@ export default function LegislativeDepartmentView() {
             />
             <div>
               <span className="eyebrow text-ed-navy">
-                City Vice Mayor &amp; Presiding Officer
+                {t('legislative.presidingRole')}
               </span>
               <h2 className="mt-1.5 font-display text-2xl font-bold text-ed-ink">
                 {PRESIDING_OFFICER.name}
               </h2>
               <p className="mt-2 max-w-[680px] text-[15px] leading-relaxed text-ed-ink-2">
-                Presides over sessions of the 8th Sangguniang Panlungsod and
-                signs all warrants drawn on the city treasury for expenditures
-                appropriated for the legislative body.
+                {t('legislative.presidingBody')}
               </p>
             </div>
           </div>
@@ -117,9 +123,13 @@ export default function LegislativeDepartmentView() {
         <div>
           <div className="mb-6 flex flex-wrap items-baseline justify-between gap-2">
             <div>
-              <span className="eyebrow text-ed-navy">Elected Members</span>
+              <span className="eyebrow text-ed-navy">
+                {t('legislative.elected')}
+              </span>
               <Heading level={2} className="mt-2 mb-0">
-                City Councilors ({ELECTED_COUNCILORS.length})
+                {t('legislative.councilors', {
+                  count: ELECTED_COUNCILORS.length,
+                })}
               </Heading>
             </div>
           </div>
@@ -131,9 +141,13 @@ export default function LegislativeDepartmentView() {
         </div>
 
         <div className="mt-14">
-          <span className="eyebrow text-ed-navy">Sectoral Representation</span>
+          <span className="eyebrow text-ed-navy">
+            {t('legislative.sectoral')}
+          </span>
           <Heading level={2} className="mt-2 mb-6">
-            Ex-Officio Members ({EX_OFFICIO_COUNCILORS.length})
+            {t('legislative.exOfficio', {
+              count: EX_OFFICIO_COUNCILORS.length,
+            })}
           </Heading>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             {EX_OFFICIO_COUNCILORS.map(official => (
@@ -143,10 +157,7 @@ export default function LegislativeDepartmentView() {
         </div>
 
         <div className="mt-12 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-ed-rule bg-ed-paper-2/60 px-6 py-4 text-sm text-ed-ink-2">
-          <span>
-            Portraits and committee assignments sourced from the official City
-            of Bogo Citizen&apos;s Charter.
-          </span>
+          <span>{t('legislative.sourceNote')}</span>
           <div className="flex flex-wrap gap-4">
             <a
               href={CITIZENS_CHARTER_SOURCE.posters.officials}
@@ -154,7 +165,8 @@ export default function LegislativeDepartmentView() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 font-medium text-ed-navy hover:underline"
             >
-              View original poster <ExternalLink className="h-3.5 w-3.5" />
+              {t('legislative.viewPoster')}{' '}
+              <ExternalLink className="h-3.5 w-3.5" />
             </a>
             <a
               href={CITIZENS_CHARTER_SOURCE.url}
@@ -162,7 +174,8 @@ export default function LegislativeDepartmentView() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 font-medium text-ed-navy hover:underline"
             >
-              Citizen&apos;s Charter <ExternalLink className="h-3.5 w-3.5" />
+              {t('legislative.charter')}{' '}
+              <ExternalLink className="h-3.5 w-3.5" />
             </a>
           </div>
         </div>

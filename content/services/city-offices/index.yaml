@@ -1,0 +1,28 @@
+# City Offices Category Pages
+# Office-based transactions of the City of Bogo: payments, clearances, IDs and
+# the city desks that issue them.
+
+pages:
+  - name: 'Settle city fees through the Notice of Payment'
+    slug: 'notice-of-payment'
+    description: 'Where the city publishes the fees and charges due for the current period, and how to settle them at the City Treasurer’s Office.'
+
+  - name: 'Get a COMELEC voter certification'
+    slug: 'comelec-voter-certification'
+    description: 'Request a certification of voter registration from the COMELEC desk in Bogo City — ₱75 certification fee and any valid ID.'
+
+  - name: 'Apply for an NBI clearance'
+    slug: 'nbi-clearance'
+    description: 'Requirements, fees and location for the NBI clearance service at the back of the Bogo City Hall building.'
+
+  - name: 'Get a Postal ID or send mail'
+    slug: 'postal-id-and-mailing'
+    description: 'Postal ID requirements and schedule, plus mailing services at the Bogo City postal office behind City Hall.'
+
+  - name: 'Attend pre-marriage orientation and counselling (POPCOM)'
+    slug: 'popcom-pre-marriage-counselling'
+    description: 'The Commission on Population and Development pre-marriage orientation and counselling seminar required before a marriage license.'
+
+  - name: 'Get BTMO permits and traffic clearance'
+    slug: 'btmo-permits-and-traffic-clearance'
+    description: 'Franchise, road worthiness, sticker and traffic violation clearances issued by the Bogo Traffic Management Office, with current fees.'

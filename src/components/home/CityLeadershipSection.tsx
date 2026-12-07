@@ -51,17 +51,46 @@ export default function CityLeadershipSection() {
           {cityLeadership.map(leader => (
             <div
               key={leader.id}
-              className="group relative isolate overflow-hidden px-6 pb-9 pt-9 transition-colors duration-300 hover:bg-ed-on-band/[0.05] lg:px-8 lg:pb-12 lg:pt-11"
+              className="group relative isolate flex flex-col overflow-hidden px-5 py-7 transition-colors duration-300 hover:bg-ed-on-band/[0.05] sm:px-6 md:py-8 lg:px-7 lg:pb-10"
             >
-              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-ed-seal">
+              <div className="relative overflow-hidden rounded-xl bg-ed-navy-ink/40 ring-1 ring-inset ring-ed-on-band/15">
+                {leader.image ? (
+                  <img
+                    src={leader.image}
+                    alt={`Official portrait of ${leader.name}`}
+                    loading="lazy"
+                    style={{
+                      objectPosition: leader.imagePosition ?? '50% 50%',
+                    }}
+                    className="aspect-square w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                  />
+                ) : (
+                  <div
+                    className="relative grid aspect-square w-full place-items-center overflow-hidden"
+                    aria-hidden
+                  >
+                    <span className="pointer-events-none absolute -top-12 left-1/2 h-44 w-44 -translate-x-1/2 rounded-full bg-ed-on-band/[0.08] blur-2xl" />
+                    <span className="relative grid h-[88px] w-[88px] place-items-center rounded-full border border-ed-seal/35 bg-ed-navy-ink/30 font-display text-xl font-bold tracking-[0.14em] text-ed-seal/85">
+                      {leader.initials}
+                    </span>
+                  </div>
+                )}
+
+                <div
+                  className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-ed-navy-ink/75 via-ed-navy-ink/20 to-transparent"
+                  aria-hidden
+                />
+              </div>
+
+              <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.2em] text-ed-seal">
                 {t(`leadership.roles.${leader.roleKey}`)}
               </p>
 
-              <h3 className="mt-4 whitespace-nowrap font-display text-[clamp(14px,4vw,22px)] font-bold leading-none tracking-[-0.025em] text-ed-on-band lg:text-[clamp(13px,1.45vw,22px)]">
+              <h3 className="mt-3 font-display text-[clamp(16px,4vw,22px)] font-bold leading-[1.15] tracking-[-0.025em] text-ed-on-band lg:text-[clamp(15px,1.25vw,21px)]">
                 {leader.name}
               </h3>
 
-              <div className="mt-9 flex items-center gap-3">
+              <div className="mt-7 flex items-center gap-3 lg:mt-auto lg:pt-9">
                 <span className="h-[2px] w-9 bg-ed-gold transition-all duration-300 group-hover:w-14" />
                 <span className="h-px flex-1 bg-ed-on-band/15" />
               </div>

@@ -1,6 +1,122 @@
 {
   "site_name": "BetterBogo — Lungsod ng Bogo",
   "site_description": "Isang community-run na portal ng impormasyon para sa Lungsod ng Bogo",
+  "common": {
+    "home": "Tahanan",
+    "search": "Maghanap",
+    "clearSearch": "I-clear ang paghahanap",
+    "resetFilters": "I-reset ang mga filter",
+    "previous": "Nauna",
+    "next": "Susunod",
+    "all": "Lahat",
+    "of": "ng",
+    "online": "Online",
+    "loading": "Naglo-load…",
+    "loadingPages": "Naglo-load ng mga pahina…"
+  },
+  "breadcrumbs": {
+    "services": "Mga Serbisyo",
+    "government": "Pamahalaan",
+    "departments": "Mga Kagawaran",
+    "facilities": "Mga Pasilidad",
+    "guides-and-regulations": "Mga Gabay at Regulasyon",
+    "legislative": "Lehislatibo",
+    "transparency-documents": "Mga Dokumento ng Transparency",
+    "city-data": "Estadistika",
+    "contact": "Makipag-ugnayan",
+    "search": "Maghanap"
+  },
+  "categories": {
+    "health-services": {
+      "name": "Mga Serbisyong Pangkalusugan",
+      "summary": "Mga klinika, bakuna at pangangalaga sa ospital.",
+      "description": "Mga pampublikong serbisyong pangkalusugan sa Lungsod ng Bogo, kabilang ang mga health station ng barangay, bakuna, pangangalaga sa mga buntis, at gabay sa ospital."
+    },
+    "education": {
+      "name": "Edukasyon",
+      "summary": "Daycare, scholarship at suporta sa paaralan.",
+      "description": "Pagpapa-enrol sa daycare at preschool, mga lokal na scholarship, at mga programang pang-edukasyon sa Lungsod ng Bogo."
+    },
+    "business": {
+      "name": "Negosyo at Kabuhayan",
+      "summary": "Mga permit, clearance at programang pangkabuhayan.",
+      "description": "Mga business permit, barangay clearance, pag-renew ng lokal na buwis, puwesto sa pampublikong palengke, at programang pangkabuhayan sa Bogo."
+    },
+    "city-offices": {
+      "name": "Mga Opisina ng Lungsod",
+      "summary": "Mga bayad, clearance, ID at city desk.",
+      "description": "Mga transaksyon sa mga opisina ng Bogo: notice of payment, COMELEC voter certification, NBI clearance, Postal ID, pre-marriage counselling at BTMO permits."
+    },
+    "social-welfare": {
+      "name": "Kagalingang Panlipunan",
+      "summary": "Tulong para sa mga senior, PWD at pamilyang nangangailangan.",
+      "description": "Tulong para sa mga senior citizen, PWD, solo parent, at mahihirap na pamilya sa 29 barangay ng Bogo."
+    },
+    "agriculture-fisheries": {
+      "name": "Agrikultura at Pangisdaan",
+      "summary": "Suporta para sa mga magsasaka at mangingisda.",
+      "description": "Suporta para sa mga magsasaka at mangingisda ng Bogo, kabilang ang mga agricultural input, pangangalaga sa hayop, at pagsasanay sa kabuhayan."
+    },
+    "infrastructure-public-works": {
+      "name": "Imprastruktura at Pampublikong Gawain",
+      "summary": "Mga kalsada, drainage at pampublikong pasilidad.",
+      "description": "Pag-uulat ng mga isyu sa kalsada o drainage, pampublikong pasilidad, utilities, at proyektong imprastruktura sa Bogo."
+    },
+    "garbage-waste-disposal": {
+      "name": "Basura at Pagtatapon ng Basura",
+      "summary": "Iskedyul ng koleksyon at mga patakaran sa basura.",
+      "description": "Mga alituntunin sa solid waste management, segregation, at impormasyon sa koleksyon para sa mga tahanan at negosyo sa Bogo."
+    },
+    "environment": {
+      "name": "Kalikasan",
+      "summary": "Pangangalaga sa baybayin, pagtatanim ng puno at konserbasyon.",
+      "description": "Konserbasyon ng baybayin at kalikasan, pagtatanim ng puno, at mga programang pang-ekolohiya sa Bogo."
+    },
+    "disaster-preparedness": {
+      "name": "Paghahanda sa Kalamidad",
+      "summary": "Mga gabay sa paghahanda at pagtugon sa emerhensiya.",
+      "description": "Mga gabay sa paghahanda sa kalamidad, koordinasyon sa pagtugon sa emerhensiya, at mga pamamaraan ng paglikas para sa mga residente ng Bogo."
+    },
+    "housing-land-use": {
+      "name": "Pabahay at Paggamit ng Lupa",
+      "summary": "Zoning, building permit at mga programang pabahay.",
+      "description": "Mga zoning clearance, building permit, at impormasyon sa programang pabahay para sa Lungsod ng Bogo."
+    },
+    "departments": {
+      "name": "Mga Kagawaran",
+      "description": "Tuklasin ang Executive Department, Ika-8 Sangguniang Panlungsod, 29 barangay, at mga opisina ng City Hall ng Lungsod ng Bogo, Cebu."
+    },
+    "facilities": {
+      "name": "Mga Pasilidad",
+      "description": "Mga paaralan, pasilidad pangkalusugan, sentro ng kagalingang panlipunan, protective services at sports venue ng Lungsod ng Bogo, ayon sa paglalathala ng Pamahalaang Lungsod.",
+      "indexTitle": "Mga Pasilidad ng Lungsod",
+      "indexDescription": "Mga pasilidad na pinapatakbo at sinusuportahan ng lungsod ng Bogo: mga paaralan, pasilidad pangkalusugan, sentro ng kagalingang panlipunan, protective services, at sports at recreation venue."
+    },
+    "guides-and-regulations": {
+      "name": "Mga Gabay at Regulasyon",
+      "description": "I-access ang mga step-by-step na gabay, ordinansa at resolusyon ng Sangguniang Panlungsod, at mga lokal na regulasyon.",
+      "indexTitle": "Mga Ordinansa at Resolusyon",
+      "indexDescription": "Ang kumpletong talaan ng lokal na lehislasyon: 166 na ordinansa at 413 na resolusyon ng Sangguniang Panlungsod, bawat isa ay may link sa opisyal na dokumentong inilathala ng Pamahalaang Lungsod ng Bogo."
+    },
+    "legislative": {
+      "name": "Lehislatibo",
+      "description": "Ang Ika-8 Sangguniang Panlungsod ng Lungsod ng Bogo, Cebu: ang Bise Alkalde, 10 nahalal na konsehal, at 2 ex-officio president.",
+      "indexTitle": "Ika-8 Sangguniang Panlungsod",
+      "indexDescription": "Ang Konseho ng Lungsod ng Bogo, Cebu (2025–2028), pinamumunuan ni Bise Alkalde Hon. Atty. Carlo Jose Martinez kasama ang 10 nahalal na Konsehal ng Lungsod."
+    },
+    "reports-and-statistics": {
+      "name": "Mga Ulat at Estadistika",
+      "description": "I-access ang demographic data ng Bogo (90,187 residente, 2024 PSA Census), pampublikong ulat, at performance metrics."
+    },
+    "public-consultations": {
+      "name": "Pampublikong Konsultasyon",
+      "description": "Makilahok sa mga pampublikong konsultasyon at magbahagi ng civic feedback sa mga inisyatiba at polisiya ng Bogo."
+    },
+    "transparency-documents": {
+      "name": "Mga Dokumento ng Transparency",
+      "description": "I-access ang mga FOI release, budget, procurement record, at dokumentong pang-transparency para sa Bogo."
+    }
+  },
   "hero": {
     "title": "Maligayang Pagdating sa BetterBogo",
     "subtitle": "Isang community-run na portal para sa mga serbisyong publiko, opisyal ng lungsod, direktoryo ng 29 barangay, at impormasyon ng Lungsod ng Bogo.",
@@ -19,7 +135,7 @@
   "governmentActivity": {
     "label": "Pamahalaan",
     "title": "Mga Gawain ng Pamahalaan",
-    "description": "Tuklasin ang Tanggapan ng Alkalde, 8th Sangguniang Panlungsod, 29 barangay, ordinansa, at mga dokumentong pang-transparency ng Lungsod ng Bogo."
+    "description": "Tuklasin ang Executive Department, Ika-8 Sangguniang Panlungsod, 29 barangay, ordinansa, at mga dokumentong pang-transparency ng Lungsod ng Bogo."
   },
   "leadership": {
     "label": "Pamunuan ng Lungsod",
@@ -29,6 +145,33 @@
       "mayor": "Alkalde ng Lungsod",
       "viceMayor": "Bise Alkalde ng Lungsod",
       "representative": "Kinatawan ng Ika-4 na Distrito ng Cebu"
+    }
+  },
+  "history": {
+    "label": "Maikling kasaysayang sibiko",
+    "title": "Paano naging lungsod ang Bogo ngayon",
+    "description": "Nagsisimula ang kuwento sa dalampasigan sa ilalim ng punong bogo at dumaan sa isang parokya, isang charter, at isang desisyon ng korte.",
+    "entries": {
+      "settlement": {
+        "kicker": "Unang pamayanan",
+        "title": "Isang pamayanan sa ilalim ng punong bogo",
+        "body": "Isang punong bogo ang nagbigay lilim sa dalampasigang kinatatayuan ngayon ng Bogo wharf, at naging tagpuan ito ng mga katutubo at mangangalakal na nagpapalitan ng kalakal mula sa mga layag. Pagsapit ng 1600, may pamayanan nang nabuo roon, na naging barangay ng Daan Bantayan."
+      },
+      "town": {
+        "kicker": "Bayan at parokya",
+        "title": "Humihiwalay ang Bogo sa Daan Bantayan",
+        "body": "Noong 1850, itinalaga ng Obispo ng Cebu si Fr. Jaime Micalot bilang unang kura paroko ng Bogo, at naging hiwalay na bayan ito. Pinili si San Vicente Ferrer bilang patron, at idinaos ang unang Misa noong Abril ng taon ding iyon."
+      },
+      "charter": {
+        "kicker": "Charter ng lungsod",
+        "title": "Nagiging lungsod ang Bogo",
+        "body": "Ang Republic Act No. 9390, nilagdaan noong 15 Marso 2007, ang gumawa sa Bogo bilang isang lungsod. Niratipika ng mga botante ang charter sa plebisito noong 16 Hunyo 2007, at ang 29 barangay nito ay naging barangay ng isang lungsod."
+      },
+      "affirmed": {
+        "kicker": "Kinumpirma ang pagkalungsod",
+        "title": "Tinapos ng korte ang katayuan ng Bogo",
+        "body": "Noong Agosto 2010, binawi ng Korte Suprema ang mga batas sa pagkalungsod ng 16 lokal na pamahalaan, at bumalik sa pagiging bayan ang Bogo. Nagbago ng desisyon ang Korte noong 15 Pebrero 2011 at pinagtibay ang RA 9390; naging pinal ang pagkalungsod noong Hunyo 2011."
+      }
     }
   },
   "barangays": {
@@ -47,24 +190,357 @@
     "directory": "Direktoryo ng barangay",
     "source": "Mga hangganan: PSA / NAMRIA barangay shapefile (2011) sa pamamagitan ng philippines-psgc-shapefiles. Pinapasimpleng mapa para sa paggalugad, hindi para sa pagtukoy ng legal na hangganan."
   },
+  "missionVision": {
+    "label": "Misyon at bisyon",
+    "title": "Ano ang pinagsisikapan ng pamahalaang lungsod",
+    "description": "Ang bisyon at misyon na pinagtibay sa Citizen's Charter ng City Government of Bogo.",
+    "vision": {
+      "label": "Vision",
+      "statement": "The City of Bogo is a green, livable, family-centric lifestyle hub in the Visayas, propelled by a resilient and empowered citizenry, led by strategic leaders committed to deliver future-ready infrastructure towards intergenerational sustainable development and dynamic economic growth."
+    },
+    "mission": {
+      "label": "Mission",
+      "statement": "To efficiently deliver impact-driven, transformative and family-centric programs, projects and services that ensure intergenerational sustainable development and dynamic economic growth."
+    }
+  },
+  "cityData": {
+    "label": "Bogo sa mga numero",
+    "title": "Isang mabilis na tingin sa lungsod.",
+    "seeMore": "Tingnan ang mas maraming datos ng lungsod",
+    "showLess": "Ipakita nang kaunti",
+    "populationTitle": "Pagbabago ng populasyon",
+    "populationNote": "Lumaki ang populasyon ng Bogo nang humigit-kumulang 0.37% kada taon mula 2020 hanggang 2024, ayon sa PSA.",
+    "year": "Taon ng census",
+    "population": "Populasyon",
+    "change": "Pagbabago mula sa nakaraang census",
+    "sourceNote": "Paano namin sinuri ang mga numero: inihambing noong 1 Disyembre 2026 sa PSA (2024 POPCEN, PSGC) at mga pigura ng Wikipedia/PSA. Ang Bogo ay component city ng Cebu sa Rehiyon VII (Central Visayas), Ika-4 na Distrito. Ang income class ay na-update sa ika-4 (PSA PSGC 2025); ang website ng lungsod (2016) ay naglilista pa rin ng ika-6 na klase.",
+    "pageEyebrow": "Bogo sa mga numero",
+    "pageTitle": "Mas malinaw na larawan ng lungsod.",
+    "pageIntro": "Tuklasin ang populasyon, ekonomiya at araw-araw na indicator ng Bogo sa isang lugar. Ipinapakita ng bawat numero kung kailan ito sinukat at saan nagmula.",
+    "stats": {
+      "population": "Populasyon",
+      "barangays": "Mga Barangay",
+      "landArea": "Lawak ng lupa",
+      "density": "Densidad ng populasyon",
+      "households": "Mga sambahayan",
+      "incomeClass": "Klase ng kita",
+      "revenue": "Kita ng lungsod",
+      "assets": "Mga ari-arian ng lungsod",
+      "poverty": "Insidente ng kahirapan",
+      "voters": "Mga rehistradong botante"
+    }
+  },
   "weather": {
     "title": "Ulat Panahon"
   },
   "forex": {
     "title": "Palitan ng Salapi"
   },
-  "news": {
-    "title": "Pinakabagong Balita at Anunsyo"
-  },
   "footer": {
     "copyright": "© 2026 BetterBogo (BetterGov.ph). Bukas at community-maintained na civic portal para sa Lungsod ng Bogo, Cebu."
   },
+  "footerNav": {
+    "portalLabel": "BetterGov.ph Portal",
+    "about": {
+      "title": "Tungkol",
+      "aboutBetterBogo": "Tungkol sa BetterBogo",
+      "accessibility": "Accessibility",
+      "officialWebsite": "Opisyal na Website ng Lungsod ng Bogo",
+      "charter": "Citizen's Charter",
+      "github": "BetterBogo sa GitHub"
+    },
+    "services": {
+      "title": "Mga Serbisyo",
+      "allServices": "Lahat ng Serbisyo",
+      "disasterPreparedness": "Paghahanda sa Kalamidad"
+    },
+    "government": {
+      "title": "Pamahalaan",
+      "executive": "Executive Department",
+      "legislative": "Ika-8 Sangguniang Panlungsod",
+      "departmentHeads": "Mga Pinuno ng Kagawaran at Opisina",
+      "barangays": "29 na Barangay",
+      "openData": "Open Data PH",
+      "foi": "Freedom of Information",
+      "betterGov": "BetterGov.ph"
+    }
+  },
   "navbar": {
+    "home": "Tahanan",
     "government": "Pamahalaan",
+    "facilities": "Pasilidad",
     "services": "Mga Serbisyo",
+    "statistics": "Estadistika",
+    "projects": "Mga Proyekto",
+    "ordinances": "Mga Ordinansa",
+    "legislative": "Lehislatibo",
+    "transparency": "Transparency",
+    "contact": "Makipag-ugnayan",
     "hotlines": "Mga Hotline",
     "holidays": "Mga Pista Opisyal",
-    "about": "Tungkol"
+    "about": "Tungkol",
+    "openMenu": "Buksan ang pangunahing menu",
+    "closeMenu": "Isara ang pangunahing menu",
+    "language": "Wika",
+    "facilitiesItems": {
+      "education": "Edukasyon",
+      "health": "Kalusugan",
+      "socialWelfare": "Kagalingang Panlipunan",
+      "protectiveServices": "Mga Serbisyong Protektibo",
+      "sportsAndRecreation": "Palakasan at Libangan"
+    }
+  },
+  "startingPoints": {
+    "label": "Magsimula rito",
+    "title": "Mga madalas na simulan",
+    "description": "Kapag online ang isang serbisyo, direktang dinadala ka namin sa opisyal na pahina ng lungsod. Kung hindi, bawat shortcut ay nagbubukas ng step-by-step na gabay.",
+    "online": "Online",
+    "items": {
+      "business-permits": {
+        "title": "Mga business permit at pagbabayad",
+        "description": "Mag-apply o mag-renew ng business permit at magbayad ng business tax online sa opisyal na BPLO portal ng lungsod.",
+        "action": "Pumunta sa Bogo online BPLS"
+      },
+      "certificates-city-services": {
+        "title": "Mga sertipiko at serbisyo ng lungsod",
+        "description": "Humingi ng tulong sa civil records, kalusugan, kagalingang panlipunan, building permit, at iba pa — bawat entry ay nagbubukas ng step-by-step na gabay ng Bogo.",
+        "action": "Maghanap ng serbisyo"
+      },
+      "city-office-directory": {
+        "title": "Direktoryo ng mga opisina ng lungsod",
+        "description": "Hanapin ang mga kagawaran, opisina, at 29 barangay, kasama ang Citizen’s Charter at contact details.",
+        "action": "Maghanap ng opisina ng lungsod"
+      }
+    }
+  },
+  "sources": {
+    "label": "Suriin ang aming gawain",
+    "title": "Saan nagmula ang mga fact na ito"
+  },
+  "hotlines": {
+    "caption": "Mga Hotline",
+    "commandCenter": "Command Center",
+    "cbdrrmo": "CBDRRMO",
+    "police": "Istasyon ng Pulis",
+    "fire": "Istasyon ng Bumbero",
+    "dateTime": "Kasalukuyang petsa at oras sa Pilipinas"
+  },
+  "servicesDirectory": {
+    "eyebrow": "Lungsod ng Bogo, Cebu · Direktoryo ng Serbisyo",
+    "titleAll": "Mga Serbisyo ng Lungsod ng Bogo",
+    "descriptionAll": "Mag-browse ng mga pampublikong serbisyo sa Lungsod ng Bogo, Cebu. I-filter ayon sa kategorya o maghanap ng mga permit, clearance, pangangalagang pangkalusugan, scholarship, at step-by-step na lokal na gabay.",
+    "descriptionCategory": "Mag-browse ng {{category}} sa Lungsod ng Bogo, Cebu. Bawat entry ay nagbubukas ng built-in na gabay ng BetterBogo na may mga requirement, hakbang, at kontak ng City Hall.",
+    "searchPlaceholder": "Maghanap ng permit, clearance, serbisyong pangkalusugan, scholarship…",
+    "searchAria": "Maghanap ng mga serbisyo ng Lungsod ng Bogo",
+    "search": "Maghanap",
+    "charterLink": "Mga pamantayan ng Citizens’ Charter",
+    "charterNote": "Mga Requirement · Hakbang · Bayarin · Oras ng pagproseso",
+    "filterAria": "Mga filter ng serbisyo",
+    "refine": "I-filter",
+    "category": "Kategorya",
+    "allCategories": "Lahat ng kategorya",
+    "allOf": "Lahat ng {{category}}",
+    "result": "resulta",
+    "results": "resulta",
+    "clearFilters": "I-clear ang mga filter",
+    "noResultsTitle": "Walang nahanap na serbisyo ng Bogo City",
+    "noResultsHint": "Subukan ang ibang keyword o i-clear ang mga aktibong filter ng kategorya.",
+    "processingTime": "Oras ng pagproseso:",
+    "fees": "Bayarin:",
+    "feesInStandard": "nakasaad sa service standard",
+    "note": "Tandaan:",
+    "charterMeta": "Citizens' Charter {{year}} · Sinuri {{date}}",
+    "guideMeta": "Gabay ng BetterBogo · Sinuri {{date}}",
+    "standard": "Pamantayan",
+    "guide": "Gabay",
+    "charterStandardLink": "Pamantayan ng charter →",
+    "guideLink": "Basahin ang gabay ng Bogo →"
+  },
+  "categoryPage": {
+    "notFoundTitle": "Hindi nahanap ang kategorya",
+    "notFoundDescription": "Hindi umiiral ang kategoryang hinahanap mo."
+  },
+  "document": {
+    "loading": "Naglo-load ng dokumento…",
+    "notFoundTitle": "Hindi nahanap ang dokumento",
+    "noDocument": "Walang tinukoy na dokumento",
+    "loadFailed": "Nabigo ang pag-load ng dokumento",
+    "onThisPage": "Sa pahinang ito"
+  },
+  "searchPage": {
+    "eyebrow": "Maghanap",
+    "title": "Maghanap ng serbisyo o opisina",
+    "placeholder": "Subukan: business permit",
+    "aria": "Maghanap ng serbisyo, kagawaran, gabay",
+    "searching": "Naghahanap…",
+    "noResults": "Walang resulta para sa",
+    "resultsFor_one": "{{count}} resulta para sa “{{query}}”",
+    "resultsFor_other": "{{count}} resulta para sa “{{query}}”",
+    "startTyping": "Magsimulang mag-type upang maghanap sa mga serbisyo at impormasyon ng pamahalaan.",
+    "unavailableTitle": "Hindi available ang paghahanap",
+    "unavailable": "Hindi available ang paghahanap. Pakisubukan muli mamaya."
+  },
+  "executive": {
+    "term": "Termino 2025–2028",
+    "title": "Executive Department",
+    "intro": "Pamunuan ng Local Government Unit ng Lungsod ng Bogo, Cebu (Component City, Ika-4 na Lehislatibong Distrito ng Cebu, Rehiyon VII) — naglilingkod sa 90,187 residente sa 29 barangay.",
+    "termLabel": "Termino",
+    "mandates": "Mga Pangunahing Mandato",
+    "directoryEyebrow": "Direktoryo ng City Hall",
+    "contactTitle": "Impormasyon sa Pakikipag-ugnayan",
+    "contactIntroBefore": "Inilalathala ng BetterBogo ang opisyal na kontak ng Lungsod ng Bogo na na-verify mula sa",
+    "contactIntroAfter": "at mga pangunahing pampublikong ahensya.",
+    "address": "Address ng City Hall",
+    "trunklines": "Mga Trunkline ng City Hall",
+    "channels": "Opisyal na Channel",
+    "website": "Website",
+    "facebook": "Facebook",
+    "legislativeEyebrow": "Sangay na Lehislatibo",
+    "legislativeTitle": "Ika-8 Sangguniang Panlungsod",
+    "legislativeDescription": "Tingnan ang lahat ng 10 nahalal na Konsehal, ABC at SKF ex-officio president, at ang kanilang committee chairmanship.",
+    "headsEyebrow": "Mga Opisina ng City Hall",
+    "headsTitle": "Mga Pinuno ng Kagawaran at Opisina ({{count}})",
+    "headsDescription": "Hanapin ang lahat ng department head, office chief, at unit administrator ng Lungsod ng Bogo na may direktang lokal na numero."
+  },
+  "legislative": {
+    "eyebrow": "Lehislatibong Kagawaran · Termino 2025–2028",
+    "title": "Ika-8 Sangguniang Panlungsod",
+    "intro": "Ang Konseho ng Lungsod ng Bogo, Cebu — pinamumunuan ng Bise Alkalde kasama ang 10 nahalal na Konsehal ng Lungsod at 2 ex-officio president na kumakatawan sa mga barangay at sektor ng kabataan.",
+    "presiding": "Namumunong Opisyal",
+    "presidingRole": "Bise Alkalde at Namumunong Opisyal",
+    "presidingBody": "Namumuno sa mga sesyon ng Ika-8 Sangguniang Panlungsod at lumalagda sa lahat ng warrant na inilabas sa treasury ng lungsod para sa mga gastos na inilaan sa lehislatibong katawan.",
+    "elected": "Mga Nahalal na Miyembro",
+    "councilors": "Mga Konsehal ng Lungsod ({{count}})",
+    "sectoral": "Representasyon ng Sektor",
+    "exOfficio": "Mga Ex-Officio na Miyembro ({{count}})",
+    "committee": "Tagapangulo ng Komite",
+    "sourceNote": "Ang mga larawan at committee assignment ay mula sa opisyal na Citizen's Charter ng Lungsod ng Bogo.",
+    "viewPoster": "Tingnan ang orihinal na poster",
+    "charter": "Citizen's Charter"
+  },
+  "departmentHeads": {
+    "eyebrow": "Mga Opisina ng City Hall · {{count}} Pinuno",
+    "title": "Mga Pinuno ng Kagawaran at Opisina",
+    "intro": "Direktoryo ng mga department head, office chief, at unit administrator ng Lungsod ng Bogo na inilathala sa opisyal na Citizen's Charter. Pangunahing trunkline ng City Hall: (032) 260-5310 / (032) 260-5311.",
+    "searchPlaceholder": "Maghanap ayon sa opisina, pangalan, o lokal na numero…",
+    "searchAria": "Maghanap ng pinuno ng kagawaran at opisina",
+    "clearSearch": "I-clear ang paghahanap",
+    "filterAria": "I-filter ang mga opisina ayon sa cluster",
+    "all": "Lahat",
+    "showing": "Ipinapakita ang {{shown}} ng {{total}} opisina",
+    "noResults": "Walang nahanap na opisina",
+    "noResultsHint": "Subukan ang ibang titulo ng opisina, opisyal na pangalan, o i-reset ang cluster filter.",
+    "reset": "I-reset ang mga filter",
+    "sourceNote": "Ang mga larawan at kontak ng opisina ay mula sa opisyal na Citizen's Charter ng Lungsod ng Bogo.",
+    "charter": "Citizen's Charter"
+  },
+  "legislation": {
+    "ordinances": {
+      "plural": "Mga Ordinansa",
+      "singular": "Ordinansa",
+      "description": "Bawat ordinansa ng lungsod na pinagtibay ng Sangguniang Panlungsod ng Lungsod ng Bogo, may link sa opisyal na dokumentong inilathala ng Pamahalaang Lungsod."
+    },
+    "resolutions": {
+      "plural": "Mga Resolusyon",
+      "singular": "Resolusyon",
+      "description": "Bawat resolusyon na pinagtibay ng Sangguniang Panlungsod ng Lungsod ng Bogo, may link sa opisyal na dokumentong inilathala ng Pamahalaang Lungsod."
+    },
+    "searchPlaceholder": "Maghanap ng {{kind}} ayon sa numero o titulo…",
+    "searchAria": "Maghanap ng {{kind}}",
+    "allYears": "Lahat ng taon",
+    "filterAria": "I-filter ayon sa taon",
+    "showing": "Ipinapakita ang {{shown}} ng {{total}} {{kind}}",
+    "pageOf": " · pahina {{page}} ng {{pages}}",
+    "noResults": "Walang nahanap na {{kind}}",
+    "noResultsHint": "Subukan ang ibang numero, mas maikling titulo, o ibang taon.",
+    "reset": "I-reset ang mga filter",
+    "preview": "Preview",
+    "noDocument": "Walang link sa dokumento",
+    "download": "I-download",
+    "previous": "Nauna",
+    "next": "Susunod",
+    "of": "ng",
+    "pagination": "Pagination",
+    "sourceNote": "Ang mga titulo at link ng dokumento ay mula sa opisyal na listahan ng Pamahalaang Lungsod ng Bogo (snapshot 7 Disyembre 2025).",
+    "officialList": "Opisyal na listahan ng {{kind}}"
+  },
+  "charter": {
+    "eyebrow": "Lungsod ng Bogo, Cebu · Citizens’ Charter",
+    "title": "Mga pamantayan ng serbisyo, ayon sa nailathala",
+    "intro": "Ano ang kailangan ng bawat frontline service, ang mga hakbang nito, sino ang humahawak, gaano katagal, at magkano — hinango mula sa Service Standard Procedures pages ng Citizens’ Charter ng lungsod.",
+    "stats": "{{services}} serbisyo · {{offices}} opisina · sinuri {{date}}",
+    "offices": "Mga Opisina",
+    "allServices": "Lahat ng serbisyo",
+    "note": "Mga transkripsyon ang mga ito, hindi bagong patakaran. Maaaring magbago ang bayarin, form, at counter sa iba’t ibang edisyon ng charter, kaya kumpirmahin sa opisina bago magtransaksyon. Ang pamantayan ng City Health Office, City Engineering Office, at Human Resource Management Office ay mula sa 2016 edition na inilathala sa website ng lungsod; ang iba ay mula sa 2023 edition. Ang City Accountant, City Budget Office, at City Veterinary Office ay nasa listahan ng opisina ng charter ngunit walang service standard page online, kaya hindi kasama rito.",
+    "processingTime": "Oras ng pagproseso",
+    "fees": "Bayarin",
+    "requirements": "Mga Requirement",
+    "steps": "Mga Hakbang",
+    "noRequirements": "Walang dokumentong kailangan.",
+    "clients": "Mga Kliyente: {{clients}}",
+    "notStated": "Hindi nakasaad sa charter",
+    "charterEdition": "Charter {{year}}",
+    "service": "serbisyo",
+    "services": "serbisyo"
+  },
+  "contact": {
+    "eyebrow": "Mahalagang kontak",
+    "title": "Kailangan ng tulong? Magsimula rito.",
+    "intro": "Uunahin ang mga emergency number. Para sa araw-araw na usapin ng lungsod, gamitin ang kasalukuyang direktoryo ng opisina upang makarating sa tamang team.",
+    "helpEyebrow": "Tulong 24/7",
+    "helpTitle": "Mga emergency number ng Bogo",
+    "helpNote": "Kung may taong nasa agarang panganib, tumawag agad sa 911.",
+    "lines": {
+      "national": {
+        "title": "Pambansang emergency hotline",
+        "description": "Pulis, bumbero, medikal, at iba pang agarang emerhensiya saanman sa lungsod."
+      },
+      "commandCenter": {
+        "title": "Bogo City Command Center",
+        "description": "Command centre ng lungsod para sa sunog, medikal, kalamidad, at iba pang agarang insidente."
+      },
+      "cbdrrmo": {
+        "title": "Operasyon ng CBDRRMO",
+        "description": "Koordinasyon sa disaster response, rescue, at evacuation, may tauhan 24 oras kada araw."
+      },
+      "police": {
+        "title": "Istasyon ng Pulis ng Bogo City",
+        "description": "Pagtugon ng pulis, blotter report, at tulong sa public safety."
+      },
+      "fire": {
+        "title": "Istasyon ng Bumbero ng Bogo City",
+        "description": "Pagtugon sa sunog, tulong sa rescue, at fire safety inspection."
+      },
+      "medical": {
+        "title": "Emergency medical services",
+        "description": "Tumawag sa Cebu Provincial Hospital – Bogo City para sa agarang medikal na tulong."
+      }
+    },
+    "offices": {
+      "mayor": {
+        "title": "Opisina ng Alkalde ng Lungsod",
+        "email": "Email:",
+        "visit": "Bisitahin:"
+      },
+      "cdrrmo": {
+        "title": "Opisina ng CDRRMO",
+        "address": "New Bogo City Hall Compound, Buac, Brgy. Cayang, Bogo City, Cebu 6010",
+        "note": "Ang emergency operations centre ay may tauhan 24 oras kada araw."
+      },
+      "findOffice": {
+        "title": "Maghanap ng opisina ng lungsod",
+        "body": "Hanapin ang numero, email, at mga serbisyong hawak ng pinuno ng kagawaran o opisina.",
+        "link": "Buksan ang direktoryo ng lungsod"
+      },
+      "health": {
+        "title": "Opisina ng City Health Services",
+        "body": "Hanapin ang mga programang pangkalusugan, pasilidad, at pinakabagong paraan para makipag-ugnayan sa City Health Office.",
+        "link": "Bisitahin ang pahina ng Health services"
+      }
+    },
+    "checkedTitle": "Sinuri namin ang mga kontak na ito noong 7 Disyembre 2026:",
+    "checkedBody": "Ang mga trunkline ng City Hall at email ng Opisina ng Alkalde ay mula sa opisyal na channel ng lungsod; ang CBDRRMO, pulis, bumbero, at command centre ay ang mga nakalathala sa 24/7 hotline strip ng lungsod; at ang pambansang 911 ay pinapatakbo ng Philippine National Police at Bureau of Fire Protection. Kung hindi kumonekta ang isang numero sa panahon ng emerhensiya, tumawag sa 911.",
+    "trunklines": "Mga trunkline ng City Hall:"
   },
   "joinUs": {
     "stripTitle": "Sumali sa #CivicTech",

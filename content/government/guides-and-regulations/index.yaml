@@ -1,0 +1,14 @@
+# Guides and Regulations — City of Bogo, Cebu
+# Ordinances and resolutions of the Sangguniang Panlungsod, with links to the
+# official documents on cityofbogocebu.gov.ph.
+
+layout: list
+title: 'Ordinances & Resolutions'
+description: 'The complete record of local legislation: 166 ordinances and 413 resolutions of the Sangguniang Panlungsod, each linking to the official document published by the City Government of Bogo.'
+pages:
+  - name: 'Ordinances'
+    slug: 'ordinances'
+    description: 'All 166 city ordinances enacted by the Sangguniang Panlungsod, searchable by number, title, or year, with preview and download links.'
+  - name: 'Resolutions'
+    slug: 'resolutions'
+    description: 'All 413 resolutions adopted by the Sangguniang Panlungsod, searchable by number, title, or year, with links to the official documents.'

@@ -47,7 +47,7 @@ const Footer: React.FC = () => {
                   {t('site_name')}
                 </div>
                 <div className="eyebrow text-[10px] text-white/60">
-                  BetterGov.ph Portal
+                  {t('footerNav.portalLabel')}
                 </div>
               </div>
             </div>
@@ -77,13 +77,13 @@ const Footer: React.FC = () => {
           {footerNavigation.mainSections.map(section => (
             <div key={section.title}>
               <h3 className="eyebrow mb-[18px] font-mono text-white">
-                {section.title}
+                {section.titleKey ? t(section.titleKey) : section.title}
               </h3>
               <ul className="space-y-2.5">
                 {section.links.map(link => (
                   <li key={link.label}>
                     <Link to={link.href} className={linkClass}>
-                      {link.label}
+                      {link.labelKey ? t(link.labelKey) : link.label}
                     </Link>
                   </li>
                 ))}
@@ -94,20 +94,6 @@ const Footer: React.FC = () => {
 
         <div className="flex flex-col gap-4 pt-6 text-[13px] md:flex-row md:items-center md:justify-between">
           <p className="text-white/60">{t('footer.copyright')}</p>
-          <div className="flex flex-wrap gap-x-6 gap-y-2">
-            <Link
-              to="https://github.com/seven-err/betterbogo"
-              className={linkClass}
-            >
-              Contribute on GitHub
-            </Link>
-            <Link to="/sitemap" className={linkClass}>
-              Sitemap
-            </Link>
-            <a href="/accessibility" className={linkClass}>
-              Accessibility
-            </a>
-          </div>
         </div>
       </Container>
     </footer>

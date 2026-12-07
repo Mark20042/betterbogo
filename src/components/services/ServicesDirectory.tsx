@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router';
-import { ChevronDown, Menu, Search, X } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
+import { ArrowRight, ChevronDown, Menu, Search, X } from 'lucide-react';
 import Container from '../ui/Container';
 import Badge from '../ui/Badge';
 import { serviceCategories } from '../../data/yamlLoader';
@@ -18,6 +19,7 @@ interface ServicesDirectoryProps {
 export default function ServicesDirectory({
   initialCategory,
 }: ServicesDirectoryProps) {
+  const { t } = useTranslation();
   const [searchParams, setSearchParams] = useSearchParams();
   const navigate = useNavigate();
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -126,12 +128,12 @@ export default function ServicesDirectory({
   );
 
   const heroTitle = activeCategoryObj
-    ? activeCategoryObj.category
-    : 'City of Bogo Services';
+    ? t(`categories.${activeCategoryObj.slug}.name`, activeCategoryObj.category)
+    : t('servicesDirectory.titleAll');
 
   const heroDescription = activeCategoryObj
-    ? `Browse ${activeCategoryObj.category} in the City of Bogo, Cebu. Every entry opens a built-in BetterBogo guide with requirements, steps, and City Hall contacts.`
-    : 'Browse public services in the City of Bogo, Cebu. Filter by category or search for permits, clearances, health care, scholarships, and step-by-step local guides.';
+    ? t('servicesDirectory.descriptionCategory', { category: heroTitle })
+    : t('servicesDirectory.descriptionAll');
 
   return (
     <main className="min-h-screen flex-grow bg-ed-paper text-ed-ink">
@@ -139,7 +141,7 @@ export default function ServicesDirectory({
       <section className="border-b-4 border-ed-moss bg-ed-navy-2 py-14 text-ed-on-band max-md:py-8">
         <Container>
           <p className="eyebrow text-ed-stone">
-            City of Bogo, Cebu · Service Directory
+            {t('servicesDirectory.eyebrow')}
           </p>
           <h1 className="mt-4 font-display text-[clamp(32px,5vw,56px)] font-bold leading-none tracking-[-0.02em] text-ed-on-band max-md:text-[28px]">
             {heroTitle}
@@ -161,8 +163,8 @@ export default function ServicesDirectory({
                   setSearchInput(val);
                   updateFilters({ q: val });
                 }}
-                placeholder="What do you need? e.g. business permit, building permit, CoBSAP"
-                aria-label="Search City of Bogo services"
+                placeholder={t('servicesDirectory.searchPlaceholder')}
+                aria-label={t('servicesDirectory.searchAria')}
                 className="min-w-0 flex-1 border-0 bg-transparent px-[18px] py-4 font-display text-lg text-ed-ink outline-none placeholder:italic placeholder:text-ed-ink-4 max-md:px-3.5 max-md:py-3 max-md:text-base"
               />
               <button
@@ -170,9 +172,22 @@ export default function ServicesDirectory({
                 className="flex cursor-pointer items-center justify-center gap-2.5 whitespace-nowrap border-0 bg-ed-navy-ink px-8 text-sm font-medium tracking-[0.04em] text-white transition-colors hover:bg-ed-ink max-md:px-5 max-md:py-3"
               >
                 <Search className="h-4 w-4" aria-hidden="true" />
-                <span>Search</span>
+                <span>{t('servicesDirectory.search')}</span>
               </button>
             </form>
+          </div>
+
+          <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <Link
+              to="/services/charter"
+              className="inline-flex items-center gap-2.5 border-[1.5px] border-ed-on-band bg-ed-paper px-5 py-3 font-mono text-[11px] uppercase tracking-[0.12em] text-ed-ink no-underline transition-colors hover:bg-ed-on-band hover:text-ed-navy-2"
+            >
+              {t('servicesDirectory.charterLink')}
+              <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            </Link>
+            <span className="font-mono text-[10px] uppercase tracking-[0.1em] text-ed-on-band/70">
+              {t('servicesDirectory.charterNote')}
+            </span>
           </div>
         </Container>
       </section>
@@ -190,7 +205,13 @@ export default function ServicesDirectory({
               className="inline-flex w-full items-center justify-between border border-ed-rule bg-ed-paper px-4 py-3 font-mono text-[11px] uppercase tracking-[0.12em] text-ed-ink"
             >
               <span>
-                Refine · {activeCategoryObj?.category ?? 'All categories'}
+                {t('servicesDirectory.refine')} ·{' '}
+                {activeCategoryObj
+                  ? t(
+                      `categories.${activeCategoryObj.slug}.name`,
+                      activeCategoryObj.category
+                    )
+                  : t('servicesDirectory.allCategories')}
               </span>
               {sidebarOpen ? (
                 <X className="h-4 w-4" aria-hidden="true" />
@@ -204,18 +225,20 @@ export default function ServicesDirectory({
             {/* Sticky Left Sidebar */}
             <aside
               id="services-sidebar"
-              aria-label="Service filters"
+              aria-label={t('servicesDirectory.filterAria')}
               className={`border-t border-ed-ink pt-5 md:sticky md:top-[calc(var(--header-height,0px)+1.5rem)] md:block md:self-start max-md:pt-4 ${
                 sidebarOpen ? 'block' : 'hidden'
               }`}
             >
               <div className="mb-4">
-                <span className="eyebrow text-ed-ink-3">Refine</span>
+                <span className="eyebrow text-ed-ink-3">
+                  {t('servicesDirectory.refine')}
+                </span>
               </div>
 
               <div className="mb-6">
                 <div className="mb-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.12em] text-ed-ink-2">
-                  Category
+                  {t('servicesDirectory.category')}
                 </div>
                 <div className="flex flex-col">
                   <button
@@ -231,7 +254,7 @@ export default function ServicesDirectory({
                         : 'text-ed-ink-2'
                     }`}
                   >
-                    <span>All categories</span>
+                    <span>{t('servicesDirectory.allCategories')}</span>
                     <span className="font-mono text-[11px] text-ed-ink-4">
                       {bogoServicesDirectory.length}
                     </span>
@@ -259,7 +282,7 @@ export default function ServicesDirectory({
                           }`}
                         >
                           <span className="inline-flex items-center gap-1.5">
-                            {cat.category}
+                            {t(`categories.${cat.slug}.name`, cat.category)}
                             {isSelected && activeSubcategories.length > 0 && (
                               <ChevronDown
                                 className="h-3 w-3 rotate-180 opacity-70"
@@ -286,7 +309,12 @@ export default function ServicesDirectory({
                                   : 'text-ed-ink-2'
                               }`}
                             >
-                              All {cat.category.toLowerCase()}
+                              {t('servicesDirectory.allOf', {
+                                category: t(
+                                  `categories.${cat.slug}.name`,
+                                  cat.category
+                                ),
+                              })}
                             </button>
                             {activeSubcategories.map(sub => (
                               <button
@@ -324,7 +352,9 @@ export default function ServicesDirectory({
                   <strong className="text-sm text-ed-ink">
                     {filteredServices.length}
                   </strong>{' '}
-                  {filteredServices.length === 1 ? 'result' : 'results'}
+                  {filteredServices.length === 1
+                    ? t('servicesDirectory.result')
+                    : t('servicesDirectory.results')}
                 </div>
                 {hasActiveFilters && (
                   <button
@@ -332,7 +362,7 @@ export default function ServicesDirectory({
                     onClick={clearAllFilters}
                     className="cursor-pointer font-mono text-[11px] uppercase tracking-[0.1em] text-ed-navy no-underline transition-colors hover:text-ed-red"
                   >
-                    Clear filters
+                    {t('servicesDirectory.clearFilters')}
                   </button>
                 )}
               </div>
@@ -340,18 +370,17 @@ export default function ServicesDirectory({
               {filteredServices.length === 0 ? (
                 <div className="border-b border-ed-rule py-14 text-center">
                   <p className="font-display text-xl font-semibold text-ed-ink">
-                    No matching Bogo City services found
+                    {t('servicesDirectory.noResultsTitle')}
                   </p>
                   <p className="mt-2 text-sm text-ed-ink-2">
-                    Try a different keyword or clear your active category
-                    filters.
+                    {t('servicesDirectory.noResultsHint')}
                   </p>
                   <button
                     type="button"
                     onClick={clearAllFilters}
                     className="mt-5 inline-flex cursor-pointer items-center border border-ed-navy bg-ed-navy px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-ed-navy-ink"
                   >
-                    Clear filters
+                    {t('servicesDirectory.clearFilters')}
                   </button>
                 </div>
               ) : (
@@ -370,6 +399,8 @@ export default function ServicesDirectory({
 }
 
 function ServiceRow({ entry }: { entry: BogoServiceEntry }) {
+  const { t } = useTranslation();
+
   return (
     <li role="listitem">
       <Link
@@ -396,21 +427,60 @@ function ServiceRow({ entry }: { entry: BogoServiceEntry }) {
             {entry.office} · {entry.channel}
           </p>
 
+          {(entry.duration || entry.fee) && (
+            <p className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-xs text-ed-ink-3">
+              {entry.duration && (
+                <span>
+                  <strong className="font-semibold text-ed-ink-2">
+                    {t('servicesDirectory.processingTime')}
+                  </strong>{' '}
+                  {entry.duration}
+                </span>
+              )}
+              {entry.fee && (
+                <span>
+                  <strong className="font-semibold text-ed-ink-2">
+                    {t('servicesDirectory.fees')}
+                  </strong>{' '}
+                  {entry.fee.length <= 60
+                    ? entry.fee
+                    : t('servicesDirectory.feesInStandard')}
+                </span>
+              )}
+            </p>
+          )}
+
           {entry.note && (
             <p className="mt-2 max-w-[640px] text-xs leading-normal text-ed-ink-3">
-              <strong className="text-ed-ink">Note:</strong> {entry.note}
+              <strong className="text-ed-ink">
+                {t('servicesDirectory.note')}
+              </strong>{' '}
+              {entry.note}
             </p>
           )}
 
           <p className="mt-2 font-mono text-[10px] text-ed-ink-4">
-            BetterBogo Guide · Reviewed {entry.reviewedDate}
+            {entry.charterYear
+              ? t('servicesDirectory.charterMeta', {
+                  year: entry.charterYear,
+                  date: entry.reviewedDate,
+                })
+              : t('servicesDirectory.guideMeta', {
+                  date: entry.reviewedDate,
+                })}
           </p>
         </div>
 
         <div className="border-l border-ed-rule pl-5 font-mono text-[11px] uppercase tracking-[0.08em] text-ed-ink-3 max-lg:hidden">
-          <div>Guide</div>
+          <div>
+            {entry.charterYear
+              ? t('servicesDirectory.standard')
+              : t('servicesDirectory.guide')}
+          </div>
           <div className="mt-1 font-sans text-[13px] font-medium normal-case tracking-normal text-ed-navy">
-            Read Bogo guide →
+            {entry.charterYear
+              ? t('servicesDirectory.charterStandardLink')
+              : t('servicesDirectory.guideLink')}
           </div>
         </div>
       </Link>

@@ -105,7 +105,7 @@ const Navbar: React.FC = () => {
     <select
       value={i18n.resolvedLanguage ?? i18n.language}
       onChange={e => changeLanguage(e.target.value as LanguageType)}
-      aria-label="Language"
+      aria-label={t('navbar.language')}
       className={className}
     >
       {ACTIVE_LANGUAGES.map(lang => (
@@ -182,7 +182,7 @@ const Navbar: React.FC = () => {
         </Link>
 
         <nav
-          className="hidden items-center gap-1 xl:absolute xl:left-1/2 xl:top-1/2 xl:flex xl:-translate-x-1/2 xl:-translate-y-1/2"
+          className="hidden items-center gap-1 2xl:ml-auto 2xl:flex"
           aria-label="Main"
         >
           {mainNavigation.map(item => (
@@ -221,7 +221,7 @@ const Navbar: React.FC = () => {
                         className="block px-4 py-2.5 text-sm text-ed-ink-2 no-underline hover:bg-ed-navy-tint hover:text-ed-navy"
                         role="menuitem"
                       >
-                        {child.label}
+                        {child.labelKey ? t(child.labelKey) : child.label}
                       </Link>
                     ))}
                   </div>
@@ -238,7 +238,7 @@ const Navbar: React.FC = () => {
               className="hidden h-10 items-center gap-2 border border-ed-navy bg-ed-navy px-4 text-sm font-medium text-white no-underline transition-colors hover:bg-ed-navy-ink hover:text-white lg:inline-flex"
             >
               <Search className="h-4 w-4" aria-hidden />
-              Search
+              {t('common.search')}
             </Link>
           )}
 
@@ -246,10 +246,10 @@ const Navbar: React.FC = () => {
           <button
             onClick={toggleMenu}
             aria-expanded={isOpen}
-            className="inline-flex items-center justify-center p-2 text-ed-ink hover:bg-ed-navy-tint hover:text-ed-navy xl:hidden"
+            className="inline-flex items-center justify-center p-2 text-ed-ink hover:bg-ed-navy-tint hover:text-ed-navy 2xl:hidden"
           >
             <span className="sr-only">
-              {isOpen ? 'Close main menu' : 'Open main menu'}
+              {isOpen ? t('navbar.closeMenu') : t('navbar.openMenu')}
             </span>
             {isOpen ? (
               <X className="h-6 w-6" aria-hidden="true" />
@@ -262,7 +262,7 @@ const Navbar: React.FC = () => {
 
       {/* Mobile menu */}
       <div
-        className={`border-t border-ed-rule bg-ed-paper xl:hidden ${isOpen ? 'block' : 'hidden'}`}
+        className={`border-t border-ed-rule bg-ed-paper 2xl:hidden ${isOpen ? 'block' : 'hidden'}`}
       >
         <Container className="space-y-1 px-0 py-3">
           {mainNavigation.map(item =>
@@ -290,7 +290,7 @@ const Navbar: React.FC = () => {
                         onClick={closeMenu}
                         className="block px-4 py-2 text-sm text-ed-ink-2 hover:text-ed-navy"
                       >
-                        {child.label}
+                        {child.labelKey ? t(child.labelKey) : child.label}
                       </Link>
                     ))}
                   </div>
@@ -321,7 +321,7 @@ const Navbar: React.FC = () => {
           )}
           {isMeilisearchEnabled && (
             <Link to="/search" onClick={closeMenu} className={mobileLinkClass}>
-              Search
+              {t('common.search')}
             </Link>
           )}
         </Container>

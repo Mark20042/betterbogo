@@ -1,6 +1,122 @@
 {
   "site_name": "BetterBogo — Dakbayan sa Bogo, Sugbo",
   "site_description": "Portal sa komunidad alang sa publikong impormasyon ug serbisyo sa Dakbayan sa Bogo, Sugbo",
+  "common": {
+    "home": "Sinugdanan",
+    "search": "Pangitaa",
+    "clearSearch": "I-clear ang pagpangita",
+    "resetFilters": "I-reset ang mga filter",
+    "previous": "Miagi",
+    "next": "Sunod",
+    "all": "Tanan",
+    "of": "sa",
+    "online": "Online",
+    "loading": "Nagkarga…",
+    "loadingPages": "Nagkarga sa mga panid…"
+  },
+  "breadcrumbs": {
+    "services": "Mga Serbisyo",
+    "government": "Kagamhanan",
+    "departments": "Mga Departamento",
+    "facilities": "Mga Pasilidad",
+    "guides-and-regulations": "Mga Giya ug Regulasyon",
+    "legislative": "Lehislatibo",
+    "transparency-documents": "Mga Dokumento sa Transparency",
+    "city-data": "Estadistika",
+    "contact": "Kontaka Kami",
+    "search": "Pangitaa"
+  },
+  "categories": {
+    "health-services": {
+      "name": "Mga Serbisyong Panglawas",
+      "summary": "Mga klinika, bakuna ug pag-atiman sa ospital.",
+      "description": "Mga publikong serbisyong panglawas sa Dakbayan sa Bogo, lakip ang mga health station sa barangay, bakuna, pag-atiman sa mga mabdos, ug giya sa ospital."
+    },
+    "education": {
+      "name": "Edukasyon",
+      "summary": "Daycare, scholarship ug suporta sa eskuylahan.",
+      "description": "Pagpa-enrol sa daycare ug preschool, lokal nga scholarship, ug mga programang pang-edukasyon sa Dakbayan sa Bogo."
+    },
+    "business": {
+      "name": "Negosyo ug Panginabuhi",
+      "summary": "Mga permit, clearance ug programang panginabuhi.",
+      "description": "Mga business permit, barangay clearance, pag-renew sa lokal nga buhis, pwesto sa publikong merkado, ug programang panginabuhi sa Bogo."
+    },
+    "city-offices": {
+      "name": "Mga Buhatan sa Dakbayan",
+      "summary": "Mga bayad, clearance, ID ug city desk.",
+      "description": "Mga transaksyon sa mga buhatan sa Bogo: notice of payment, COMELEC voter certification, NBI clearance, Postal ID, pre-marriage counselling ug BTMO permits."
+    },
+    "social-welfare": {
+      "name": "Katilingbanong Kaayohan",
+      "summary": "Tabang alang sa mga senior, PWD ug pamilyang nanginahanglan.",
+      "description": "Tabang alang sa mga senior citizen, PWD, solo parent, ug kabus nga pamilya sa 29 ka barangay sa Bogo."
+    },
+    "agriculture-fisheries": {
+      "name": "Agrikultura ug Pangisda",
+      "summary": "Suporta alang sa mga mag-uuma ug mangingisda.",
+      "description": "Suporta alang sa mga mag-uuma ug mangingisda sa Bogo, lakip ang mga agricultural input, pag-atiman sa hayop, ug training sa panginabuhi."
+    },
+    "infrastructure-public-works": {
+      "name": "Imprastruktura ug Publikong Trabaho",
+      "summary": "Mga dalan, drainage ug publikong pasilidad.",
+      "description": "Pag-report sa mga isyu sa dalan o drainage, publikong pasilidad, utilities, ug proyektong imprastruktura sa Bogo."
+    },
+    "garbage-waste-disposal": {
+      "name": "Basura ug Paglabay sa Basura",
+      "summary": "Iskedyul sa koleksyon ug mga lagda sa basura.",
+      "description": "Mga lagda sa solid waste management, segregation, ug impormasyon sa koleksyon alang sa mga panimalay ug negosyo sa Bogo."
+    },
+    "environment": {
+      "name": "Kalikasan",
+      "summary": "Pag-atiman sa baybayon, pagtanom og kahoy ug konserbasyon.",
+      "description": "Konserbasyon sa baybayon ug kalikasan, pagtanom og kahoy, ug mga programang ekolohikal sa Bogo."
+    },
+    "disaster-preparedness": {
+      "name": "Pangandam sa Kalamidad",
+      "summary": "Mga giya sa pagpangandam ug pagtubag sa emerhensiya.",
+      "description": "Mga giya sa pagpangandam sa kalamidad, koordinasyon sa pagtubag sa emerhensiya, ug mga pamaagi sa paglikay alang sa mga residente sa Bogo."
+    },
+    "housing-land-use": {
+      "name": "Pabalay ug Paggamit sa Yuta",
+      "summary": "Zoning, building permit ug mga programang pabalay.",
+      "description": "Mga zoning clearance, building permit, ug impormasyon sa programang pabalay alang sa Dakbayan sa Bogo."
+    },
+    "departments": {
+      "name": "Mga Departamento",
+      "description": "Susiha ang Executive Department, Ika-8 nga Sangguniang Panlungsod, 29 ka barangay, ug mga buhatan sa City Hall sa Dakbayan sa Bogo, Sugbo."
+    },
+    "facilities": {
+      "name": "Mga Pasilidad",
+      "description": "Mga eskuylahan, pasilidad panglawas, sentro sa katilingbanong kaayohan, protective services ug sports venue sa Dakbayan sa Bogo, sumala sa gipatik sa Kagamhanan sa Dakbayan.",
+      "indexTitle": "Mga Pasilidad sa Dakbayan",
+      "indexDescription": "Mga pasilidad nga gipadagan ug gisuportahan sa dakbayan sa Bogo: mga eskuylahan, pasilidad panglawas, sentro sa katilingbanong kaayohan, protective services, ug sports ug recreation venue."
+    },
+    "guides-and-regulations": {
+      "name": "Mga Giya ug Regulasyon",
+      "description": "I-access ang mga step-by-step nga giya, ordinansa ug resolusyon sa Sangguniang Panlungsod, ug lokal nga regulasyon.",
+      "indexTitle": "Mga Ordinansa ug Resolusyon",
+      "indexDescription": "Ang kompleto nga rekord sa lokal nga lehislasyon: 166 ka ordinansa ug 413 ka resolusyon sa Sangguniang Panlungsod, ang matag usa adunay link sa opisyal nga dokumentong gipatik sa Kagamhanan sa Dakbayan sa Bogo."
+    },
+    "legislative": {
+      "name": "Lehislatibo",
+      "description": "Ang Ika-8 nga Sangguniang Panlungsod sa Dakbayan sa Bogo, Sugbo: ang Bise Mayor, 10 ka napili nga konsehal, ug 2 ka ex-officio president.",
+      "indexTitle": "Ika-8 nga Sangguniang Panlungsod",
+      "indexDescription": "Ang Konseho sa Dakbayan sa Bogo, Sugbo (2025–2028), gipangulohan sa Bise Mayor Hon. Atty. Carlo Jose Martinez uban ang 10 ka napili nga Konsehal sa Dakbayan."
+    },
+    "reports-and-statistics": {
+      "name": "Mga Report ug Estadistika",
+      "description": "I-access ang demographic data sa Bogo (90,187 ka residente, 2024 PSA Census), publikong report, ug performance metrics."
+    },
+    "public-consultations": {
+      "name": "Publikong Konsultasyon",
+      "description": "Apil sa mga publikong konsultasyon ug pagbahagi og civic feedback sa mga inisyatiba ug polisiya sa Bogo."
+    },
+    "transparency-documents": {
+      "name": "Mga Dokumento sa Transparency",
+      "description": "I-access ang mga FOI release, budget, procurement record, ug dokumentong pang-transparency alang sa Bogo."
+    }
+  },
   "hero": {
     "title": "Maayong Pag-abot sa BetterBogo",
     "subtitle": "Usa ka portal nga gipadagan sa komunidad alang sa mga serbisyong publiko, opisyales sa dakbayan, listahan sa 29 ka barangay, ug impormasyon sa Dakbayan sa Bogo, Sugbo.",
@@ -19,7 +135,7 @@
   "governmentActivity": {
     "label": "Kagamhanan",
     "title": "Mga Kalihokan sa Kagamhanan",
-    "description": "Susiha ang Buhatan sa Mayor, 8th Sangguniang Panlungsod, 29 ka barangay, mga ordinansa, ug mga dokumento sa transparency sa Dakbayan sa Bogo."
+    "description": "Susiha ang Executive Department, Ika-8 nga Sangguniang Panlungsod, 29 ka barangay, mga ordinansa, ug mga dokumento sa transparency sa Dakbayan sa Bogo."
   },
   "leadership": {
     "label": "Pagpangulo sa Dakbayan",
@@ -29,6 +145,33 @@
       "mayor": "Mayor sa Dakbayan",
       "viceMayor": "Bise Mayor sa Dakbayan",
       "representative": "Representante sa Ika-4 nga Distrito sa Sugbo"
+    }
+  },
+  "history": {
+    "label": "Mubo nga kasaysayan sibiko",
+    "title": "Giunsa pagkahimo sa Bogo nga dakbayan karon",
+    "description": "Magsugod ang sugilanon sa baybayon ilalom sa kahoyng bogo ug moagi sa usa ka parokya, usa ka charter, ug usa ka hukom sa korte.",
+    "entries": {
+      "settlement": {
+        "kicker": "Unang pinuy-anan",
+        "title": "Usa ka pinuy-anan ilalom sa kahoyng bogo",
+        "body": "Usa ka nag-inusarang kahoyng bogo ang naghatag landong sa baybayon diin karon nahimutang ang Bogo wharf, ug nahimo kining tagboanan sa mga lumad ug mga negosyante nga nagbayloay og produkto gikan sa mga layag. Pag-abot sa 1600, may pinuy-anan nang naporma didto, nga nahimong barangay sa Daan Bantayan."
+      },
+      "town": {
+        "kicker": "Bayan ug parokya",
+        "title": "Mibulag ang Bogo sa Daan Bantayan",
+        "body": "Niadtong 1850, gitudlo sa Obispo sa Sugbo si Fr. Jaime Micalot ingon unang kura paroko sa Bogo, ug nahimong bulag nga bayan ang Bogo. Gipili si San Vicente Ferrer ingon patron, ug gisaulog ang unang Misa niadtong Abril sa maong tuig."
+      },
+      "charter": {
+        "kicker": "Charter sa dakbayan",
+        "title": "Nahimong dakbayan ang Bogo",
+        "body": "Ang Republic Act No. 9390, nga gipirmahan niadtong 15 Marso 2007, mao ang naghimo sa Bogo nga dakbayan. Giratipikar sa mga botante ang charter sa plebisito niadtong 16 Hunyo 2007, ug ang 29 ka barangay niini nahimong barangay sa usa ka dakbayan."
+      },
+      "affirmed": {
+        "kicker": "Gipamatuod ang pagkadakbayan",
+        "title": "Gitino sa korte ang kahimtang sa Bogo",
+        "body": "Niadtong Agosto 2010, gisalikway sa Korte Suprema ang mga balaod sa pagkadakbayan sa 16 ka lokal nga panggamhanan, ug mibalik sa pagka-bayan ang Bogo. Gibalik sa Korte ang desisyon niadtong 15 Pebrero 2011 ug gipamatuod ang RA 9390; nahimong pinal ang pagkadakbayan niadtong Hunyo 2011."
+      }
     }
   },
   "barangays": {
@@ -47,24 +190,358 @@
     "directory": "Listahan sa barangay",
     "source": "Mga utlanan: PSA / NAMRIA barangay shapefile (2011) pinaagi sa philippines-psgc-shapefiles. Gipasimple nga mapa alang sa pagsusi, dili alang sa pagtino sa legal nga utlanan."
   },
+  "missionVision": {
+    "label": "Misyon ug panan-awon",
+    "title": "Unsa ang gitinguha sa panggamhanan sa dakbayan",
+    "description": "Ang panan-awon ug misyon nga gisagop sa Citizen's Charter sa City Government of Bogo.",
+    "vision": {
+      "label": "Vision",
+      "statement": "The City of Bogo is a green, livable, family-centric lifestyle hub in the Visayas, propelled by a resilient and empowered citizenry, led by strategic leaders committed to deliver future-ready infrastructure towards intergenerational sustainable development and dynamic economic growth."
+    },
+    "mission": {
+      "label": "Mission",
+      "statement": "To efficiently deliver impact-driven, transformative and family-centric programs, projects and services that ensure intergenerational sustainable development and dynamic economic growth."
+    }
+  },
+  "cityData": {
+    "label": "Bogo sa mga numero",
+    "title": "Usa ka paspas nga pagtan-aw sa dakbayan.",
+    "description": "Ang matag numero adunay petsa, kay mas sayon sabton ang datos sa dakbayan kung nahibalo ka kung kanus-a kini gisukod ug diin gikan.",
+    "seeMore": "Tan-awa ang mas daghang datos sa dakbayan",
+    "showLess": "Ipakita og diyotay",
+    "populationTitle": "Pagkausab sa populasyon",
+    "populationNote": "Mitubo ang populasyon sa Bogo og aberids nga mga 0.37% kada tuig gikan sa 2020 ngadto sa 2024, sumala sa PSA.",
+    "year": "Tuig sa census",
+    "population": "Populasyon",
+    "change": "Kausaban sukad sa miaging census",
+    "sourceNote": "Giunsa namo pagsusi ang mga numero: gikinahanglan niadtong 1 Disyembre 2026 sa PSA (2024 POPCEN, PSGC) ug mga numero sa Wikipedia/PSA. Ang Bogo usa ka component city sa Sugbo sa Rehiyon VII (Central Visayas), Ika-4 nga Distrito. Ang income class gi-update sa ika-4 (PSA PSGC 2025); ang website sa dakbayan (2016) naglista pa sa ika-6 nga klase.",
+    "pageEyebrow": "Bogo sa mga numero",
+    "pageTitle": "Mas tin-aw nga hulagway sa dakbayan.",
+    "pageIntro": "Susiha ang populasyon, ekonomiya ug adlaw-adlaw nga indicator sa Bogo sa usa ka lugar. Ang matag numero nagpakita kung kanus-a kini gisukod ug diin gikan.",
+    "stats": {
+      "population": "Populasyon",
+      "barangays": "Mga Barangay",
+      "landArea": "Gilapdon sa yuta",
+      "density": "Densidad sa populasyon",
+      "households": "Mga panimalay",
+      "incomeClass": "Klase sa kita",
+      "revenue": "Kita sa dakbayan",
+      "assets": "Mga kabtangan sa dakbayan",
+      "poverty": "Insidente sa kakabos",
+      "voters": "Mga rehistradong botante"
+    }
+  },
   "weather": {
     "title": "Kahimtang sa Panahon"
   },
   "forex": {
     "title": "Baylo sa Kuwarta"
   },
-  "news": {
-    "title": "Bag-ong Balita ug Pahibalo"
-  },
   "footer": {
     "copyright": "© 2026 BetterBogo (BetterGov.ph). Bukas ug gipadagan sa komunidad nga civic portal alang sa Dakbayan sa Bogo, Sugbo."
   },
+  "footerNav": {
+    "portalLabel": "BetterGov.ph Portal",
+    "about": {
+      "title": "Mahitungod",
+      "aboutBetterBogo": "Mahitungod sa BetterBogo",
+      "accessibility": "Accessibility",
+      "officialWebsite": "Opisyal nga Website sa Dakbayan sa Bogo",
+      "charter": "Citizen's Charter",
+      "github": "BetterBogo sa GitHub"
+    },
+    "services": {
+      "title": "Mga Serbisyo",
+      "allServices": "Tanan nga Serbisyo",
+      "disasterPreparedness": "Pangandam sa Kalamidad"
+    },
+    "government": {
+      "title": "Kagamhanan",
+      "executive": "Executive Department",
+      "legislative": "Ika-8 nga Sangguniang Panlungsod",
+      "departmentHeads": "Mga Pangulo sa Departamento ug Buhatan",
+      "barangays": "29 ka Barangay",
+      "openData": "Open Data PH",
+      "foi": "Freedom of Information",
+      "betterGov": "BetterGov.ph"
+    }
+  },
   "navbar": {
+    "home": "Sinugdanan",
     "government": "Kagamhanan",
+    "facilities": "Pasilidad",
     "services": "Mga Serbisyo",
+    "statistics": "Estadistika",
+    "projects": "Mga Proyekto",
+    "ordinances": "Mga Ordinansa",
+    "legislative": "Lehislatibo",
+    "transparency": "Transparency",
+    "contact": "Kontaka Kami",
     "hotlines": "Mga Hotline",
     "holidays": "Mga Pista Opisyal",
-    "about": "Mahitungod"
+    "about": "Mahitungod",
+    "openMenu": "Ablihi ang punoan nga menu",
+    "closeMenu": "Sirad-i ang punoan nga menu",
+    "language": "Pinulongan",
+    "facilitiesItems": {
+      "education": "Edukasyon",
+      "health": "Panglawas",
+      "socialWelfare": "Katilingbanong Kaayohan",
+      "protectiveServices": "Mga Serbisyong Protektibo",
+      "sportsAndRecreation": "Isports ug Kalingawan"
+    }
+  },
+  "startingPoints": {
+    "label": "Sugdi dinhi",
+    "title": "Kasagarang sinugdanan",
+    "description": "Kung online ang usa ka serbisyo, dad-on ka namo diretso sa opisyal nga panid sa dakbayan. Kung dili, ang matag shortcut moabli og step-by-step nga giya.",
+    "online": "Online",
+    "items": {
+      "business-permits": {
+        "title": "Mga business permit ug bayad",
+        "description": "Pag-apply o pag-renew sa business permit ug pagbayad sa business tax online pinaagi sa opisyal nga BPLO portal sa dakbayan.",
+        "action": "Adto sa Bogo online BPLS"
+      },
+      "certificates-city-services": {
+        "title": "Mga sertipiko ug serbisyo sa dakbayan",
+        "description": "Pangitaa ang tabang sa civil records, panglawas, katilingbanong kaayohan, building permit, ug uban pa — ang matag entry moabli og step-by-step nga giya sa Bogo.",
+        "action": "Pangitaa ang serbisyo"
+      },
+      "city-office-directory": {
+        "title": "Listahan sa mga buhatan sa dakbayan",
+        "description": "Susiha ang mga departamento, buhatan, ug 29 ka barangay, uban ang Citizen’s Charter ug contact details.",
+        "action": "Pangitaa ang buhatan sa dakbayan"
+      }
+    }
+  },
+  "sources": {
+    "label": "Susiha ang among trabaho",
+    "title": "Diin gikan kining mga facta"
+  },
+  "hotlines": {
+    "caption": "Mga Hotline",
+    "commandCenter": "Command Center",
+    "cbdrrmo": "CBDRRMO",
+    "police": "Estasyon sa Pulis",
+    "fire": "Estasyon sa Bombero",
+    "dateTime": "Kasamtangang petsa ug oras sa Pilipinas"
+  },
+  "servicesDirectory": {
+    "eyebrow": "Dakbayan sa Bogo, Sugbo · Listahan sa Serbisyo",
+    "titleAll": "Mga Serbisyo sa Dakbayan sa Bogo",
+    "descriptionAll": "Mag-browse sa mga publikong serbisyo sa Dakbayan sa Bogo, Sugbo. I-filter sumala sa kategorya o pangitaa ang mga permit, clearance, pag-atiman sa panglawas, scholarship, ug step-by-step nga lokal nga giya.",
+    "descriptionCategory": "Mag-browse sa {{category}} sa Dakbayan sa Bogo, Sugbo. Ang matag entry moabli og built-in nga giya sa BetterBogo nga adunay mga requirement, lakang, ug kontak sa City Hall.",
+    "searchPlaceholder": "Pangitaa ang permit, clearance, serbisyong panglawas, scholarship…",
+    "searchAria": "Pangitaa ang mga serbisyo sa Dakbayan sa Bogo",
+    "search": "Pangitaa",
+    "charterLink": "Mga pamatasan sa Citizens’ Charter",
+    "charterNote": "Mga Requirement · Lakang · Bayad · Oras sa pagproseso",
+    "filterAria": "Mga filter sa serbisyo",
+    "refine": "I-filter",
+    "category": "Kategorya",
+    "allCategories": "Tanan nga kategorya",
+    "allOf": "Tanan sa {{category}}",
+    "result": "resulta",
+    "results": "resulta",
+    "clearFilters": "I-clear ang mga filter",
+    "noResultsTitle": "Walay nakit-an nga serbisyo sa Bogo City",
+    "noResultsHint": "Sulayi ang laing keyword o i-clear ang aktibong filter sa kategorya.",
+    "processingTime": "Oras sa pagproseso:",
+    "fees": "Bayad:",
+    "feesInStandard": "nakasaad sa service standard",
+    "note": "Timan-i:",
+    "charterMeta": "Citizens' Charter {{year}} · Gisusi {{date}}",
+    "guideMeta": "Giya sa BetterBogo · Gisusi {{date}}",
+    "standard": "Pamatasan",
+    "guide": "Giya",
+    "charterStandardLink": "Pamatasan sa charter →",
+    "guideLink": "Basaha ang giya sa Bogo →"
+  },
+  "categoryPage": {
+    "notFoundTitle": "Wala makit-i ang kategorya",
+    "notFoundDescription": "Wala maglungtad ang kategoryang gipangita nimo."
+  },
+  "document": {
+    "loading": "Nagkarga sa dokumento…",
+    "notFoundTitle": "Wala makit-i ang dokumento",
+    "noDocument": "Walay gitakda nga dokumento",
+    "loadFailed": "Napakyas ang pagkarga sa dokumento",
+    "onThisPage": "Niining panid"
+  },
+  "searchPage": {
+    "eyebrow": "Pangitaa",
+    "title": "Pangitaa ang serbisyo o buhatan",
+    "placeholder": "Sulayi: business permit",
+    "aria": "Pangitaa ang serbisyo, departamento, giya",
+    "searching": "Nagpangita…",
+    "noResults": "Walay resulta alang sa",
+    "resultsFor_one": "{{count}} ka resulta alang sa “{{query}}”",
+    "resultsFor_other": "{{count}} ka resulta alang sa “{{query}}”",
+    "startTyping": "Sugdi pag-type aron mangita sa mga serbisyo ug impormasyon sa kagamhanan.",
+    "unavailableTitle": "Dili available ang pagpangita",
+    "unavailable": "Dili available ang pagpangita. Palihog sulayi pag-usab unya."
+  },
+  "executive": {
+    "term": "Termino 2025–2028",
+    "title": "Executive Department",
+    "intro": "Pagpangulo sa Local Government Unit sa Dakbayan sa Bogo, Sugbo (Component City, Ika-4 nga Lehislatibong Distrito sa Sugbo, Rehiyon VII) — nagserbisyo sa 90,187 ka residente sa 29 ka barangay.",
+    "termLabel": "Termino",
+    "mandates": "Mga Pangunang Mandato",
+    "directoryEyebrow": "Listahan sa City Hall",
+    "contactTitle": "Impormasyon sa Pagkontak",
+    "contactIntroBefore": "Gipatik sa BetterBogo ang opisyal nga kontak sa Dakbayan sa Bogo nga na-verify gikan sa",
+    "contactIntroAfter": "ug mga pangunang publikong ahensya.",
+    "address": "Address sa City Hall",
+    "trunklines": "Mga Trunkline sa City Hall",
+    "channels": "Opisyal nga Channel",
+    "website": "Website",
+    "facebook": "Facebook",
+    "legislativeEyebrow": "Lehislatibong Sangay",
+    "legislativeTitle": "Ika-8 nga Sangguniang Panlungsod",
+    "legislativeDescription": "Tan-awa ang tanan 10 ka napili nga Konsehal, ABC ug SKF ex-officio president, ug ang ilang committee chairmanship.",
+    "headsEyebrow": "Mga Buhatan sa City Hall",
+    "headsTitle": "Mga Pangulo sa Departamento ug Buhatan ({{count}})",
+    "headsDescription": "Pangitaa ang tanan department head, office chief, ug unit administrator sa Dakbayan sa Bogo nga adunay direktang lokal nga numero."
+  },
+  "legislative": {
+    "eyebrow": "Lehislatibong Departamento · Termino 2025–2028",
+    "title": "Ika-8 nga Sangguniang Panlungsod",
+    "intro": "Ang Konseho sa Dakbayan sa Bogo, Sugbo — gipangulohan sa Bise Mayor uban ang 10 ka napili nga Konsehal sa Dakbayan ug 2 ka ex-officio president nga nagrepresentar sa mga barangay ug sektor sa kabatan-onan.",
+    "presiding": "Namumuno nga Opisyal",
+    "presidingRole": "Bise Mayor ug Namumuno nga Opisyal",
+    "presidingBody": "Namumuno sa mga sesyon sa Ika-8 nga Sangguniang Panlungsod ug molagda sa tanang warrant nga giluwatan sa treasury sa dakbayan alang sa mga gasto nga gigahin sa lehislatibong lawas.",
+    "elected": "Mga Napili nga Miyembro",
+    "councilors": "Mga Konsehal sa Dakbayan ({{count}})",
+    "sectoral": "Representasyon sa Sektor",
+    "exOfficio": "Mga Ex-Officio nga Miyembro ({{count}})",
+    "committee": "Chairman sa Komite",
+    "sourceNote": "Ang mga litrato ug committee assignment gikan sa opisyal nga Citizen's Charter sa Dakbayan sa Bogo.",
+    "viewPoster": "Tan-awa ang orihinal nga poster",
+    "charter": "Citizen's Charter"
+  },
+  "departmentHeads": {
+    "eyebrow": "Mga Buhatan sa City Hall · {{count}} ka Pangulo",
+    "title": "Mga Pangulo sa Departamento ug Buhatan",
+    "intro": "Listahan sa mga department head, office chief, ug unit administrator sa Dakbayan sa Bogo nga gipatik sa opisyal nga Citizen's Charter. Pangunang trunkline sa City Hall: (032) 260-5310 / (032) 260-5311.",
+    "searchPlaceholder": "Pangitaa sumala sa buhatan, ngalan, o lokal nga numero…",
+    "searchAria": "Pangitaa ang pangulo sa departamento ug buhatan",
+    "clearSearch": "I-clear ang pagpangita",
+    "filterAria": "I-filter ang mga buhatan sumala sa cluster",
+    "all": "Tanan",
+    "showing": "Gipakita ang {{shown}} sa {{total}} ka buhatan",
+    "noResults": "Walay nakit-an nga buhatan",
+    "noResultsHint": "Sulayi ang laing titulo sa buhatan, opisyal nga ngalan, o i-reset ang cluster filter.",
+    "reset": "I-reset ang mga filter",
+    "sourceNote": "Ang mga litrato ug kontak sa buhatan gikan sa opisyal nga Citizen's Charter sa Dakbayan sa Bogo.",
+    "charter": "Citizen's Charter"
+  },
+  "legislation": {
+    "ordinances": {
+      "plural": "Mga Ordinansa",
+      "singular": "Ordinansa",
+      "description": "Ang matag ordinansa sa dakbayan nga gipagtibay sa Sangguniang Panlungsod sa Dakbayan sa Bogo, uban ang link sa opisyal nga dokumentong gipatik sa Kagamhanan sa Dakbayan."
+    },
+    "resolutions": {
+      "plural": "Mga Resolusyon",
+      "singular": "Resolusyon",
+      "description": "Ang matag resolusyon nga gisagop sa Sangguniang Panlungsod sa Dakbayan sa Bogo, uban ang link sa opisyal nga dokumentong gipatik sa Kagamhanan sa Dakbayan."
+    },
+    "searchPlaceholder": "Pangitaa ang {{kind}} sumala sa numero o titulo…",
+    "searchAria": "Pangitaa ang {{kind}}",
+    "allYears": "Tanan nga tuig",
+    "filterAria": "I-filter sumala sa tuig",
+    "showing": "Gipakita ang {{shown}} sa {{total}} {{kind}}",
+    "pageOf": " · panid {{page}} sa {{pages}}",
+    "noResults": "Walay nakit-an nga {{kind}}",
+    "noResultsHint": "Sulayi ang laing numero, mas mubo nga titulo, o laing tuig.",
+    "reset": "I-reset ang mga filter",
+    "preview": "Preview",
+    "noDocument": "Walay link sa dokumento",
+    "download": "I-download",
+    "previous": "Miagi",
+    "next": "Sunod",
+    "of": "sa",
+    "pagination": "Pagination",
+    "sourceNote": "Ang mga titulo ug link sa dokumento gikan sa opisyal nga listahan sa Kagamhanan sa Dakbayan sa Bogo (snapshot 7 Disyembre 2025).",
+    "officialList": "Opisyales nga listahan sa {{kind}}"
+  },
+  "charter": {
+    "eyebrow": "Dakbayan sa Bogo, Sugbo · Citizens’ Charter",
+    "title": "Mga pamatasan sa serbisyo, sumala sa gipatik",
+    "intro": "Unsa ang gikinahanglan sa matag frontline service, ang mga lakang, kinsa ang nag-atiman, unsa kadugay, ug pila ang bayad — gikuha gikan sa Service Standard Procedures pages sa Citizens’ Charter sa dakbayan.",
+    "stats": "{{services}} ka serbisyo · {{offices}} ka buhatan · gisusi {{date}}",
+    "offices": "Mga Buhatan",
+    "allServices": "Tanan nga serbisyo",
+    "note": "Mga transkripsyon kini, dili bag-ong lagda. Mausab ang bayad, form, ug counter tali sa mga edisyon sa charter, busa kumpirmaha sa buhatan sa dili pa magtransaksyon. Ang pamatasan sa City Health Office, City Engineering Office, ug Human Resource Management Office gikan sa 2016 edition nga gipatik sa website sa dakbayan; ang uban gikan sa 2023 edition. Ang City Accountant, City Budget Office, ug City Veterinary Office naa sa listahan sa buhatan sa charter apan walay service standard page online, busa wala kini gilakip dinhi.",
+    "processingTime": "Oras sa pagproseso",
+    "fees": "Bayad",
+    "requirements": "Mga Requirement",
+    "steps": "Mga Lakang",
+    "noRequirements": "Walay dokumentong gikinahanglan.",
+    "clients": "Mga Kliyente: {{clients}}",
+    "notStated": "Wala nakasaad sa charter",
+    "charterEdition": "Charter {{year}}",
+    "service": "serbisyo",
+    "services": "serbisyo"
+  },
+  "contact": {
+    "eyebrow": "Importanteng kontak",
+    "title": "Kinahanglan og tabang? Sugdi dinhi.",
+    "intro": "Unahon ang mga emergency number. Para sa adlaw-adlaw nga isyu sa dakbayan, gamita ang kasamtangang listahan sa buhatan aron maabot ang husto nga team.",
+    "helpEyebrow": "Tabang 24/7",
+    "helpTitle": "Mga emergency number sa Bogo",
+    "helpNote": "Kung adunay tawo nga naa sa immediate nga kadelikaduhan, tawag dayon sa 911.",
+    "lines": {
+      "national": {
+        "title": "Nasudnong emergency hotline",
+        "description": "Pulis, bombero, medikal, ug uban pang urgenteng emerhensiya bisan asa sa dakbayan."
+      },
+      "commandCenter": {
+        "title": "Bogo City Command Center",
+        "description": "Command centre sa dakbayan alang sa sunog, medikal, kalamidad, ug uban pang urgenteng insidente."
+      },
+      "cbdrrmo": {
+        "title": "Operasyon sa CBDRRMO",
+        "description": "Koordinasyon sa disaster response, rescue, ug evacuation, adunay staff 24 oras kada adlaw."
+      },
+      "police": {
+        "title": "Estasyon sa Pulis sa Bogo City",
+        "description": "Pagtubag sa pulis, blotter report, ug tabang sa public safety."
+      },
+      "fire": {
+        "title": "Estasyon sa Bombero sa Bogo City",
+        "description": "Pagtubag sa sunog, tabang sa rescue, ug fire safety inspection."
+      },
+      "medical": {
+        "title": "Emergency medical services",
+        "description": "Tawag sa Cebu Provincial Hospital – Bogo City alang sa urgenteng medikal nga tabang."
+      }
+    },
+    "offices": {
+      "mayor": {
+        "title": "Buhatan sa Mayor sa Dakbayan",
+        "email": "Email:",
+        "visit": "Bisitaha:"
+      },
+      "cdrrmo": {
+        "title": "Buhatan sa CDRRMO",
+        "address": "New Bogo City Hall Compound, Buac, Brgy. Cayang, Bogo City, Cebu 6010",
+        "note": "Ang emergency operations centre adunay staff 24 oras kada adlaw."
+      },
+      "findOffice": {
+        "title": "Pangitaa ang buhatan sa dakbayan",
+        "body": "Susiha ang numero, email, ug mga serbisyo nga gidala sa pangulo sa departamento o buhatan.",
+        "link": "Ablihi ang listahan sa dakbayan"
+      },
+      "health": {
+        "title": "Buhatan sa City Health Services",
+        "body": "Pangitaa ang mga programang panglawas, pasilidad, ug pinakabag-o nga paagi sa pagkontak sa City Health Office.",
+        "link": "Bisitaha ang panid sa Health services"
+      }
+    },
+    "checkedTitle": "Gisusi namo kining mga kontak niadtong 7 Disyembre 2026:",
+    "checkedBody": "Ang mga trunkline sa City Hall ug email sa Buhatan sa Mayor gikan sa opisyal nga channel sa dakbayan; ang CBDRRMO, pulis, bombero, ug command centre mao ang mga gipatik sa 24/7 hotline strip sa dakbayan; ug ang nasudnong 911 gipadagan sa Philippine National Police ug Bureau of Fire Protection. Kung dili mo-connect ang numero panahon sa emerhensiya, tawag sa 911.",
+    "trunklines": "Mga trunkline sa City Hall:"
   },
   "joinUs": {
     "stripTitle": "Apil sa #CivicTech",

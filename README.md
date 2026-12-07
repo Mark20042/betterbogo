@@ -1,7 +1,7 @@
 # 🏛️ BetterBogo — City of Bogo, Cebu Civic Portal
 
-> **📢 Latest Update (2026-12-07) — Note for Mark Joseph Potot:**
-> Official Citizen's Charter portraits for all **14 City Officials** and **43 Department & Office Heads** are now live across `/government/departments/executive`, `/government/departments/legislative` (with committee chairmanships plus ABC & SKF ex-officio presidents), and the new searchable `/government/departments/department-heads` directory. See [`updates/2026-12-07.md`](./updates/2026-12-07.md), [`updates/2026-12-06.md`](./updates/2026-12-06.md), and the full [`updates/`](./updates/README.md) log after pulling!
+> **📢 Latest Update (2026-12-07):**
+> The home page got a layout refresh: **"Popular starting points"** is now a rounded, hairline-divided three-up panel with the online City BPLO portal on a dark featured tile, and the **"Bogo in numbers"** band dropped its intro paragraph so each figure stands with just its measurement date and publisher. The same day, official Citizen's Charter portraits for all **14 City Officials** and **43 Department & Office Heads** went live across `/government/departments/executive`, `/government/departments/legislative` (with committee chairmanships plus ABC & SKF ex-officio presidents), and the new searchable `/government/departments/department-heads` directory. See [`updates/2026-12-07.md`](./updates/2026-12-07.md), [`updates/2026-12-06.md`](./updates/2026-12-06.md), and the full [`updates/`](./updates/README.md) log after pulling!
 
 A modern, multilingual, and accessible website template designed specifically for local government units (LGUs) in the Philippines. Built with React, TypeScript, and Tailwind CSS.
 

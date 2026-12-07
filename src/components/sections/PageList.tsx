@@ -21,37 +21,18 @@ export default function PageList({
       className={
         layout === 'grid'
           ? 'grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3'
-          : 'grid grid-cols-1 gap-4'
+          : 'grid grid-cols-1 gap-5 sm:grid-cols-2'
       }
     >
-      {pages.map((page, i) =>
-        basePath && page.slug ? (
-          <LinkCard
-            key={page.slug}
-            to={`${basePath}/${page.slug}`}
-            eyebrow={eyebrow}
-            title={page.name}
-            description={page.description}
-          />
-        ) : (
-          <div
-            key={page.slug ?? i}
-            className="border border-ed-rule bg-ed-paper p-6"
-          >
-            {eyebrow && <span className="eyebrow text-ed-navy">{eyebrow}</span>}
-            <h3
-              className={`font-display text-xl font-semibold text-ed-ink ${eyebrow ? 'mt-3' : ''}`}
-            >
-              {page.name}
-            </h3>
-            {page.description && (
-              <p className="mt-2 max-w-[620px] text-[15px] leading-relaxed text-ed-ink-2">
-                {page.description}
-              </p>
-            )}
-          </div>
-        )
-      )}
+      {pages.map((page, i) => (
+        <LinkCard
+          key={page.slug ?? i}
+          to={basePath && page.slug ? `${basePath}/${page.slug}` : undefined}
+          eyebrow={eyebrow}
+          title={page.name}
+          description={page.description}
+        />
+      ))}
     </div>
   );
 }

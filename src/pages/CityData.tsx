@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
+import { useTranslation } from 'react-i18next';
 import {
   Users,
   MapPin,
@@ -79,6 +80,8 @@ function CountUp({ value }: { value: string }) {
 }
 
 export default function CityData() {
+  const { t } = useTranslation();
+
   return (
     <main className="flex-grow">
       <SEO
@@ -96,7 +99,7 @@ export default function CityData() {
                   to="/"
                   className="text-ed-on-band/80 underline-offset-4 hover:text-ed-on-band hover:underline"
                 >
-                  Home
+                  {t('common.home')}
                 </Link>
               </li>
               <li className="flex items-center gap-2">
@@ -107,19 +110,19 @@ export default function CityData() {
                   className="font-medium text-ed-on-band"
                   aria-current="page"
                 >
-                  Statistics
+                  {t('navbar.statistics')}
                 </span>
               </li>
             </ol>
           </nav>
-          <p className="eyebrow mt-6 text-ed-stone">Bogo in numbers</p>
+          <p className="eyebrow mt-6 text-ed-stone">
+            {t('cityData.pageEyebrow')}
+          </p>
           <h1 className="mt-4 font-display text-[clamp(36px,6vw,64px)] font-bold leading-none tracking-[-0.02em] text-ed-on-band">
-            A clearer picture of the city.
+            {t('cityData.pageTitle')}
           </h1>
           <p className="mt-4 max-w-[720px] text-lg leading-relaxed text-ed-on-band/80">
-            Explore Bogo's population, economy and everyday indicators in one
-            place. Every number shows when it was measured and where it came
-            from.
+            {t('cityData.pageIntro')}
           </p>
         </Container>
       </section>
@@ -160,7 +163,7 @@ export default function CityData() {
                     </p>
                   </div>
                   <p className="mt-4 text-sm font-semibold uppercase tracking-[0.12em] text-ed-on-band">
-                    {stat.label}
+                    {t(stat.labelKey, stat.label)}
                   </p>
                   <p className="mt-1 text-xs text-ed-on-band/60">
                     {stat.when} · {stat.source}
@@ -172,24 +175,23 @@ export default function CityData() {
 
           <div className="mt-12 rounded-3xl border border-ed-navy-ink bg-ed-navy-ink p-6 sm:p-8">
             <h2 className="font-display text-xl font-bold text-ed-on-band">
-              Population change
+              {t('cityData.populationTitle')}
             </h2>
             <p className="mt-1 text-sm text-ed-on-band/80">
-              Bogo's population grew by an average of about 0.37% a year from
-              2020 to 2024, according to PSA.
+              {t('cityData.populationNote')}
             </p>
             <div className="mt-4 overflow-x-auto">
               <table className="w-full min-w-[320px] border-collapse text-sm">
                 <thead>
                   <tr className="border-b border-ed-ink">
                     <th className="py-3 text-left font-medium text-ed-on-band/70">
-                      Census year
+                      {t('cityData.year')}
                     </th>
                     <th className="py-3 text-right font-medium text-ed-on-band/70">
-                      Population
+                      {t('cityData.population')}
                     </th>
                     <th className="py-3 text-right font-medium text-ed-on-band/70">
-                      Change since previous census
+                      {t('cityData.change')}
                     </th>
                   </tr>
                 </thead>
@@ -211,11 +213,7 @@ export default function CityData() {
           </div>
 
           <p className="mt-8 text-xs leading-relaxed text-ed-on-band/60">
-            How we checked the numbers: compared on 1 December 2026 with PSA
-            (2024 POPCEN, PSGC) and Wikipedia/PSA figures. Bogo is a component
-            city of Cebu in Region VII (Central Visayas), 4th District. Income
-            class updated to 4th (PSA PSGC 2025); the city website (2016) still
-            lists 6th class.
+            {t('cityData.sourceNote')}
           </p>
         </Container>
       </section>

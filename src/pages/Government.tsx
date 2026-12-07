@@ -42,10 +42,7 @@ const Government: React.FC = () => {
           description={`Departments, officials, and public information for the ${govName}.`}
           keywords="Bogo City, Cebu, local government, Sangguniang Panlungsod, barangays, public services"
         />
-        <GovernmentActivitySection
-          title="Local Government"
-          description={`Explore departments, officials, and civic information for the ${govName}.`}
-        />
+        <GovernmentActivitySection />
       </>
     );
   }
@@ -53,8 +50,8 @@ const Government: React.FC = () => {
     <>
       {categoryData && (
         <SEO
-          title={categoryData.category}
-          description={categoryData.description}
+          title={categoryIndex.title || categoryData.category}
+          description={categoryIndex.description || categoryData.description}
           keywords={`${categoryData.category}, government services, public services, local government`}
         />
       )}

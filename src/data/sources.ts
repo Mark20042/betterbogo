@@ -33,6 +33,16 @@ export const DATA_SOURCES: DataSource[] = [
     href: 'https://comelec.gov.ph/?r=2025NLE%2FStatistics',
   },
   {
+    label:
+      'Congress of the Philippines: Republic Act No. 9390, the Charter of the City of Bogo (2007)',
+    href: 'https://lawphil.net/statutes/repacts/ra2007/ra_9390_2007.html',
+  },
+  {
+    label:
+      'Supreme Court of the Philippines: League of Cities of the Philippines v. COMELEC, G.R. No. 176951 (2011)',
+    href: 'https://www.officialgazette.gov.ph/2011/02/15/league-of-cities-v-comelec-g-r-no-176951-february-15-2011/',
+  },
+  {
     label: 'City Government of Bogo: official city website',
     href: 'https://cityofbogocebu.gov.ph/',
   },

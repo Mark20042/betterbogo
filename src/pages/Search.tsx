@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import { useQueryState } from 'nuqs';
+import { useTranslation } from 'react-i18next';
 import { Search as SearchIcon } from 'lucide-react';
 import { searchClient, SEARCH_INDEX } from '../lib/meilisearch';
 import type { SearchHit } from '../lib/meilisearch';
@@ -10,6 +11,7 @@ import Notice from '../components/ui/Notice';
 import SEO from '../components/SEO';
 
 export default function Search() {
+  const { t } = useTranslation();
   const [query, setQuery] = useQueryState('q', { defaultValue: '' });
   const [results, setResults] = useState<SearchHit[]>([]);
   const [isLoading, setIsLoading] = useState(false);
@@ -33,7 +35,7 @@ export default function Search() {
         setResults(res.hits);
         setHasSearched(true);
       } catch {
-        setError('Search is unavailable. Please try again later.');
+        setError(t('searchPage.unavailable'));
         setResults([]);
       } finally {
         setIsLoading(false);
@@ -52,9 +54,9 @@ export default function Search() {
       />
       <section className="border-b-4 border-ed-moss bg-ed-navy-2 py-12 text-ed-on-band md:py-16">
         <Container>
-          <p className="eyebrow text-ed-stone">Search</p>
+          <p className="eyebrow text-ed-stone">{t('searchPage.eyebrow')}</p>
           <h1 className="mt-4 font-display text-[clamp(32px,5vw,56px)] font-bold leading-none tracking-[-0.02em] text-ed-on-band">
-            Find a service or office
+            {t('searchPage.title')}
           </h1>
           <div className="mt-8 flex max-w-2xl items-center border-[1.5px] border-ed-on-band bg-ed-paper">
             <SearchIcon
@@ -65,8 +67,8 @@ export default function Search() {
               type="search"
               value={query}
               onChange={e => setQuery(e.target.value || null)}
-              placeholder="Try: business permit"
-              aria-label="Search services, departments, guides"
+              placeholder={t('searchPage.placeholder')}
+              aria-label={t('searchPage.aria')}
               className="min-w-0 flex-1 border-0 bg-transparent px-4 py-4 font-display text-xl text-ed-ink outline-none placeholder:italic placeholder:text-ed-ink-4 max-md:py-3 max-md:text-lg"
               autoFocus
             />
@@ -75,15 +77,22 @@ export default function Search() {
       </section>
 
       <Container className="py-10">
-        {error && <Notice title="Search unavailable" description={error} />}
+        {error && (
+          <Notice
+            title={t('searchPage.unavailableTitle')}
+            description={error}
+          />
+        )}
 
         {!error && isLoading && (
-          <p className="eyebrow py-12 text-center text-ed-ink-3">Searching…</p>
+          <p className="eyebrow py-12 text-center text-ed-ink-3">
+            {t('searchPage.searching')}
+          </p>
         )}
 
         {!error && !isLoading && hasSearched && results.length === 0 && (
           <p className="py-12 text-center text-ed-ink-2">
-            No results for{' '}
+            {t('searchPage.noResults')}{' '}
             <span className="font-medium text-ed-ink">
               &ldquo;{query}&rdquo;
             </span>
@@ -93,8 +102,10 @@ export default function Search() {
         {!error && !isLoading && results.length > 0 && (
           <>
             <p className="eyebrow mb-4 border-b border-ed-ink pb-3 text-ed-ink-3">
-              {results.length} result{results.length !== 1 ? 's' : ''} for
-              &ldquo;{query}&rdquo;
+              {t('searchPage.resultsFor', {
+                count: results.length,
+                query,
+              })}
             </p>
             <div className="space-y-4">
               {results.map(hit => (
@@ -122,7 +133,7 @@ export default function Search() {
 
         {!hasSearched && !isLoading && !error && (
           <p className="py-12 text-center text-ed-ink-2">
-            Start typing to search across services and government information.
+            {t('searchPage.startTyping')}
           </p>
         )}
       </Container>

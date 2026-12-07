@@ -48,7 +48,7 @@ export const defaultTheme: TypographyTheme = {
     small: 'text-sm text-ed-ink-2 mb-3',
     ul: 'list-none mb-6 space-y-3 pl-0',
     ol: 'list-none mb-6 space-y-3 pl-0',
-    li: 'text-[17px] text-ed-ink-2 leading-relaxed relative pl-6 mb-2 before:content-[""] before:absolute before:left-1 before:top-[0.7em] before:h-1.5 before:w-1.5 before:bg-ed-navy',
+    li: 'text-[17px] text-ed-ink-2 leading-relaxed relative pl-6 mb-2',
     'li.ordered':
       'text-[17px] text-ed-ink-2 leading-relaxed relative pl-8 mb-2 before:content-[counter(list-item)] before:absolute before:left-0 before:font-mono before:text-sm before:font-medium before:text-ed-navy before:counter-increment-[list-item]',
     blockquote:
@@ -59,12 +59,12 @@ export const defaultTheme: TypographyTheme = {
     strong: 'font-semibold text-ed-ink',
     em: 'italic',
     hr: 'border-t border-ed-rule my-10',
-    table: 'w-full border-collapse border border-ed-rule min-w-max text-left',
+    table: 'w-full border-collapse border border-ed-rule text-left',
     thead: 'bg-ed-paper-2 border-b border-ed-ink',
     tbody: '',
     tr: 'border-b border-ed-rule hover:bg-ed-paper-2 transition-colors',
-    th: 'py-3 px-5 font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-ed-ink-3 border-r border-ed-rule',
-    td: 'py-3 px-5 text-[15px] text-ed-ink-2 border-r border-ed-rule',
+    th: 'py-3 px-3 sm:px-4 font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-ed-ink-3 border-r border-ed-rule',
+    td: 'py-3 px-3 sm:px-4 text-[15px] text-ed-ink-2 border-r border-ed-rule',
   },
 };
 

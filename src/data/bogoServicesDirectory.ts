@@ -1,4 +1,5 @@
 import { serviceCategories } from './yamlLoader';
+import { charterStandards } from './charterStandards';
 
 export interface BogoServiceEntry {
   id: string;
@@ -10,7 +11,13 @@ export interface BogoServiceEntry {
   office: string;
   channel: string;
   note?: string;
-  /** Internal BetterBogo guide route (/services/:category/:slug) */
+  /** Processing time, when the Citizens' Charter prints one */
+  duration?: string;
+  /** Fees, when the Citizens' Charter prints them */
+  fee?: string;
+  /** Set on entries transcribed from a Citizens' Charter edition */
+  charterYear?: string;
+  /** Internal BetterBogo guide or charter standard route */
   guidePath: string;
   reviewedDate: string;
 }
@@ -40,12 +47,13 @@ export function normalizeCategorySlug(raw: string | null | undefined): string {
 }
 
 const REVIEWED_DATE = '2026-12-02';
+const CHARTER_REVIEWED_DATE = '2026-12-07';
 
 /**
  * Curated City of Bogo, Cebu public services directory.
  * Every entry opens a built-in BetterBogo guide under /services/:category/:slug.
  */
-export const bogoServicesDirectory: BogoServiceEntry[] = [
+const curatedServicesDirectory: BogoServiceEntry[] = [
   // --- Business and Livelihood ---
   {
     id: 'bogo-business-permit-new',
@@ -160,6 +168,20 @@ export const bogoServicesDirectory: BogoServiceEntry[] = [
     note: 'Requires 5 blueprint sets, 4 building permit copies, 3 electrical/plumbing/spec/BOM copies, land title or deed (2 copies), sketch plan, tax declaration, current tax receipt, original Barangay Clearance, HOA clearance (if applicable), and Fire Dept. endorsement.',
     guidePath:
       '/services/housing-land-use/request-zoning-land-use-or-building-permits',
+    reviewedDate: REVIEWED_DATE,
+  },
+  {
+    id: 'bogo-fencing-permit',
+    title: 'Apply for a Fencing Permit',
+    categorySlug: 'housing-land-use',
+    categoryName: 'Housing & Land Use',
+    subcategory: 'Permits & Clearances',
+    description:
+      'Secure a fencing permit for a perimeter fence, wall or gate from the Office of the City Building Official.',
+    office: 'Office of the City Building Official / City Engineering Office',
+    channel: 'Walk-in · New Bogo City Hall',
+    note: 'Processed with the zoning clearance and building permit: fencing plan, lot plan, land title or deed, tax declaration, current tax receipt, barangay clearance and fire endorsement (commercial).',
+    guidePath: '/services/housing-land-use/apply-for-a-fencing-permit',
     reviewedDate: REVIEWED_DATE,
   },
   {
@@ -306,6 +328,92 @@ export const bogoServicesDirectory: BogoServiceEntry[] = [
     channel: 'School & Community Programs',
     guidePath:
       '/services/education/learn-about-supplementary-activities-for-schools-in-your-area',
+    reviewedDate: REVIEWED_DATE,
+  },
+
+  // --- City Offices ---
+  {
+    id: 'bogo-notice-of-payment',
+    title: 'Settle City Fees Through the Notice of Payment',
+    categorySlug: 'city-offices',
+    categoryName: 'City Offices',
+    subcategory: 'Payments & Collections',
+    description:
+      'See what the city has published as due for the current period and settle it at the City Treasurer’s Office.',
+    office: "City Treasurer's Office",
+    channel: 'Walk-in · New Bogo City Hall',
+    note: "Check the city's Notice of Payment page for the current fees and deadlines before going to the counter; keep the official receipt for permit and tax declaration releases.",
+    guidePath: '/services/city-offices/notice-of-payment',
+    reviewedDate: REVIEWED_DATE,
+  },
+  {
+    id: 'bogo-comelec-certification',
+    title: 'Get a COMELEC Voter Certification',
+    categorySlug: 'city-offices',
+    categoryName: 'City Offices',
+    subcategory: 'IDs & Certifications',
+    description:
+      'Request a certification of voter registration from the COMELEC desk in Bogo City.',
+    office: 'COMELEC — City of Bogo',
+    channel: 'Walk-in · COMELEC desk',
+    note: 'Certification fee ₱75.00 with any valid government-issued ID. The city does not issue a Voter’s ID.',
+    guidePath: '/services/city-offices/comelec-voter-certification',
+    reviewedDate: REVIEWED_DATE,
+  },
+  {
+    id: 'bogo-nbi-clearance',
+    title: 'Apply for an NBI Clearance',
+    categorySlug: 'city-offices',
+    categoryName: 'City Offices',
+    subcategory: 'IDs & Certifications',
+    description:
+      'Get an NBI clearance at the NBI office behind the City Hall building.',
+    office: 'NBI — Bogo City',
+    channel: 'Walk-in · At the back of City Hall',
+    note: '₱220.00 fee. Bring a PSA birth certificate plus any valid ID, a voter’s ID/certificate, or a police clearance.',
+    guidePath: '/services/city-offices/nbi-clearance',
+    reviewedDate: REVIEWED_DATE,
+  },
+  {
+    id: 'bogo-postal-id',
+    title: 'Get a Postal ID or Send Mail',
+    categorySlug: 'city-offices',
+    categoryName: 'City Offices',
+    subcategory: 'IDs & Certifications',
+    description:
+      'Apply for a Postal ID or send mail at the Bogo City postal office behind City Hall.',
+    office: 'Postal Office — City of Bogo',
+    channel: 'Walk-in · At the back of City Hall',
+    note: 'Postal ID applications are accepted Tuesday and Thursday, 9:30 AM to 1:00 PM. Office hours are Monday to Friday, 8:00 AM to 5:00 PM.',
+    guidePath: '/services/city-offices/postal-id-and-mailing',
+    reviewedDate: REVIEWED_DATE,
+  },
+  {
+    id: 'bogo-popcom-premarriage',
+    title: 'Attend Pre-Marriage Orientation and Counselling (POPCOM)',
+    categorySlug: 'city-offices',
+    categoryName: 'City Offices',
+    subcategory: 'Family & Population',
+    description:
+      'Complete the POPCOM pre-marriage orientation and counselling required for a marriage license.',
+    office: 'POPCOM — Commission on Population and Development',
+    channel: 'Walk-in · New Bogo City Hall',
+    note: '₱80.00 counselling fee paid at the City Treasurer’s Office. Whole-day seminar every Friday, except holidays.',
+    guidePath: '/services/city-offices/popcom-pre-marriage-counselling',
+    reviewedDate: REVIEWED_DATE,
+  },
+  {
+    id: 'bogo-btmo-permits',
+    title: 'Get BTMO Permits and Traffic Clearance',
+    categorySlug: 'city-offices',
+    categoryName: 'City Offices',
+    subcategory: 'Transport & Traffic',
+    description:
+      'Tricycle and motorized vehicle franchise documents, road worthiness and traffic violation clearances from the Bogo Traffic Management Office.',
+    office: 'Bogo Traffic Management Office (BTMO)',
+    channel: 'Walk-in · At the back of City Hall',
+    note: 'Road worthiness ₱200, new filing ₱1,000, renewal filing ₱200, annual franchise ₱500, late renewal penalty ₱250, sticker ₱100, traffic violation clearance ₱50, Mayor’s Permit ₱100.',
+    guidePath: '/services/city-offices/btmo-permits-and-traffic-clearance',
     reviewedDate: REVIEWED_DATE,
   },
 
@@ -601,4 +709,34 @@ export const bogoServicesDirectory: BogoServiceEntry[] = [
       '/services/environment/report-illegal-logging-quarrying-or-fishing',
     reviewedDate: REVIEWED_DATE,
   },
+];
+
+/**
+ * Charter-shaped entries: one per frontline service printed in the Citizens'
+ * Charter, each linking to its standard on /services/charter.
+ */
+const charterDirectoryEntries: BogoServiceEntry[] = charterStandards.map(
+  standard => ({
+    id: `charter-${standard.id}`,
+    title: standard.service,
+    categorySlug: standard.categorySlug,
+    categoryName:
+      serviceCategories.categories.find(
+        category => category.slug === standard.categorySlug
+      )?.category ?? 'Services',
+    subcategory: standard.office,
+    description: standard.description,
+    office: standard.office,
+    channel: `Walk-in · ${standard.duration}`,
+    duration: standard.duration,
+    fee: standard.fee,
+    charterYear: standard.year,
+    guidePath: `/services/charter#${standard.id}`,
+    reviewedDate: CHARTER_REVIEWED_DATE,
+  })
+);
+
+export const bogoServicesDirectory: BogoServiceEntry[] = [
+  ...curatedServicesDirectory,
+  ...charterDirectoryEntries,
 ];

@@ -84,16 +84,17 @@ export default function CityDataSection() {
       <SectionHeader
         label={t('cityData.label')}
         title={t('cityData.title')}
-        description={t('cityData.description')}
         className="md:mb-8"
         action={
           <Link
             to="/city-data"
-            className="group inline-flex items-center gap-1.5 text-sm font-semibold text-ed-navy no-underline transition-colors hover:text-ed-navy-ink"
+            className="group inline-flex items-center gap-1.5 text-sm font-semibold text-ed-navy no-underline transition-colors hover:text-ed-ink"
           >
-            {t('cityData.seeMore')}
+            <span className="underline decoration-ed-navy/30 underline-offset-4 group-hover:decoration-ed-navy">
+              {t('cityData.seeMore')}
+            </span>
             <ArrowRight
-              className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
+              className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5"
               aria-hidden
             />
           </Link>
@@ -115,7 +116,7 @@ export default function CityDataSection() {
                 </p>
               </div>
               <p className="mt-4 text-sm font-semibold uppercase tracking-[0.12em] text-ed-on-band">
-                {stat.label}
+                {t(stat.labelKey, stat.label)}
               </p>
               <p className="mt-1 text-xs text-ed-on-band/60">
                 {stat.when} · {stat.source}

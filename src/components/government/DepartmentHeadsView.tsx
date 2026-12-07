@@ -1,10 +1,9 @@
 import { useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { ExternalLink, Phone, Search, X } from 'lucide-react';
 import Breadcrumbs from '../ui/Breadcrumbs';
 import Container from '../ui/Container';
-import { Heading } from '../ui/Heading';
 import Section from '../ui/Section';
-import { Text } from '../ui/Text';
 import SEO from '../SEO';
 import {
   CITIZENS_CHARTER_SOURCE,
@@ -12,16 +11,6 @@ import {
   DEPARTMENT_HEADS,
   type DepartmentCluster,
 } from '../../data/bogoOfficials';
-
-const BREADCRUMBS = [
-  { label: 'Home', href: '/' },
-  { label: 'Government', href: '/government' },
-  { label: 'Departments', href: '/government/departments' },
-  {
-    label: 'Department & Office Heads',
-    href: '/government/departments/department-heads',
-  },
-];
 
 function toTelHref(contact: string): string | null {
   const base = contact.replace(/\(local[^)]*\)/gi, '').trim();
@@ -34,6 +23,19 @@ function toTelHref(contact: string): string | null {
 }
 
 export default function DepartmentHeadsView() {
+  const { t } = useTranslation();
+  const breadcrumbs = [
+    { label: t('common.home'), href: '/' },
+    { label: t('navbar.government'), href: '/government' },
+    {
+      label: t('categories.departments.name'),
+      href: '/government/departments',
+    },
+    {
+      label: t('departmentHeads.title'),
+      href: '/government/departments/department-heads',
+    },
+  ];
   const [query, setQuery] = useState('');
   const [activeCluster, setActiveCluster] = useState<DepartmentCluster | 'All'>(
     'All'
@@ -69,20 +71,21 @@ export default function DepartmentHeadsView() {
         keywords="Bogo City department heads, Bogo City Hall offices, City Treasurer Bogo, City Engineer Bogo, City Health Officer Bogo, Bogo Citizen's Charter"
       />
 
-      <section className="border-b border-ed-rule bg-ed-paper-2 py-10 md:py-14">
+      <section className="border-b-4 border-ed-moss bg-ed-navy-2 py-14 text-ed-on-band max-md:py-8">
         <Container>
-          <Breadcrumbs className="mb-8" items={BREADCRUMBS} />
+          <Breadcrumbs className="mb-8" items={breadcrumbs} onBand />
           <div className="max-w-[850px]">
-            <span className="eyebrow text-ed-navy">
-              City Hall Offices · {DEPARTMENT_HEADS.length} Heads
+            <span className="eyebrow text-ed-stone">
+              {t('departmentHeads.eyebrow', {
+                count: DEPARTMENT_HEADS.length,
+              })}
             </span>
-            <Heading className="mt-3">Department &amp; Office Heads</Heading>
-            <Text size="lg" className="mb-0">
-              Directory of City of Bogo department heads, office chiefs, and
-              unit administrators published in the official Citizen&apos;s
-              Charter. Main City Hall trunklines: (032) 260-5310 / (032)
-              260-5311.
-            </Text>
+            <h1 className="mt-3 font-display text-[clamp(32px,5vw,56px)] font-bold leading-none tracking-[-0.02em] text-ed-on-band max-md:text-[28px]">
+              {t('departmentHeads.title')}
+            </h1>
+            <p className="mt-4 max-w-2xl text-lg leading-relaxed text-ed-on-band/85 max-md:text-[15px] max-md:leading-snug">
+              {t('departmentHeads.intro')}
+            </p>
           </div>
         </Container>
       </section>
@@ -98,15 +101,15 @@ export default function DepartmentHeadsView() {
               type="search"
               value={query}
               onChange={e => setQuery(e.target.value)}
-              placeholder="Search by office, name, or local number…"
-              aria-label="Search department and office heads"
+              placeholder={t('departmentHeads.searchPlaceholder')}
+              aria-label={t('departmentHeads.searchAria')}
               className="w-full rounded-xl border border-ed-rule bg-ed-paper py-2.5 pl-10 pr-10 text-sm text-ed-ink placeholder:text-ed-ink-4 focus:border-ed-navy focus:outline-none"
             />
             {query && (
               <button
                 type="button"
                 onClick={() => setQuery('')}
-                aria-label="Clear search"
+                aria-label={t('departmentHeads.clearSearch')}
                 className="absolute right-3 top-1/2 -translate-y-1/2 text-ed-ink-4 hover:text-ed-ink"
               >
                 <X className="h-4 w-4" />
@@ -117,7 +120,7 @@ export default function DepartmentHeadsView() {
           <div
             className="flex flex-wrap gap-2"
             role="tablist"
-            aria-label="Filter offices by cluster"
+            aria-label={t('departmentHeads.filterAria')}
           >
             {(['All', ...DEPARTMENT_CLUSTERS] as const).map(cluster => {
               const isActive = activeCluster === cluster;
@@ -134,7 +137,7 @@ export default function DepartmentHeadsView() {
                       : 'border-ed-rule bg-ed-paper text-ed-ink-2 hover:border-ed-navy hover:text-ed-navy'
                   }`}
                 >
-                  {cluster}{' '}
+                  {cluster === 'All' ? t('departmentHeads.all') : cluster}{' '}
                   <span
                     className={isActive ? 'text-white/80' : 'text-ed-ink-4'}
                   >
@@ -146,18 +149,20 @@ export default function DepartmentHeadsView() {
           </div>
 
           <p className="text-sm text-ed-ink-4">
-            Showing {filteredHeads.length} of {DEPARTMENT_HEADS.length} offices
+            {t('departmentHeads.showing', {
+              shown: filteredHeads.length,
+              total: DEPARTMENT_HEADS.length,
+            })}
           </p>
         </div>
 
         {filteredHeads.length === 0 ? (
           <div className="rounded-2xl border border-ed-rule bg-ed-paper p-8 text-center">
             <p className="font-display text-lg font-semibold text-ed-ink">
-              No matching offices found
+              {t('departmentHeads.noResults')}
             </p>
             <p className="mt-1 text-sm text-ed-ink-2">
-              Try a different office title, official name, or reset the cluster
-              filter.
+              {t('departmentHeads.noResultsHint')}
             </p>
             <button
               type="button"
@@ -167,7 +172,7 @@ export default function DepartmentHeadsView() {
               }}
               className="mt-4 rounded-xl border border-ed-navy px-4 py-2 text-sm font-semibold text-ed-navy hover:bg-ed-paper-2"
             >
-              Reset filters
+              {t('departmentHeads.reset')}
             </button>
           </div>
         ) : (
@@ -226,10 +231,7 @@ export default function DepartmentHeadsView() {
         )}
 
         <div className="mt-12 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-ed-rule bg-ed-paper-2/60 px-6 py-4 text-sm text-ed-ink-2">
-          <span>
-            Portraits and office contacts sourced from the official City of Bogo
-            Citizen&apos;s Charter.
-          </span>
+          <span>{t('departmentHeads.sourceNote')}</span>
           <div className="flex flex-wrap gap-4">
             <a
               href={CITIZENS_CHARTER_SOURCE.posters.departmentHeads1}
@@ -253,7 +255,8 @@ export default function DepartmentHeadsView() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 font-medium text-ed-navy hover:underline"
             >
-              Citizen&apos;s Charter <ExternalLink className="h-3.5 w-3.5" />
+              {t('departmentHeads.charter')}{' '}
+              <ExternalLink className="h-3.5 w-3.5" />
             </a>
           </div>
         </div>

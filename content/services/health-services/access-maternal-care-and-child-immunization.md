@@ -6,7 +6,7 @@ Information on prenatal check-ups, maternal care, and routine child immunization
 
 ## Where to Check Official Schedules
 
-Localized Bogo City maternal and child health schedules are currently being compiled. Check the **City of Bogo Citizen's Charter** or visit your nearest barangay health station for current schedules:
+Prenatal care, delivery, and child immunization are frontline services of the City Health Office. Their requirements, steps, processing time, and fees are in our [Citizens' Charter service standards](/services/charter#health-immunization). Current schedules are posted at your nearest barangay health station.
 
 - **Citizen's Charter:** [cityofbogocebu.gov.ph/citizens-charter](https://cityofbogocebu.gov.ph/citizens-charter/)
 - **Official Website:** [cityofbogocebu.gov.ph](https://cityofbogocebu.gov.ph)
