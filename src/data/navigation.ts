@@ -79,6 +79,10 @@ export const footerNavigation = {
           href: '/government/departments/legislative',
         },
         {
+          label: 'Department & Office Heads',
+          href: '/government/departments/department-heads',
+        },
+        {
           label: '29 Barangays',
           href: '/government/departments/barangays',
         },

@@ -9,6 +9,9 @@ import Services from './pages/Services';
 import Document from './pages/Document';
 import Government from './pages/Government';
 import Search from './pages/Search';
+import ExecutiveDepartmentView from './components/government/ExecutiveDepartmentView';
+import LegislativeDepartmentView from './components/government/LegislativeDepartmentView';
+import DepartmentHeadsView from './components/government/DepartmentHeadsView';
 import { isMeilisearchEnabled } from './lib/meilisearch';
 import { BrowserRouter as Router, Routes, Route } from 'react-router';
 
@@ -31,6 +34,18 @@ function App() {
               />
               <Route path="/government/:category" element={<Government />} />
               <Route path="/government" element={<Government />} />
+              <Route
+                path="/government/departments/executive"
+                element={<ExecutiveDepartmentView />}
+              />
+              <Route
+                path="/government/departments/legislative"
+                element={<LegislativeDepartmentView />}
+              />
+              <Route
+                path="/government/departments/department-heads"
+                element={<DepartmentHeadsView />}
+              />
               <Route
                 path="/government/:category/:documentSlug"
                 element={<Document categoryType="government" />}

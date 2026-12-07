@@ -1,0 +1,524 @@
+{
+  "sourcePage": "https://cityofbogocebu.gov.ph/citizens-charter/",
+  "fetchedAt": "2026-12-07",
+  "posters": [
+    {
+      "id": "city-of-bogo-officials-2025",
+      "title": "City of Bogo Officials",
+      "file": "/images/citizens-charter/posters/city-of-bogo-officials-2025.jpg",
+      "sourceUrl": "https://cityofbogocebu.gov.ph/wp-content/uploads/2025/08/532136478_764472179558076_123933498018217488_n.jpg"
+    },
+    {
+      "id": "department-and-office-heads-1",
+      "title": "City of Bogo Department & Office Heads (Poster 1 of 2)",
+      "file": "/images/citizens-charter/posters/department-and-office-heads-1.jpg",
+      "sourceUrl": "https://cityofbogocebu.gov.ph/wp-content/uploads/2025/08/5b23e58c-228f-41eb-ade1-2499b6b25ce0.jpg"
+    },
+    {
+      "id": "department-and-office-heads-2",
+      "title": "City of Bogo Department & Office Heads (Poster 2 of 2)",
+      "file": "/images/citizens-charter/posters/department-and-office-heads-2.jpg",
+      "sourceUrl": "https://cityofbogocebu.gov.ph/wp-content/uploads/2025/08/0ae05bb8-6114-4fd9-938b-1ae0ebd13f8c.jpg"
+    },
+    {
+      "id": "citizens-charter-2026",
+      "title": "City Government of Bogo Citizen's Charter (2026)",
+      "file": "/images/citizens-charter/posters/citizens-charter-2026.png",
+      "sourceUrl": "https://cityofbogocebu.gov.ph/wp-content/uploads/2026/03/cc26.jpg.png"
+    }
+  ],
+  "officials": [
+    {
+      "slug": "maria-cielo-martinez",
+      "name": "Hon. Maria Cielo A. Martinez",
+      "role": "City Mayor",
+      "branch": "Executive",
+      "committees": [],
+      "image": "/images/citizens-charter/officials/maria-cielo-martinez.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "carlo-jose-martinez",
+      "name": "Hon. Atty. Carlo Jose A. Martinez",
+      "role": "City Vice Mayor",
+      "branch": "Executive / Legislative",
+      "committees": [],
+      "image": "/images/citizens-charter/officials/carlo-jose-martinez.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "erwin-rosal",
+      "name": "Hon. Erwin P. Rosal",
+      "role": "Sangguniang Panlungsod Member",
+      "branch": "Legislative",
+      "committees": [
+        "Games and Amusement, Trade, Commerce and Entrepreneurship",
+        "Markets, Property and Enterprise Management"
+      ],
+      "image": "/images/citizens-charter/officials/erwin-rosal.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "luis-asierto-jr",
+      "name": "Hon. Luis A. Asierto Jr.",
+      "role": "Sangguniang Panlungsod Member",
+      "branch": "Legislative",
+      "committees": [
+        "Labor, Employment, and Human Resource Development",
+        "Transportation, Information and Communications Technology, Water, Power and Other Utilities"
+      ],
+      "image": "/images/citizens-charter/officials/luis-asierto-jr.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "elena-armenton-xie",
+      "name": "Hon. Elena M. Armenton-Xie",
+      "role": "Sangguniang Panlungsod Member",
+      "branch": "Legislative",
+      "committees": ["Health And Sanitation", "Oversight And Accountability"],
+      "image": "/images/citizens-charter/officials/elena-armenton-xie.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "vivian-canama",
+      "name": "Hon. Vivian M. Canama",
+      "role": "Sangguniang Panlungsod Member",
+      "branch": "Legislative",
+      "committees": [
+        "Tourism, Local And International Relations, Arts, Culture And Heritage"
+      ],
+      "image": "/images/citizens-charter/officials/vivian-canama.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "jacinto-antonio-lepiten",
+      "name": "Hon. Jacinto Antonio R. Lepiten",
+      "role": "Sangguniang Panlungsod Member",
+      "branch": "Legislative",
+      "committees": [
+        "Education, Science And Technology",
+        "Energy, Environment, And Natural Resources"
+      ],
+      "image": "/images/citizens-charter/officials/jacinto-antonio-lepiten.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "lyndon-hee-acusar",
+      "name": "Hon. Lyndon Hee C. Acusar",
+      "role": "Sangguniang Panlungsod Member",
+      "branch": "Legislative",
+      "committees": ["Laws And Ordinances", "Budget, Finance, Ways And Means"],
+      "image": "/images/citizens-charter/officials/lyndon-hee-acusar.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "bienvenido-gulane-ii",
+      "name": "Hon. Bienvenido O. Gulane II",
+      "role": "Sangguniang Panlungsod Member",
+      "branch": "Legislative",
+      "committees": [
+        "Urban Planning And Housing",
+        "Women, Senior Citizen And Family Affairs"
+      ],
+      "image": "/images/citizens-charter/officials/bienvenido-gulane-ii.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "santiago-oliamot",
+      "name": "Hon. Santiago M. Oliamot",
+      "role": "Sangguniang Panlungsod Member",
+      "branch": "Legislative",
+      "committees": [
+        "Agriculture, Fisheries, Cooperatives And Livelihood",
+        "Disaster Management And Climate Change Adaptation"
+      ],
+      "image": "/images/citizens-charter/officials/santiago-oliamot.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "raul-ursal",
+      "name": "Hon. Raul L. Ursal",
+      "role": "Sangguniang Panlungsod Member",
+      "branch": "Legislative",
+      "committees": ["Public Order And Safety"],
+      "image": "/images/citizens-charter/officials/raul-ursal.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "joseph-sevilla",
+      "name": "Hon. Joseph R. Sevilla",
+      "role": "Sangguniang Panlungsod Member",
+      "branch": "Legislative",
+      "committees": [
+        "Public Information And Peoples Participation",
+        "Infrastructure And Public"
+      ],
+      "image": "/images/citizens-charter/officials/joseph-sevilla.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "emily-juanillo",
+      "name": "Hon. Emily J. Juanillo",
+      "role": "ABC President",
+      "branch": "Legislative (Ex-Officio)",
+      "committees": ["Barangay Affairs"],
+      "image": "/images/citizens-charter/officials/emily-juanillo.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    },
+    {
+      "slug": "ma-nevhell-francisco",
+      "name": "Hon. Ma. Nevhell L. Francisco",
+      "role": "SKF President",
+      "branch": "Legislative (Ex-Officio)",
+      "committees": ["Youth And Sports Development"],
+      "image": "/images/citizens-charter/officials/ma-nevhell-francisco.png",
+      "sourcePoster": "city-of-bogo-officials-2025"
+    }
+  ],
+  "departmentHeads": [
+    {
+      "slug": "antonieto-suico",
+      "name": "Antonieto M. Suico",
+      "office": "City Administrator",
+      "contacts": ["(032) 260-319 (local 217)"],
+      "image": "/images/citizens-charter/department-heads/antonieto-suico.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "jose-neil-lumungsod",
+      "name": "Atty. Jose Neil D. Lumungsod",
+      "office": "City Accountant",
+      "contacts": ["0926-150-2209", "(032) 260-5310 (local 112)"],
+      "image": "/images/citizens-charter/department-heads/jose-neil-lumungsod.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "ediosita-wagas",
+      "name": "Ediosita T. Wagas",
+      "office": "City Agriculturist",
+      "contacts": ["(032) 260-5183 (local 310)"],
+      "image": "/images/citizens-charter/department-heads/ediosita-wagas.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "ahmad-clay-escolar",
+      "name": "Atty. Ahmad Clay C. Escolar",
+      "office": "City Legal Officer",
+      "contacts": ["(032) 260-5310 (local 219)"],
+      "image": "/images/citizens-charter/department-heads/ahmad-clay-escolar.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "rizalito-recongco",
+      "name": "Rizalito M. Recongco",
+      "office": "City of Bogo Barangay Peace Keeping Team Supervisor",
+      "contacts": ["(032) 260-5310 (local 304)"],
+      "image": "/images/citizens-charter/department-heads/rizalito-recongco.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "gelito-lequin",
+      "name": "Gelito Lequin",
+      "office": "Bogo City Central Terminal Administrator",
+      "contacts": ["(032) 260-5310", "0906-790-2648", "0991-434-0952"],
+      "image": "/images/citizens-charter/department-heads/gelito-lequin.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "sheila-orcullo",
+      "name": "Sheila F. Orcullo",
+      "office": "City Civil Registrar / Public Librarian",
+      "contacts": ["0977-839-9077", "(032) 260-5310"],
+      "image": "/images/citizens-charter/department-heads/sheila-orcullo.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "elenita-ursal",
+      "name": "Engr. Elenita Y. Ursal",
+      "office": "Bogo LITES Center Administrator",
+      "contacts": ["0917-118-6638"],
+      "image": "/images/citizens-charter/department-heads/elenita-ursal.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "leonila-catadman",
+      "name": "Leonila L. Catadman",
+      "office": "Internal Auditor",
+      "contacts": ["0915-955-3983"],
+      "image": "/images/citizens-charter/department-heads/leonila-catadman.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "rogel-layson",
+      "name": "Rogel Layson",
+      "office": "Bogo Traffic Manager",
+      "contacts": ["0953-277-2087"],
+      "image": "/images/citizens-charter/department-heads/rogel-layson.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "rene-galo-palay",
+      "name": "Dr. Rene Galo M. Palay",
+      "office": "City Health Officer",
+      "contacts": ["0917-549-6829"],
+      "image": "/images/citizens-charter/department-heads/rene-galo-palay.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "sheila-faciol",
+      "name": "Dr. Sheila C. Faciol",
+      "office": "Asst. City Health Officer",
+      "contacts": ["0917-549-6829"],
+      "image": "/images/citizens-charter/department-heads/sheila-faciol.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "emmanuel-ngoho",
+      "name": "Emmanuel Ngoho",
+      "office": "BBQ Plaza Admin",
+      "contacts": [],
+      "image": "/images/citizens-charter/department-heads/emmanuel-ngoho.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "manuel-makiling",
+      "name": "Manuel Makiling",
+      "office": "Command Center Head",
+      "contacts": [],
+      "image": "/images/citizens-charter/department-heads/manuel-makiling.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "roger-tonacao",
+      "name": "Roger Tonacao",
+      "office": "City IT Officer",
+      "contacts": ["(032) 260-5310 (local 109)"],
+      "image": "/images/citizens-charter/department-heads/roger-tonacao.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "nelson-navares",
+      "name": "Nelson Navares",
+      "office": "OIC - City Cooperatives Officer",
+      "contacts": ["(032) 260-5310 (local 109)"],
+      "image": "/images/citizens-charter/department-heads/nelson-navares.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "jocelyn-tan",
+      "name": "Jocelyn Tan",
+      "office": "OIC - Tourism Officer",
+      "contacts": ["0927-222-8063", "0920-135-4727"],
+      "image": "/images/citizens-charter/department-heads/jocelyn-tan.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "vincent-canama",
+      "name": "PInsp. Vincent Canama (Ret. PNP)",
+      "office": "City of Bogo Enforcement Division Chief",
+      "contacts": ["0917-303-7346"],
+      "image": "/images/citizens-charter/department-heads/vincent-canama.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "elvira-cueva",
+      "name": "Elvira Cueva",
+      "office": "PESO Manager",
+      "contacts": ["0906-464-6033"],
+      "image": "/images/citizens-charter/department-heads/elvira-cueva.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "jeany-eve-ynot",
+      "name": "Jeany Eve N. Ynot",
+      "office": "OIC - City Public Information Officer",
+      "contacts": ["0921-239-8800", "(032) 260-5310 (local 217)"],
+      "image": "/images/citizens-charter/department-heads/jeany-eve-ynot.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "imelda-charito-ruiz-diano",
+      "name": "Ar. Imelda Charito Ruiz-Diano",
+      "office": "OIC - City Architect",
+      "contacts": ["0917-155-6931"],
+      "image": "/images/citizens-charter/department-heads/imelda-charito-ruiz-diano.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "joel-ylanan",
+      "name": "Joel Ylanan",
+      "office": "Bogo Traffic Admin",
+      "contacts": ["0953-277-2087"],
+      "image": "/images/citizens-charter/department-heads/joel-ylanan.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "roy-aranas",
+      "name": "Roy Aranas",
+      "office": "Polambato Port Manager",
+      "contacts": ["0997-887-9611"],
+      "image": "/images/citizens-charter/department-heads/roy-aranas.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "lalaine-anne-angeles",
+      "name": "Dr. Lalaine Anne M. Angeles",
+      "office": "City Veterinarian",
+      "contacts": ["(032) 260-5183 (local 110)"],
+      "image": "/images/citizens-charter/department-heads/lalaine-anne-angeles.png",
+      "sourcePoster": "department-and-office-heads-1"
+    },
+    {
+      "slug": "julio-ursonal-jr",
+      "name": "Julio S. Ursonal Jr., CPA",
+      "office": "City Treasurer",
+      "contacts": ["(032) 260-5310 (local 303)"],
+      "image": "/images/citizens-charter/department-heads/julio-ursonal-jr.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "marieven-zemon",
+      "name": "Marieven M. Zemon",
+      "office": "Asst. City Treasurer",
+      "contacts": ["(032) 260-5310 (local 303)"],
+      "image": "/images/citizens-charter/department-heads/marieven-zemon.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "wenceslao-canete-jr",
+      "name": "Engr. Wenceslao A. Cañete Jr.",
+      "office": "City Assessor",
+      "contacts": ["0917-727-4146"],
+      "image": "/images/citizens-charter/department-heads/wenceslao-canete-jr.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "alex-catadman",
+      "name": "Alex Catadman",
+      "office": "Barangay Affairs Head",
+      "contacts": [],
+      "image": "/images/citizens-charter/department-heads/alex-catadman.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "lucia-nailon",
+      "name": "Lucia Nailon",
+      "office": "Local Economic Development & Investment Promotions Officer",
+      "contacts": ["(032) 260-5310"],
+      "image": "/images/citizens-charter/department-heads/lucia-nailon.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "samson-lepiten",
+      "name": "Samson M. Lepiten",
+      "office": "General Services Head",
+      "contacts": ["(032) 260-5197 (local 210)"],
+      "image": "/images/citizens-charter/department-heads/samson-lepiten.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "maita-labrado",
+      "name": "Maita T. Labrado",
+      "office": "SP Secretary",
+      "contacts": ["(032) 260-5183 (local 422)", "(032) 260-5310 (local 204)"],
+      "image": "/images/citizens-charter/department-heads/maita-labrado.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "romeo-ursal",
+      "name": "Romeo B. Ursal",
+      "office": "Market Administrator",
+      "contacts": [],
+      "image": "/images/citizens-charter/department-heads/romeo-ursal.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "kenn-orat",
+      "name": "Atty. Kenn O. Orat",
+      "office": "City Environment & Natural Resources Officer",
+      "contacts": [],
+      "image": "/images/citizens-charter/department-heads/kenn-orat.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "rex-leoben-ygot",
+      "name": "Rex Leoben A. Ygot",
+      "office": "City of Bogo Disaster Risk Reduction and Management Office",
+      "contacts": ["0945-685-2435", "0919-920-4635"],
+      "image": "/images/citizens-charter/department-heads/rex-leoben-ygot.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "jurey-riveral",
+      "name": "Engr. Jurey Riveral",
+      "office": "OIC - Office of the Building Official",
+      "contacts": ["(032) 260-5310 (local 1027)"],
+      "image": "/images/citizens-charter/department-heads/jurey-riveral.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "slavsky-ybanez",
+      "name": "Slavsky S. Ybañez",
+      "office": "Human Resource Management Head",
+      "contacts": ["(032) 260-5310 (local 218)"],
+      "image": "/images/citizens-charter/department-heads/slavsky-ybanez.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "amabelle-mayor",
+      "name": "Amabelle A. Mayor, RN",
+      "office": "OIC - City Social Welfare / City POPCOM Officer",
+      "contacts": ["(032) 260-5183 (local 206)"],
+      "image": "/images/citizens-charter/department-heads/amabelle-mayor.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "dante-mayor",
+      "name": "Dante J. Mayor",
+      "office": "City Budget Officer",
+      "contacts": ["(032) 260-5183 (local 111)"],
+      "image": "/images/citizens-charter/department-heads/dante-mayor.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "ramiro-lepon",
+      "name": "Engr. Ramiro A. Lepon",
+      "office": "City Engineer",
+      "contacts": ["(032) 260-5310 (local 325)"],
+      "image": "/images/citizens-charter/department-heads/ramiro-lepon.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "carlo-fernando-logarta",
+      "name": "Carlo Fernando G. Logarta, EMP",
+      "office": "City Planning and Development Officer",
+      "contacts": ["(032) 260-5310 (local 215)"],
+      "image": "/images/citizens-charter/department-heads/carlo-fernando-logarta.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "jojit-potot",
+      "name": "Jojit Potot",
+      "office": "Bantay Dagat Head",
+      "contacts": [],
+      "image": "/images/citizens-charter/department-heads/jojit-potot.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "geronimo-almirante",
+      "name": "Geronimo Almirante",
+      "office": "Local Economic Enterprise and Monitoring Office - Head",
+      "contacts": [],
+      "image": "/images/citizens-charter/department-heads/geronimo-almirante.png",
+      "sourcePoster": "department-and-office-heads-2"
+    },
+    {
+      "slug": "tj-marie-labastida",
+      "name": "TJ Marie Labastida, LPT",
+      "office": "Local Youth Development Officer",
+      "contacts": [],
+      "image": "/images/citizens-charter/department-heads/tj-marie-labastida.png",
+      "sourcePoster": "department-and-office-heads-2"
+    }
+  ]
+}

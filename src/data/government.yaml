@@ -12,6 +12,8 @@ categories:
         slug: 'executive'
       - name: 'Legislative Department (8th Sangguniang Panlungsod)'
         slug: 'legislative'
+      - name: 'Department & Office Heads'
+        slug: 'department-heads'
       - name: '29 Barangays of Bogo City'
         slug: 'barangays'
   - category: 'News'
