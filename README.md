@@ -1,7 +1,7 @@
 # 🏛️ BetterBogo — City of Bogo, Cebu Civic Portal
 
 > **📢 Latest Update (2026-12-08):**
-> Launched the **Transparency Documents & Budget Hub** at `/government/transparency-documents` linking directly to the standalone **Bogo City Budget Transparency Portal** (`betterbogo-budget.vercel.app`), alongside 20 verified BAC procurement, LGSF, legislation, Citizen's Charter, and national audit records plus a 14-item **DILG Full Disclosure Policy (FDP) Tracker**. Also harmonized `betterbogo-budget` with the **Bogo Forest** palette and City of Bogo seal. See [`updates/2026-12-08.md`](./updates/2026-12-08.md), [`updates/2026-12-07.md`](./updates/2026-12-07.md), and the full [`updates/`](./updates/README.md) log after pulling!
+> Completed a portal-wide navigation, typography, and everyday-friendly Bento redesign across **Statistics**, **Transparency**, **Ordinances & Resolutions**, **Public Facilities**, **Government & Departments**, **Services**, **29 Barangays** (with no default pre-selected barangay), and **Contact**, alongside deduplicated top-level navigation, clearer localized breadcrumbs, and a centered Presiding Officer spotlight. Earlier today we also launched the **Transparency Documents & Budget Hub** at `/government/transparency-documents` linking directly to `betterbogo-budget.vercel.app`. See [`updates/2026-12-08.md`](./updates/2026-12-08.md), [`updates/2026-12-07.md`](./updates/2026-12-07.md), and the full [`updates/`](./updates/README.md) log after pulling!
 
 A modern, multilingual, and accessible website template designed specifically for local government units (LGUs) in the Philippines. Built with React, TypeScript, and Tailwind CSS.
 

@@ -271,7 +271,10 @@ const Navbar: React.FC = () => {
                 <button
                   onClick={() => toggleSubmenu(item.label)}
                   aria-expanded={activeMenu === item.label}
-                  className={mobileLinkClass}
+                  className={cn(
+                    mobileLinkClass,
+                    activeHref === item.href && navLinkActiveClass
+                  )}
                 >
                   {navLabel(item.label)}
                   <ChevronDown
@@ -283,6 +286,13 @@ const Navbar: React.FC = () => {
                 </button>
                 {activeMenu === item.label && (
                   <div className="space-y-1 border-l-2 border-ed-navy bg-ed-paper-2 py-2 ml-4">
+                    <Link
+                      to={item.href}
+                      onClick={closeMenu}
+                      className="block px-4 py-2 text-sm font-semibold text-ed-navy hover:underline"
+                    >
+                      {navLabel(item.label)} — {t('navbar.viewAll')}
+                    </Link>
                     {item.children.map(child => (
                       <Link
                         key={child.label}

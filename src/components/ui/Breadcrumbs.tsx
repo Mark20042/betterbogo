@@ -16,7 +16,7 @@ interface BreadcrumbsProps {
 }
 
 const capitalize = (label: string) =>
-  label.charAt(0).toUpperCase() + label.slice(1);
+  label ? label.charAt(0).toUpperCase() + label.slice(1) : '';
 
 const Breadcrumbs: React.FC<BreadcrumbsProps> = ({
   items,
@@ -71,7 +71,7 @@ const Breadcrumbs: React.FC<BreadcrumbsProps> = ({
               <span
                 aria-hidden
                 className={
-                  onBand ? 'text-ed-on-band/40' : 'text-ed-rule-strong'
+                  onBand ? 'text-ed-on-band/45' : 'text-ed-rule-strong'
                 }
               >
                 /
@@ -81,8 +81,10 @@ const Breadcrumbs: React.FC<BreadcrumbsProps> = ({
               <Link
                 to={item.href}
                 className={cn(
-                  'underline-offset-4 hover:underline',
-                  onBand ? 'text-ed-on-band' : 'text-ed-navy'
+                  'underline underline-offset-4 transition-colors',
+                  onBand
+                    ? 'text-ed-on-band/75 decoration-ed-on-band/35 hover:text-ed-on-band hover:decoration-ed-on-band'
+                    : 'text-ed-navy decoration-ed-navy/35 hover:text-ed-navy-ink hover:decoration-ed-navy'
                 )}
               >
                 {capitalize(item.label)}
@@ -90,7 +92,7 @@ const Breadcrumbs: React.FC<BreadcrumbsProps> = ({
             ) : (
               <span
                 className={cn(
-                  'font-medium',
+                  'font-semibold',
                   onBand ? 'text-ed-on-band' : 'text-ed-ink'
                 )}
                 aria-current="page"

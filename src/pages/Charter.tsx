@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { Link, useLocation } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { ArrowLeft, Check } from 'lucide-react';
+import Breadcrumbs from '../components/ui/Breadcrumbs';
 import Container from '../components/ui/Container';
 import Badge from '../components/ui/Badge';
 import SEO from '../components/SEO';
@@ -37,6 +38,15 @@ export default function Charter() {
       <main className="min-h-screen flex-grow bg-ed-paper text-ed-ink">
         <section className="border-b-4 border-ed-moss bg-ed-navy-2 py-14 text-ed-on-band max-md:py-8">
           <Container>
+            <Breadcrumbs
+              className="mb-8"
+              items={[
+                { label: t('common.home'), href: '/' },
+                { label: t('navbar.services'), href: '/services' },
+                { label: t('breadcrumbs.charter', "Citizens' Charter") },
+              ]}
+              onBand
+            />
             <p className="eyebrow text-ed-stone">{t('charter.eyebrow')}</p>
             <h1 className="mt-4 font-display text-[clamp(32px,5vw,56px)] font-bold leading-none tracking-[-0.02em] text-ed-on-band max-md:text-[28px]">
               {t('charter.title')}

@@ -16,11 +16,17 @@
   },
   "breadcrumbs": {
     "services": "Mga Serbisyo",
+    "charter": "Citizens' Charter",
     "government": "Kagamhanan",
     "departments": "Mga Departamento",
+    "executive": "Executive Department",
+    "department-heads": "Mga Pangulo sa Departamento ug Buhatan",
+    "barangays": "29 ka Barangay",
     "facilities": "Mga Pasilidad",
-    "guides-and-regulations": "Mga Giya ug Regulasyon",
-    "legislative": "Lehislatibo",
+    "guides-and-regulations": "Mga Ordinansa ug Resolusyon",
+    "ordinances": "Mga Ordinansa",
+    "resolutions": "Mga Resolusyon",
+    "legislative": "Ika-8 nga Sangguniang Panlungsod",
     "transparency-documents": "Mga Dokumento sa Transparency",
     "city-data": "Estadistika",
     "contact": "Kontaka Kami",
@@ -93,8 +99,8 @@
       "indexDescription": "Mga pasilidad nga gipadagan ug gisuportahan sa dakbayan sa Bogo: mga eskuylahan, pasilidad panglawas, sentro sa katilingbanong kaayohan, protective services, ug sports ug recreation venue."
     },
     "guides-and-regulations": {
-      "name": "Mga Giya ug Regulasyon",
-      "description": "I-access ang mga step-by-step nga giya, ordinansa ug resolusyon sa Sangguniang Panlungsod, ug lokal nga regulasyon.",
+      "name": "Mga Ordinansa ug Resolusyon",
+      "description": "Pangitaa ang mga ordinansa ug resolusyon sa Sangguniang Panlungsod uban ang opisyal nga dokumento sa Dakbayan sa Bogo.",
       "indexTitle": "Mga Ordinansa ug Resolusyon",
       "indexDescription": "Ang kompleto nga rekord sa lokal nga lehislasyon: 166 ka ordinansa ug 413 ka resolusyon sa Sangguniang Panlungsod, ang matag usa adunay link sa opisyal nga dokumentong gipatik sa Kagamhanan sa Dakbayan sa Bogo."
     },
@@ -285,6 +291,14 @@
     "openMenu": "Ablihi ang punoan nga menu",
     "closeMenu": "Sirad-i ang punoan nga menu",
     "language": "Pinulongan",
+    "viewAll": "Kinatibuk-an",
+    "governmentItems": {
+      "departments": "Mga Departamento",
+      "executive": "Executive Department",
+      "legislative": "Ika-8 nga Sangguniang Panlungsod",
+      "departmentHeads": "Mga Pangulo sa Departamento ug Buhatan",
+      "barangays": "29 ka Barangay"
+    },
     "facilitiesItems": {
       "education": "Edukasyon",
       "health": "Panglawas",

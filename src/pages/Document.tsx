@@ -133,7 +133,7 @@ export default function Document({
             href: `${sectionHref}/${category}`,
           },
           {
-            label: documentSlug,
+            label: index.title ?? humanize(documentSlug),
             href: `${sectionHref}/${category}/${documentSlug}`,
           },
         ]);
@@ -145,7 +145,7 @@ export default function Document({
     };
 
     loadContent();
-  }, [documentSlug, category, categoryType]);
+  }, [documentSlug, category, categoryType, t]);
 
   const headings = useMemo(
     () => (markdownContent ? extractHeadings(markdownContent.body) : []),

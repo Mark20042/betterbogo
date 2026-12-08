@@ -16,11 +16,17 @@
   },
   "breadcrumbs": {
     "services": "Services",
+    "charter": "Citizens' Charter",
     "government": "Government",
     "departments": "Departments",
+    "executive": "Executive Department",
+    "department-heads": "Department & Office Heads",
+    "barangays": "29 Barangays",
     "facilities": "Facilities",
-    "guides-and-regulations": "Guides and Regulations",
-    "legislative": "Legislative",
+    "guides-and-regulations": "Ordinances & Resolutions",
+    "ordinances": "Ordinances",
+    "resolutions": "Resolutions",
+    "legislative": "8th Sangguniang Panlungsod",
     "transparency-documents": "Transparency Documents",
     "city-data": "Statistics",
     "contact": "Contact",
@@ -93,8 +99,8 @@
       "indexDescription": "The city-run and city-supported facilities of Bogo: schools, health facilities, social welfare centres, protective services and sports and recreation venues."
     },
     "guides-and-regulations": {
-      "name": "Guides and Regulations",
-      "description": "Access step-by-step guides, Sangguniang Panlungsod ordinances, resolutions, and local regulations.",
+      "name": "Ordinances & Resolutions",
+      "description": "Search enacted Sangguniang Panlungsod ordinances and resolutions with official City of Bogo documents.",
       "indexTitle": "Ordinances & Resolutions",
       "indexDescription": "The complete record of local legislation: 166 ordinances and 413 resolutions of the Sangguniang Panlungsod, each linking to the official document published by the City Government of Bogo."
     },
@@ -284,6 +290,14 @@
     "openMenu": "Open main menu",
     "closeMenu": "Close main menu",
     "language": "Language",
+    "viewAll": "Overview",
+    "governmentItems": {
+      "departments": "Departments",
+      "executive": "Executive Department",
+      "legislative": "8th Sangguniang Panlungsod",
+      "departmentHeads": "Department & Office Heads",
+      "barangays": "29 Barangays"
+    },
     "facilitiesItems": {
       "education": "Education",
       "health": "Health",

@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { Search as SearchIcon } from 'lucide-react';
 import { searchClient, SEARCH_INDEX } from '../lib/meilisearch';
 import type { SearchHit } from '../lib/meilisearch';
+import Breadcrumbs from '../components/ui/Breadcrumbs';
 import Container from '../components/ui/Container';
 import Badge from '../components/ui/Badge';
 import Notice from '../components/ui/Notice';
@@ -52,8 +53,16 @@ export default function Search() {
         description="Search services, departments and public information for the City of Bogo, Cebu."
         noIndex
       />
-      <section className="border-b-4 border-ed-moss bg-ed-navy-2 py-12 text-ed-on-band md:py-16">
+      <section className="border-b-4 border-ed-moss bg-ed-navy-2 py-14 text-ed-on-band max-md:py-8">
         <Container>
+          <Breadcrumbs
+            className="mb-8"
+            items={[
+              { label: t('common.home'), href: '/' },
+              { label: t('common.search') },
+            ]}
+            onBand
+          />
           <p className="eyebrow text-ed-stone">{t('searchPage.eyebrow')}</p>
           <h1 className="mt-4 font-display text-[clamp(32px,5vw,56px)] font-bold leading-none tracking-[-0.02em] text-ed-on-band">
             {t('searchPage.title')}

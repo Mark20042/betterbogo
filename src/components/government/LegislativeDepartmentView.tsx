@@ -96,11 +96,11 @@ export default function LegislativeDepartmentView() {
       </section>
 
       <Section>
-        <div className="mb-12">
+        <div className="mb-12 text-center">
           <span className="eyebrow text-ed-navy">
             {t('legislative.presiding')}
           </span>
-          <div className="mt-4 flex flex-col gap-6 rounded-2xl border border-ed-rule bg-ed-paper p-6 sm:flex-row sm:items-center">
+          <div className="mx-auto mt-4 flex max-w-2xl flex-col items-center gap-5 rounded-2xl border border-ed-rule bg-ed-paper p-6 text-center sm:p-8">
             <img
               src={PRESIDING_OFFICER.image}
               alt={`${PRESIDING_OFFICER.name}, ${PRESIDING_OFFICER.role}`}
@@ -113,7 +113,7 @@ export default function LegislativeDepartmentView() {
               <h2 className="mt-1.5 font-display text-2xl font-bold text-ed-ink">
                 {PRESIDING_OFFICER.name}
               </h2>
-              <p className="mt-2 max-w-[680px] text-[15px] leading-relaxed text-ed-ink-2">
+              <p className="mx-auto mt-2 max-w-[600px] text-[15px] leading-relaxed text-ed-ink-2">
                 {t('legislative.presidingBody')}
               </p>
             </div>

@@ -16,11 +16,17 @@
   },
   "breadcrumbs": {
     "services": "Mga Serbisyo",
+    "charter": "Citizens' Charter",
     "government": "Pamahalaan",
     "departments": "Mga Kagawaran",
+    "executive": "Executive Department",
+    "department-heads": "Mga Pinuno ng Kagawaran at Opisina",
+    "barangays": "29 na Barangay",
     "facilities": "Mga Pasilidad",
-    "guides-and-regulations": "Mga Gabay at Regulasyon",
-    "legislative": "Lehislatibo",
+    "guides-and-regulations": "Mga Ordinansa at Resolusyon",
+    "ordinances": "Mga Ordinansa",
+    "resolutions": "Mga Resolusyon",
+    "legislative": "Ika-8 Sangguniang Panlungsod",
     "transparency-documents": "Mga Dokumento ng Transparency",
     "city-data": "Estadistika",
     "contact": "Makipag-ugnayan",
@@ -93,8 +99,8 @@
       "indexDescription": "Mga pasilidad na pinapatakbo at sinusuportahan ng lungsod ng Bogo: mga paaralan, pasilidad pangkalusugan, sentro ng kagalingang panlipunan, protective services, at sports at recreation venue."
     },
     "guides-and-regulations": {
-      "name": "Mga Gabay at Regulasyon",
-      "description": "I-access ang mga step-by-step na gabay, ordinansa at resolusyon ng Sangguniang Panlungsod, at mga lokal na regulasyon.",
+      "name": "Mga Ordinansa at Resolusyon",
+      "description": "Hanapin ang mga ordinansa at resolusyon ng Sangguniang Panlungsod kasama ang opisyal na dokumento ng Lungsod ng Bogo.",
       "indexTitle": "Mga Ordinansa at Resolusyon",
       "indexDescription": "Ang kumpletong talaan ng lokal na lehislasyon: 166 na ordinansa at 413 na resolusyon ng Sangguniang Panlungsod, bawat isa ay may link sa opisyal na dokumentong inilathala ng Pamahalaang Lungsod ng Bogo."
     },
@@ -284,6 +290,14 @@
     "openMenu": "Buksan ang pangunahing menu",
     "closeMenu": "Isara ang pangunahing menu",
     "language": "Wika",
+    "viewAll": "Pangkalahatan",
+    "governmentItems": {
+      "departments": "Mga Kagawaran",
+      "executive": "Executive Department",
+      "legislative": "Ika-8 Sangguniang Panlungsod",
+      "departmentHeads": "Mga Pinuno ng Kagawaran at Opisina",
+      "barangays": "29 na Barangay"
+    },
     "facilitiesItems": {
       "education": "Edukasyon",
       "health": "Kalusugan",

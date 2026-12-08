@@ -18,16 +18,45 @@ export const mainNavigation: NavigationItem[] = [
     label: 'Services',
     labelKey: 'navbar.services',
     href: '/services',
-    children: (servicesData.categories as Category[]).map(category => ({
-      label: category.category,
-      labelKey: `categories.${category.slug}.name`,
-      href: `/services/${category.slug}`,
-    })),
+    children: [
+      ...(servicesData.categories as Category[]).map(category => ({
+        label: category.category,
+        labelKey: `categories.${category.slug}.name`,
+        href: `/services/${category.slug}`,
+      })),
+      {
+        label: "Citizens' Charter",
+        labelKey: 'breadcrumbs.charter',
+        href: '/services/charter',
+      },
+    ],
   },
   {
     label: 'Government',
     labelKey: 'navbar.government',
-    href: '/government/departments',
+    href: '/government',
+    children: [
+      {
+        label: 'Executive Department',
+        labelKey: 'navbar.governmentItems.executive',
+        href: '/government/departments/executive',
+      },
+      {
+        label: '8th Sangguniang Panlungsod',
+        labelKey: 'navbar.governmentItems.legislative',
+        href: '/government/departments/legislative',
+      },
+      {
+        label: 'Department & Office Heads',
+        labelKey: 'navbar.governmentItems.departmentHeads',
+        href: '/government/departments/department-heads',
+      },
+      {
+        label: '29 Barangays',
+        labelKey: 'navbar.governmentItems.barangays',
+        href: '/government/departments/barangays',
+      },
+    ],
   },
   {
     label: 'Facilities',
@@ -65,18 +94,20 @@ export const mainNavigation: NavigationItem[] = [
     label: 'Ordinances',
     labelKey: 'navbar.ordinances',
     href: '/government/guides-and-regulations',
+    children: [
+      {
+        label: 'Ordinances',
+        labelKey: 'breadcrumbs.ordinances',
+        href: '/government/guides-and-regulations/ordinances',
+      },
+      {
+        label: 'Resolutions',
+        labelKey: 'breadcrumbs.resolutions',
+        href: '/government/guides-and-regulations/resolutions',
+      },
+    ],
   },
   { label: 'Statistics', labelKey: 'navbar.statistics', href: '/city-data' },
-  {
-    label: 'Projects',
-    labelKey: 'navbar.projects',
-    href: '/services/infrastructure-public-works',
-  },
-  {
-    label: 'Legislative',
-    labelKey: 'navbar.legislative',
-    href: '/government/departments/legislative',
-  },
   {
     label: 'Transparency',
     labelKey: 'navbar.transparency',
