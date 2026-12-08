@@ -574,15 +574,43 @@
   "chatbot": {
     "label": "Katulong ng Bogo",
     "panelTitle": "Saan ka pupunta?",
+    "welcome": "Hi! Kumusta?",
     "greeting": "Kailangan mo ba ng tulong?",
     "open": "Buksan ang mga shortcut ng tulong",
     "close": "Isara ang mga shortcut ng tulong",
     "dismiss": "Isara ang mensaheng ito",
+    "notices": {
+      "welcome": {
+        "title": "Hi! Kumusta?",
+        "body": "Kailangan mo ba ng tulong sa BetterBogo?"
+      },
+      "services": {
+        "title": "Mga permit at sertipiko",
+        "body": "Tingnan ang step-by-step na gabay sa serbisyo."
+      },
+      "charter": {
+        "title": "Mga bayarin at requirement",
+        "body": "Suriin ang opisyal na Citizen's Charter."
+      },
+      "hotlines": {
+        "title": "24/7 Emergency hotline",
+        "body": "Mga numero ng Pulis, Bumbero at CBDRRMO."
+      },
+      "offices": {
+        "title": "Direktoryo ng City Hall",
+        "body": "Hanapin ang mga opisina at lokal na numero."
+      },
+      "transparency": {
+        "title": "Badyet at transparency",
+        "body": "Tingnan ang mga ulat at proyektong pampubliko."
+      }
+    },
     "links": {
       "services": "Mga Serbisyo",
       "charter": "Citizen's Charter",
       "hotlines": "Mga emergency hotline",
       "offices": "Mga opisina ng lungsod",
+      "transparency": "Transparency at badyet",
       "data": "Datos ng lungsod"
     }
   }

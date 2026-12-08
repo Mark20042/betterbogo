@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import {
@@ -7,6 +7,7 @@ import {
   Building2,
   ChartNoAxesColumn,
   FileText,
+  Landmark,
   LayoutGrid,
   Siren,
   X,
@@ -20,10 +21,66 @@ const LottieSvg = lazy(() =>
 
 const ANIMATION_SRC = '/animations/chatbot.json';
 
-/** One greeting shortly after load, then one every five minutes. */
-const FIRST_GREETING_MS = 5_000;
-const GREETING_EVERY_MS = 5 * 60 * 1_000;
-const GREETING_VISIBLE_MS = 15_000;
+/** Continuous notice timing: quick first-load welcome, then rotating tips. */
+const FIRST_NOTICE_MS = 300;
+const NOTICE_VISIBLE_MS = 5_500;
+const NOTICE_GAP_MS = 1_400;
+const DISMISS_PAUSE_MS = 12_000;
+
+type NoticePhase = 'initial' | 'visible' | 'gap' | 'dismissed';
+
+type NoticeItem = {
+  key: string;
+  defaultTitle: string;
+  defaultBody: string;
+  href?: string;
+  Icon?: typeof LayoutGrid;
+  tone?: 'default' | 'urgent';
+};
+
+const NOTICES: NoticeItem[] = [
+  {
+    key: 'welcome',
+    defaultTitle: 'Hi there!',
+    defaultBody: 'Need help finding something in Bogo?',
+  },
+  {
+    key: 'services',
+    defaultTitle: 'Permits & certificates',
+    defaultBody: 'Browse step-by-step city service guides.',
+    href: '/services',
+    Icon: LayoutGrid,
+  },
+  {
+    key: 'charter',
+    defaultTitle: 'Fees & requirements',
+    defaultBody: "Check the official Citizen's Charter.",
+    href: '/services/charter',
+    Icon: FileText,
+  },
+  {
+    key: 'hotlines',
+    defaultTitle: '24/7 Emergency hotlines',
+    defaultBody: 'View Bogo Police, Fire & CBDRRMO numbers.',
+    href: '/contact',
+    Icon: Siren,
+    tone: 'urgent',
+  },
+  {
+    key: 'offices',
+    defaultTitle: 'City Hall directory',
+    defaultBody: 'Find department heads & local numbers.',
+    href: '/government/departments',
+    Icon: Building2,
+  },
+  {
+    key: 'transparency',
+    defaultTitle: 'Budgets & transparency',
+    defaultBody: 'Explore city disclosures & FY 2027 projects.',
+    href: '/government/transparency-documents',
+    Icon: Landmark,
+  },
+];
 
 type Shortcut = {
   key: string;
@@ -39,6 +96,11 @@ const SHORTCUTS: Shortcut[] = [
   { key: 'charter', href: '/services/charter', Icon: FileText },
   { key: 'hotlines', href: '/contact', Icon: Siren },
   { key: 'offices', href: '/government/departments', Icon: Building2 },
+  {
+    key: 'transparency',
+    href: '/government/transparency-documents',
+    Icon: Landmark,
+  },
   { key: 'data', href: '/city-data', Icon: ChartNoAxesColumn },
 ];
 
@@ -55,40 +117,41 @@ const Mascot = () => (
 /**
  * Floating help launcher, bottom-right. The mascot animation sits straight on
  * the page with no plate behind it and opens a short list of real portal
- * shortcuts, and a one-line greeting bubble asks for help on load and again
- * every five minutes. The bubble and the panel are pinned above the mascot
- * (`absolute bottom-full`) rather than stacked in flow, so on a phone they
- * never push themselves off the top of the screen. Every string comes from
- * i18next, so switching language updates everything in place.
+ * shortcuts, while a continuous notice bubble greets visitors on first load
+ * ("Hi there!") and cycles through helpful Bogo City tips. Hovering or focusing
+ * pauses rotation, and opening the panel hides notices until closed. Every
+ * string comes from i18next, so switching language updates everything in place.
  */
 export default function ChatbotLauncher() {
   const { t } = useTranslation('common');
   const [isOpen, setIsOpen] = useState(false);
-  const [greetingVisible, setGreetingVisible] = useState(false);
-  const isOpenRef = useRef(isOpen);
-  useEffect(() => {
-    isOpenRef.current = isOpen;
-  }, [isOpen]);
+  const [noticeIndex, setNoticeIndex] = useState(0);
+  const [phase, setPhase] = useState<NoticePhase>('initial');
+  const [isPaused, setIsPaused] = useState(false);
 
-  // Greeting timer: never interrupts an open panel.
+  const activeNotice = NOTICES[noticeIndex];
+  const showNotice = !isOpen && phase === 'visible';
+
+  // Continuous notice cycle: welcome on first load, then rotate through tips.
   useEffect(() => {
-    let hideTimer: number | undefined;
-    const showGreeting = () => {
-      if (isOpenRef.current) return;
-      setGreetingVisible(true);
-      hideTimer = window.setTimeout(
-        () => setGreetingVisible(false),
-        GREETING_VISIBLE_MS
-      );
-    };
-    const firstTimer = window.setTimeout(showGreeting, FIRST_GREETING_MS);
-    const repeatTimer = window.setInterval(showGreeting, GREETING_EVERY_MS);
-    return () => {
-      window.clearTimeout(firstTimer);
-      window.clearInterval(repeatTimer);
-      if (hideTimer) window.clearTimeout(hideTimer);
-    };
-  }, []);
+    if (isOpen) return;
+    if (isPaused && phase === 'visible') return;
+
+    let timer: number;
+    if (phase === 'initial') {
+      timer = window.setTimeout(() => setPhase('visible'), FIRST_NOTICE_MS);
+    } else if (phase === 'visible') {
+      timer = window.setTimeout(() => setPhase('gap'), NOTICE_VISIBLE_MS);
+    } else {
+      const waitMs = phase === 'dismissed' ? DISMISS_PAUSE_MS : NOTICE_GAP_MS;
+      timer = window.setTimeout(() => {
+        setNoticeIndex(index => (index + 1) % NOTICES.length);
+        setPhase('visible');
+      }, waitMs);
+    }
+
+    return () => window.clearTimeout(timer);
+  }, [phase, isOpen, isPaused]);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -99,31 +162,121 @@ export default function ChatbotLauncher() {
     return () => document.removeEventListener('keydown', onKeyDown);
   }, [isOpen]);
 
+  const dismissNotice = () => {
+    setIsPaused(false);
+    setPhase('dismissed');
+  };
+
+  const openFromNotice = () => {
+    setIsPaused(false);
+    setPhase('gap');
+    setIsOpen(true);
+  };
+
+  const handleNoticeLinkClick = () => {
+    setIsPaused(false);
+    setPhase('gap');
+  };
+
   const toggle = () => {
-    setGreetingVisible(false);
+    setIsPaused(false);
+    setPhase('gap');
     setIsOpen(open => !open);
   };
+
+  const noticeTitle = t(
+    `chatbot.notices.${activeNotice.key}.title`,
+    activeNotice.defaultTitle
+  );
+  const noticeBody = t(
+    `chatbot.notices.${activeNotice.key}.body`,
+    activeNotice.defaultBody
+  );
+  const NoticeIcon = activeNotice.Icon;
+  const noticeContent = (
+    <span className="flex items-start gap-2.5">
+      {NoticeIcon ? (
+        <span
+          className={[
+            'mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-full',
+            activeNotice.tone === 'urgent'
+              ? 'bg-ed-red/10 text-ed-red'
+              : 'bg-ed-navy-tint text-ed-navy',
+          ].join(' ')}
+          aria-hidden="true"
+        >
+          <NoticeIcon className="h-3.5 w-3.5" />
+        </span>
+      ) : (
+        <span
+          className="relative mt-1.5 flex h-2.5 w-2.5 shrink-0"
+          aria-hidden="true"
+        >
+          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-ed-navy/60 motion-reduce:animate-none" />
+          <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-ed-navy" />
+        </span>
+      )}
+      <span className="min-w-0 flex-1">
+        <span className="block font-display text-sm font-bold leading-snug text-ed-ink">
+          {noticeTitle}
+        </span>
+        <span className="mt-0.5 block text-xs leading-snug font-medium text-ed-ink-2">
+          {noticeBody}
+        </span>
+      </span>
+      {activeNotice.href ? (
+        <ArrowRight
+          className="mt-1 h-3.5 w-3.5 shrink-0 text-ed-ink-4 transition-transform group-hover:translate-x-0.5 group-hover:text-ed-navy"
+          aria-hidden="true"
+        />
+      ) : null}
+    </span>
+  );
 
   return (
     <div className="fixed right-4 bottom-5 z-40 sm:right-6 sm:bottom-6">
       <div className="relative flex flex-col items-end">
         <div
-          aria-hidden={!greetingVisible}
-          inert={!greetingVisible}
+          role="status"
+          aria-live="polite"
+          aria-hidden={!showNotice}
+          inert={!showNotice}
+          onMouseEnter={() => setIsPaused(true)}
+          onMouseLeave={() => setIsPaused(false)}
+          onFocus={() => setIsPaused(true)}
+          onBlur={event => {
+            if (!event.currentTarget.contains(event.relatedTarget)) {
+              setIsPaused(false);
+            }
+          }}
           className={[
-            'absolute right-0 bottom-full mb-3 w-max max-w-[min(17rem,calc(100vw-2rem))] rounded-2xl rounded-br-md border border-ed-rule bg-ed-paper py-2.5 pr-7 pl-3.5 shadow-[0_16px_36px_-24px_rgba(27,42,34,0.5)]',
-            'transition-all duration-700 ease-out',
-            greetingVisible
+            'absolute right-0 bottom-full mb-3 w-max max-w-[min(18.5rem,calc(100vw-2rem))] rounded-2xl rounded-br-md border border-ed-rule bg-ed-paper py-2.5 pr-7 pl-3.5 shadow-[0_16px_36px_-24px_rgba(27,42,34,0.5)]',
+            'transition-all duration-500 ease-out',
+            showNotice
               ? 'translate-y-0 opacity-100'
               : 'pointer-events-none translate-y-3 opacity-0',
           ].join(' ')}
         >
-          <p className="font-display text-sm font-bold text-ed-ink">
-            {t('chatbot.greeting', 'Do you need help?')}
-          </p>
+          {activeNotice.href ? (
+            <Link
+              to={activeNotice.href}
+              onClick={handleNoticeLinkClick}
+              className="group block no-underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ed-navy"
+            >
+              {noticeContent}
+            </Link>
+          ) : (
+            <button
+              type="button"
+              onClick={openFromNotice}
+              className="group block cursor-pointer text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ed-navy"
+            >
+              {noticeContent}
+            </button>
+          )}
           <button
             type="button"
-            onClick={() => setGreetingVisible(false)}
+            onClick={dismissNotice}
             aria-label={t('chatbot.dismiss', 'Dismiss this message')}
             className="absolute -top-2 -right-2 grid h-6 w-6 cursor-pointer place-items-center rounded-full border border-ed-rule bg-ed-paper text-ed-ink-3 shadow-sm transition-colors hover:bg-ed-navy-tint hover:text-ed-navy"
           >

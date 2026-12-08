@@ -574,15 +574,43 @@
   "chatbot": {
     "label": "Bogo Assistant",
     "panelTitle": "Where do you want to go?",
+    "welcome": "Hi there!",
     "greeting": "Do you need help?",
     "open": "Open help shortcuts",
     "close": "Close help shortcuts",
     "dismiss": "Dismiss this message",
+    "notices": {
+      "welcome": {
+        "title": "Hi there!",
+        "body": "Need help finding something in Bogo?"
+      },
+      "services": {
+        "title": "Permits & certificates",
+        "body": "Browse step-by-step city service guides."
+      },
+      "charter": {
+        "title": "Fees & requirements",
+        "body": "Check the official Citizen's Charter."
+      },
+      "hotlines": {
+        "title": "24/7 Emergency hotlines",
+        "body": "View Bogo Police, Fire & CBDRRMO numbers."
+      },
+      "offices": {
+        "title": "City Hall directory",
+        "body": "Find department heads & local numbers."
+      },
+      "transparency": {
+        "title": "Budgets & transparency",
+        "body": "Explore city disclosures & FY 2027 projects."
+      }
+    },
     "links": {
       "services": "Services",
       "charter": "Citizen's Charter",
       "hotlines": "Emergency hotlines",
       "offices": "City offices",
+      "transparency": "Transparency & budget",
       "data": "City data"
     }
   }

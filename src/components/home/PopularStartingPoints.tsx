@@ -1,11 +1,37 @@
 import { Link } from 'react-router';
-import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import {
+  ArrowRight,
+  ArrowUpRight,
+  Banknote,
+  Building2,
+  Compass,
+  FileCheck,
+  FolderOpen,
+  Heart,
+  HeartHandshake,
+  Landmark,
+  Receipt,
+  type LucideIcon,
+} from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import Container from '../ui/Container';
 import {
   popularStartingPoints,
   type StartingPoint,
+  type StartingPointIcon,
 } from '../../data/startingPoints';
+
+const ICONS: Record<StartingPointIcon, LucideIcon> = {
+  peso: Banknote,
+  certificate: FileCheck,
+  office: Building2,
+  building: Landmark,
+  blueprint: Compass,
+  records: FolderOpen,
+  tax: Receipt,
+  heart: Heart,
+  welfare: HeartHandshake,
+};
 
 function StartingPointCard({
   entry,
@@ -16,43 +42,79 @@ function StartingPointCard({
 }) {
   const { t } = useTranslation();
   const featured = index === 0;
+  const Icon = ICONS[entry.icon];
+  const numberLabel = String(index + 1).padStart(2, '0');
 
   const className = [
-    'group relative flex flex-col p-6 no-underline transition-colors duration-300 md:p-7',
+    'group relative isolate flex h-full flex-col overflow-hidden rounded-2xl border p-6 no-underline transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1 md:p-7',
     featured
-      ? 'bg-ed-navy-2 text-ed-on-band hover:bg-ed-navy-ink'
-      : 'bg-ed-paper text-ed-ink hover:bg-ed-paper-2',
+      ? 'border-ed-navy-ink bg-gradient-to-br from-ed-navy-2 via-ed-navy-ink to-ed-navy-ink text-ed-on-band shadow-[0_2px_4px_rgba(27,42,34,0.12),0_18px_40px_-24px_rgba(27,42,34,0.5)] ring-1 ring-inset ring-ed-on-band/10 hover:border-ed-moss/55 hover:shadow-[0_24px_48px_-24px_rgba(27,42,34,0.62)]'
+      : 'border-ed-rule bg-ed-paper text-ed-ink shadow-[0_1px_2px_rgba(27,42,34,0.05),0_14px_32px_-26px_rgba(27,42,34,0.35)] hover:border-ed-rule-strong hover:shadow-[0_24px_44px_-28px_rgba(27,42,34,0.48)]',
   ].join(' ');
 
   const body = (
     <>
+      <span
+        aria-hidden
+        className={[
+          'pointer-events-none absolute inset-x-0 top-0 h-[3px] transition-opacity duration-300',
+          featured
+            ? 'bg-gradient-to-r from-ed-moss/90 via-ed-seal/60 to-transparent opacity-80 group-hover:opacity-100'
+            : 'bg-gradient-to-r from-ed-navy/75 via-ed-moss/60 to-transparent opacity-0 group-hover:opacity-100',
+        ].join(' ')}
+      />
+
+      {featured && (
+        <span
+          aria-hidden
+          className="pointer-events-none absolute -right-12 -top-12 -z-10 h-40 w-40 rounded-full bg-ed-moss/15 opacity-55 blur-2xl transition-opacity duration-300 group-hover:opacity-100"
+        />
+      )}
+
       <div className="flex items-center justify-between gap-3">
         <span
           className={[
-            'font-mono text-[11px] tracking-[0.16em]',
-            featured ? 'text-ed-seal' : 'text-ed-ink-4',
+            'grid h-11 w-11 shrink-0 place-items-center rounded-xl border transition-[transform,background-color,border-color,color] duration-300 ease-out group-hover:-rotate-6',
+            featured
+              ? 'border-ed-on-band/15 bg-ed-on-band/10 text-ed-seal group-hover:border-ed-moss/45 group-hover:bg-ed-moss/20'
+              : 'border-ed-rule bg-ed-navy-tint text-ed-navy group-hover:border-ed-navy group-hover:bg-ed-navy group-hover:text-ed-on-band',
           ].join(' ')}
         >
-          {String(index + 1).padStart(2, '0')}
+          <Icon className="h-5 w-5" aria-hidden />
         </span>
-        {entry.online && (
+
+        <div className="flex items-center gap-2.5">
+          {entry.online && (
+            <span
+              className={[
+                'inline-flex items-center gap-1.5 rounded-full px-2.5 py-[3px] font-mono text-[10px] font-medium uppercase tracking-[0.14em]',
+                featured
+                  ? 'bg-ed-seal text-ed-ink'
+                  : 'bg-ed-navy-tint text-ed-navy',
+              ].join(' ')}
+            >
+              <span
+                aria-hidden
+                className="h-1.5 w-1.5 rounded-full bg-ed-navy"
+              />
+              {t('startingPoints.online', 'Online')}
+            </span>
+          )}
           <span
             className={[
-              'rounded-full px-2.5 py-[3px] font-mono text-[10px] uppercase tracking-[0.14em]',
-              featured
-                ? 'bg-ed-seal text-ed-ink'
-                : 'bg-ed-navy-tint text-ed-navy',
+              'font-mono text-[11px] tracking-[0.16em]',
+              featured ? 'text-ed-seal/80' : 'text-ed-ink-4',
             ].join(' ')}
           >
-            {t('startingPoints.online', 'Online')}
+            {numberLabel}
           </span>
-        )}
+        </div>
       </div>
 
       <h3
         className={[
-          'mt-5 max-w-[18ch] font-display text-[21px] font-bold leading-[1.2] tracking-[-0.02em]',
-          featured ? 'text-ed-on-band' : 'text-ed-ink',
+          'mt-6 max-w-[19ch] font-display text-[22px] font-bold leading-[1.2] tracking-[-0.02em] transition-colors',
+          featured ? 'text-ed-on-band' : 'text-ed-ink group-hover:text-ed-navy',
         ].join(' ')}
       >
         {t(`startingPoints.items.${entry.id}.title`, entry.title)}
@@ -60,35 +122,62 @@ function StartingPointCard({
 
       <p
         className={[
-          'mt-2.5 text-sm leading-relaxed',
-          featured ? 'text-ed-on-band/75' : 'text-ed-ink-2',
+          'mt-2.5 text-[15px] leading-relaxed',
+          featured ? 'text-ed-on-band/80' : 'text-ed-ink-2',
         ].join(' ')}
       >
         {t(`startingPoints.items.${entry.id}.description`, entry.description)}
       </p>
 
-      <span
-        className={[
-          'mt-auto inline-flex items-center gap-2.5 pt-7 text-sm font-semibold whitespace-nowrap',
-          featured ? 'text-ed-on-band' : 'text-ed-navy',
-        ].join(' ')}
-      >
-        {t(`startingPoints.items.${entry.id}.action`, entry.action)}
+      <div className="mt-auto pt-6">
+        <div className="flex items-center gap-2.5" aria-hidden>
+          <span
+            className={[
+              'h-[2px] w-7 transition-all duration-300 group-hover:w-12',
+              featured
+                ? 'bg-ed-moss'
+                : 'bg-ed-rule-strong group-hover:bg-ed-navy',
+            ].join(' ')}
+          />
+          <span
+            className={[
+              'h-px flex-1',
+              featured ? 'bg-ed-on-band/15' : 'bg-ed-rule',
+            ].join(' ')}
+          />
+        </div>
+
         <span
           className={[
-            'grid h-7 w-7 shrink-0 place-items-center rounded-full border transition-transform duration-300 group-hover:translate-x-0.5',
-            featured
-              ? 'border-ed-on-band/30'
-              : 'border-ed-navy/20 group-hover:border-ed-navy/40',
+            'mt-4 inline-flex w-full items-center justify-between gap-3 text-sm font-semibold whitespace-nowrap',
+            featured ? 'text-ed-on-band' : 'text-ed-navy',
           ].join(' ')}
         >
-          {entry.external ? (
-            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-          ) : (
-            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-          )}
+          <span>
+            {t(`startingPoints.items.${entry.id}.action`, entry.action)}
+          </span>
+          <span
+            className={[
+              'grid h-8 w-8 shrink-0 place-items-center rounded-full border transition-colors duration-300',
+              featured
+                ? 'border-ed-on-band/25 text-ed-on-band group-hover:border-ed-moss/55 group-hover:bg-ed-moss/20'
+                : 'border-ed-navy/25 text-ed-navy group-hover:border-ed-navy group-hover:bg-ed-navy group-hover:text-ed-on-band',
+            ].join(' ')}
+          >
+            {entry.external ? (
+              <ArrowUpRight
+                className="h-3.5 w-3.5 transition-transform duration-300 ease-out group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                aria-hidden="true"
+              />
+            ) : (
+              <ArrowRight
+                className="h-3.5 w-3.5 transition-transform duration-300 ease-out group-hover:translate-x-0.5"
+                aria-hidden="true"
+              />
+            )}
+          </span>
         </span>
-      </span>
+      </div>
     </>
   );
 
@@ -114,8 +203,8 @@ function StartingPointCard({
 
 /**
  * "Start here" band on the landing page: the city's most-used service entry
- * points, laid out as one hairline-divided three-up panel with the online
- * permit service carried on a dark featured tile.
+ * points, laid out as a three-up card grid with the online permit service
+ * carried on a dark featured tile.
  */
 export default function PopularStartingPoints() {
   const { t } = useTranslation();
@@ -141,7 +230,7 @@ export default function PopularStartingPoints() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-ed-rule bg-ed-rule shadow-[0_1px_2px_rgba(27,42,34,0.05),0_18px_40px_-32px_rgba(27,42,34,0.45)] md:grid-cols-3">
+        <div className="mt-10 grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-3">
           {popularStartingPoints.map((entry, index) => (
             <StartingPointCard key={entry.id} entry={entry} index={index} />
           ))}

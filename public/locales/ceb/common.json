@@ -575,15 +575,43 @@
   "chatbot": {
     "label": "Katabang sa Bogo",
     "panelTitle": "Asa ka mangadto?",
+    "welcome": "Hi! Kumusta?",
     "greeting": "Kinahanglan ka ba og tabang?",
     "open": "Ablihi ang mga shortcut sa tabang",
     "close": "Sirhi ang mga shortcut sa tabang",
     "dismiss": "Sirhi kining mensahe",
+    "notices": {
+      "welcome": {
+        "title": "Hi! Kumusta?",
+        "body": "Nagkinahanglan ka ba og tabang sa BetterBogo?"
+      },
+      "services": {
+        "title": "Mga permit ug sertipiko",
+        "body": "Tan-awa ang step-by-step nga giya sa serbisyo."
+      },
+      "charter": {
+        "title": "Mga bayad ug requirement",
+        "body": "Susiha ang opisyal nga Citizen's Charter."
+      },
+      "hotlines": {
+        "title": "24/7 Emergency hotline",
+        "body": "Mga numero sa Pulis, Bombero ug CBDRRMO."
+      },
+      "offices": {
+        "title": "Listahan sa City Hall",
+        "body": "Pangitaa ang mga buhatan ug lokal nga numero."
+      },
+      "transparency": {
+        "title": "Badyet ug transparency",
+        "body": "Susiha ang mga taho ug publikong proyekto."
+      }
+    },
     "links": {
       "services": "Mga Serbisyo",
       "charter": "Citizen's Charter",
       "hotlines": "Mga emergency hotline",
       "offices": "Mga buhatan sa dakbayan",
+      "transparency": "Transparency ug badyet",
       "data": "Datos sa dakbayan"
     }
   }
