@@ -555,5 +555,20 @@
     "or": "o",
     "joinDiscord": "Apil sa Discord",
     "features": "Open Data • Gipadagan sa Komunidad • Tin-aw nga Pangagamhanan"
+  },
+  "chatbot": {
+    "label": "Katabang sa Bogo",
+    "panelTitle": "Asa ka mangadto?",
+    "greeting": "Kinahanglan ka ba og tabang?",
+    "open": "Ablihi ang mga shortcut sa tabang",
+    "close": "Sirhi ang mga shortcut sa tabang",
+    "dismiss": "Sirhi kining mensahe",
+    "links": {
+      "services": "Mga Serbisyo",
+      "charter": "Citizen's Charter",
+      "hotlines": "Mga emergency hotline",
+      "offices": "Mga buhatan sa dakbayan",
+      "data": "Datos sa dakbayan"
+    }
   }
 }
