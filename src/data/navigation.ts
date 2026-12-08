@@ -166,6 +166,16 @@ export const footerNavigation = {
           href: '/government/departments/barangays',
         },
         {
+          label: 'Transparency Documents',
+          labelKey: 'footerNav.government.transparency',
+          href: '/government/transparency-documents',
+        },
+        {
+          label: 'Budget Transparency Portal',
+          labelKey: 'footerNav.government.budgetPortal',
+          href: 'https://betterbogo-budget.vercel.app',
+        },
+        {
           label: 'Open Data PH',
           labelKey: 'footerNav.government.openData',
           href: 'https://data.gov.ph',
