@@ -4,7 +4,9 @@ import { footerNavigation } from '../../data/navigation';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import Container from '../ui/Container';
-import logo from '../../assets/bogo_city_logo.webp';
+// White tree variant: the standard mark's dark green vanishes on the footer's
+// green band.
+import logo from '../../assets/better-bogo-light.svg';
 
 const linkClass =
   'text-white/80 no-underline transition-colors hover:text-white hover:underline';

@@ -10,7 +10,7 @@ import { isMeilisearchEnabled } from '../../lib/meilisearch';
 import Container from '../ui/Container';
 import EmergencyHotlines from './EmergencyHotlines';
 import StripInfo from './StripInfo';
-import logo from '../../assets/bogo_city_logo.webp';
+import logo from '../../assets/better-bogo.svg';
 
 // Navigation sits centred on the masthead line, between wordmark and actions.
 const navLinkClass =
