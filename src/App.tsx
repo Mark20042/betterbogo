@@ -15,6 +15,7 @@ import ExecutiveDepartmentView from './components/government/ExecutiveDepartment
 import LegislativeDepartmentView from './components/government/LegislativeDepartmentView';
 import DepartmentHeadsView from './components/government/DepartmentHeadsView';
 import LegislationView from './components/government/LegislationView';
+import TransparencyHubView from './components/government/TransparencyHubView';
 import { isMeilisearchEnabled } from './lib/meilisearch';
 import { BrowserRouter as Router, Routes, Route } from 'react-router';
 
@@ -36,6 +37,10 @@ function App() {
               <Route
                 path="/services/:category/:documentSlug"
                 element={<Document categoryType="service" />}
+              />
+              <Route
+                path="/government/transparency-documents"
+                element={<TransparencyHubView />}
               />
               <Route path="/government/:category" element={<Government />} />
               <Route path="/government" element={<Government />} />
