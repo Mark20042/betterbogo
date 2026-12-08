@@ -570,5 +570,20 @@
     "or": "o",
     "joinDiscord": "Sumali sa Discord",
     "features": "Open Data • Pinangangasiwaan ng Komunidad • Bukas na Pamamahala"
+  },
+  "chatbot": {
+    "label": "Katulong ng Bogo",
+    "panelTitle": "Saan ka pupunta?",
+    "greeting": "Kailangan mo ba ng tulong?",
+    "open": "Buksan ang mga shortcut ng tulong",
+    "close": "Isara ang mga shortcut ng tulong",
+    "dismiss": "Isara ang mensaheng ito",
+    "links": {
+      "services": "Mga Serbisyo",
+      "charter": "Citizen's Charter",
+      "hotlines": "Mga emergency hotline",
+      "offices": "Mga opisina ng lungsod",
+      "data": "Datos ng lungsod"
+    }
   }
 }

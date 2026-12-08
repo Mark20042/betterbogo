@@ -570,5 +570,20 @@
     "or": "or",
     "joinDiscord": "Join Discord",
     "features": "Open Data • Community Maintained • Transparent Governance"
+  },
+  "chatbot": {
+    "label": "Bogo Assistant",
+    "panelTitle": "Where do you want to go?",
+    "greeting": "Do you need help?",
+    "open": "Open help shortcuts",
+    "close": "Close help shortcuts",
+    "dismiss": "Dismiss this message",
+    "links": {
+      "services": "Services",
+      "charter": "Citizen's Charter",
+      "hotlines": "Emergency hotlines",
+      "offices": "City offices",
+      "data": "City data"
+    }
   }
 }

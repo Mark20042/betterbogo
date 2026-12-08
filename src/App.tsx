@@ -6,6 +6,7 @@ import Home from './pages/Home';
 import CityData from './pages/CityData';
 import Contact from './pages/Contact';
 import ScrollToTop from './components/ui/ScrollToTop';
+import ChatbotLauncher from './components/layout/ChatbotLauncher';
 import Services from './pages/Services';
 import Charter from './pages/Charter';
 import Document from './pages/Document';
@@ -155,6 +156,7 @@ function App() {
               <Route path="/:documentSlug" element={<Document />} />
             </Routes>
             <Footer />
+            <ChatbotLauncher />
           </div>
         </NuqsAdapter>
       </Router>
