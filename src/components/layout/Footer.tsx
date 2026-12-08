@@ -80,13 +80,28 @@ const Footer: React.FC = () => {
                 {section.titleKey ? t(section.titleKey) : section.title}
               </h3>
               <ul className="space-y-2.5">
-                {section.links.map(link => (
-                  <li key={link.label}>
-                    <Link to={link.href} className={linkClass}>
-                      {link.labelKey ? t(link.labelKey) : link.label}
-                    </Link>
-                  </li>
-                ))}
+                {section.links.map(link => {
+                  const label = link.labelKey ? t(link.labelKey) : link.label;
+                  const isExternal = /^https?:\/\//.test(link.href);
+                  return (
+                    <li key={link.label}>
+                      {isExternal ? (
+                        <a
+                          href={link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={linkClass}
+                        >
+                          {label}
+                        </a>
+                      ) : (
+                        <Link to={link.href} className={linkClass}>
+                          {label}
+                        </Link>
+                      )}
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           ))}
